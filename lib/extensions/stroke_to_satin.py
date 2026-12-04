@@ -10,8 +10,7 @@ import inkex
 from shapely import geometry as shgeo
 
 from ..elements import SatinColumn, Stroke, EmbroideryElement
-from ..elements.utils.stroke_to_satin import (convert_path_to_satin,
-                                              set_first_node)
+from ..elements.utils.stroke_to_satin import convert_path_to_satin, set_first_node
 from ..i18n import _
 from ..svg import get_correction_transform
 from ..svg.styles import get_join_style_args
@@ -40,7 +39,7 @@ class StrokeToSatin(InkstitchExtension):
             return
 
         satin_converted = False
-        for element in self.elements:
+        for element in reversed(self.elements):
             if not isinstance(element, Stroke) and not (isinstance(element, SatinColumn) and len(element.paths) == 1):
                 continue
 
@@ -57,17 +56,22 @@ class StrokeToSatin(InkstitchExtension):
             for i, path in enumerate(paths):
                 satin_paths = convert_path_to_satin(path, element.stroke_width, style_args)
 
-                if satin_paths is not None:
-                    rails, rungs = list(satin_paths)
-                    rungs = self.filtered_rungs(rails, rungs)
+                if satin_paths is None:
+                    continue
 
-                    path_element = self.satin_to_svg_node(rails, rungs)
-                    path_element.set('id', self.uniqueId("path"))
-                    path_element.set('transform', correction_transform)
-                    path_element.set('style', path_style)
-                    path_element.label = self._get_target_path_label(element, i, has_multiple_paths=len(paths) > 1)
+                rails, rungs = list(satin_paths)
+                if any([len(rail) <= 1 for rail in rails]):
+                    continue
 
-                    parent.insert(index, path_element)
+                rungs = self.filtered_rungs(rails, rungs)
+
+                path_element = self.satin_to_svg_node(rails, rungs)
+                path_element.set('id', self.uniqueId("path"))
+                path_element.set('transform', correction_transform)
+                path_element.set('style', path_style)
+                path_element.label = self._get_target_path_label(element, i, has_multiple_paths=len(paths) > 1)
+
+                parent.insert(index, path_element)
 
             element.node.delete()
             satin_converted = True
