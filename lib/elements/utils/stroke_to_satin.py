@@ -49,7 +49,7 @@ def convert_path_to_satins(path: BasePath, stroke_width, style_args, rungs_at_no
         # The path intersects itself.  Split it in two and try doing the halves
         # individually.
 
-        if depth >= 20:
+        if depth >= 10:
             # At this point we're slicing the path way too small and still
             # getting nowhere.  Just give up on this section of the path.
             return
