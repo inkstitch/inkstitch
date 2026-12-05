@@ -2,17 +2,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkstitch\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-09-18 03:45+0000\n"
-"PO-Revision-Date: 2026-09-18 03:46\n"
+"POT-Creation-Date: 2026-11-25 07:31+0000\n"
+"PO-Revision-Date: 2026-11-25 07:31\n"
 "Last-Translator: \n"
 "Language-Team: Spanish\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-18 03:45+0000\n"
+"POT-Creation-Date: 2026-11-25 07:31+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: \n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3336,15 +3336,15 @@ msgstr "Por favor seleccione sólo un bloque de texto."
 msgid "https://inkstitch.org/docs/lettering/#lettering-tool"
 msgstr ""
 
-#: lib/extensions/lettering_along_path.py:36
+#: lib/extensions/lettering_along_path.py:37
 msgid "Please select one path and one Ink/Stitch lettering group."
 msgstr "Por favor, selecciona un trazado y un grupo de texto de Ink/Stitch."
 
-#: lib/extensions/lettering_along_path.py:82
+#: lib/extensions/lettering_along_path.py:105
 msgid "Couldn't identify the font specified in the lettering group."
 msgstr "No se pudo identificar la fuente especificada en el grupo de texto."
 
-#: lib/extensions/lettering_along_path.py:89
+#: lib/extensions/lettering_along_path.py:112
 msgid "The text doesn't contain any glyphs."
 msgstr "El texto no contiene ningún glifo."
 
@@ -3603,7 +3603,7 @@ msgstr "Redwork"
 msgid "Redwork Underpath"
 msgstr "Trazado base Redwork"
 
-#: lib/extensions/reorder.py:18
+#: lib/extensions/reorder.py:19
 msgid "Please select at least two elements to reorder."
 msgstr "Por favor, selecciona al menos dos elementos para reordenar."
 
