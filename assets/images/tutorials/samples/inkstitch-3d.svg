@@ -8,7 +8,7 @@
    version="1.1"
    id="svg8"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   sodipodi:docname="InkStitchPuffEmbroidery2.svg"
+   sodipodi:docname="inkstitch-3d.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -24,19 +24,19 @@
      borderopacity="1.0"
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
-     inkscape:zoom="3.137155"
-     inkscape:cx="65.98335"
-     inkscape:cy="104.87209"
+     inkscape:zoom="2.4486802"
+     inkscape:cx="134.56229"
+     inkscape:cy="107.81318"
      inkscape:document-units="mm"
-     inkscape:current-layer="svg8"
+     inkscape:current-layer="layer4"
      showgrid="false"
      units="in"
      inkscape:snap-global="false"
-     inkscape:window-width="1280"
-     inkscape:window-height="973"
+     inkscape:window-width="1596"
+     inkscape:window-height="841"
      inkscape:window-x="0"
-     inkscape:window-y="27"
-     inkscape:window-maximized="1"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
      showguides="true"
      inkscape:guide-bbox="true"
      inkscape:showpageshadow="2"
@@ -91,20 +91,19 @@
      inkscape:groupmode="layer"
      id="layer5"
      inkscape:label="Instruction"
-     sodipodi:insensitive="true"
      transform="translate(-13.691252,7.2377039)">
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:10.5833px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="19.911579"
+       x="9.8804092"
        y="60.421703"
        id="text7491"
        sodipodi:insensitive="true"><tspan
          sodipodi:role="line"
          id="tspan7489"
-         x="19.911579"
+         x="9.8804092"
          y="60.421703"
-         style="font-size:7.76111px;stroke-width:0.264583px">Hat Embroidery</tspan></text>
+         style="font-size:7.76111px;stroke-width:0.264583px">Hat Puff Embroidery</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -176,6 +175,34 @@
          y="134.56102"
          style="stroke-width:0.264583px"
          id="tspan7523">good height on average.</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-0.4009043"
+       y="145.86658"
+       id="text5"
+       inkscape:label="text5"
+       sodipodi:insensitive="true"><tspan
+         sodipodi:role="line"
+         x="-0.4009043"
+         y="145.86658"
+         style="stroke-width:0.264583px"
+         id="tspan5">4. Embroider the needle first.  Stop the</tspan><tspan
+         sodipodi:role="line"
+         x="-0.4009043"
+         y="152.04019"
+         style="stroke-width:0.264583px"
+         id="tspan9">machine and place the foam.  Then </tspan><tspan
+         sodipodi:role="line"
+         x="-0.4009043"
+         y="158.21381"
+         style="stroke-width:0.264583px"
+         id="tspan10">embroider on top of the foam to create</tspan><tspan
+         sodipodi:role="line"
+         x="-0.4009043"
+         y="164.38742"
+         style="stroke-width:0.264583px"
+         id="tspan11">raised letters.</tspan></text>
   </g>
   <g
      id="g1"
@@ -183,23 +210,23 @@
      transform="scale(1.18421, 1.18421)"
      style="stroke:#ffffff">
     <g
-       style="display:inline;stroke:#b3b3b3"
+       style="display:inline;stroke:#ffffff"
        transform="translate(-19.2295, -53.0073)"
-       inkscape:label="Needle Grey"
+       inkscape:label="Needle White"
        id="layer3"
        inkscape:groupmode="layer">
       <path
          inkscape:connector-curvature="0"
          id="path11"
          d="M 46.630708,79.51501 21.055149,79.47153"
-         style="display:inline;fill:none;fill-rule:evenodd;stroke:#b3b3b3;stroke-width:0.344337;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.344337, 0.344337;stroke-dashoffset:0;stroke-opacity:1"
+         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:0.344337;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.344337, 0.344337;stroke-dashoffset:0;stroke-opacity:1"
          inkstitch:running_stitch_length_mm="1.5"
          sodipodi:nodetypes="cc"
          inkstitch:satin_column="False" />
       <path
          inkscape:connector-curvature="0"
          d="m 20.876546,76.7446 0.122972,4.888358 m 3.166672,0.645633 -0.09223,-6.210368 m 15.341448,6.640789 v -6.517809 m 6.347659,5.503244 0.118752,-5.086904 m -25.404965,4.072237 1.229776,0.707121 18.569609,-0.06149 c 0.799353,0.06149 6.025899,-0.860848 6.025899,-0.860848 0.130664,-0.02306 0.328582,-0.04227 0.551958,-0.05813 0.05585,-0.004 0.113284,-0.0077 0.171654,-0.01127 0.0146,-9e-4 0.02925,-0.0018 0.04395,-0.0026 0.0074,-3.64e-4 0.01469,-7.8e-4 0.02209,-0.0012 m -26.60188,-2.224311 1.173935,-0.695666 19.000379,0.04348 c 1.260895,0 5.174016,0.782625 5.174016,0.782625 0.326094,0.04348 0.826104,0.07609 1.24459,0.09783"
-         style="fill:none;fill-rule:evenodd;stroke:#b3b3b3;stroke-width:0.344337px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:0.344337px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          id="path10"
          inkstitch:center_walk_underlay="False"
          inkstitch:zigzag_spacing_mm="0.33"
@@ -217,14 +244,14 @@
          inkscape:connector-curvature="0"
          id="path6456"
          d="M 47.749103,79.51501 76.708432,79.384575"
-         style="fill:none;fill-rule:evenodd;stroke:#b3b3b3;stroke-width:0.344337;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.344337, 0.344337;stroke-dashoffset:0;stroke-opacity:1"
+         style="fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:0.344337;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.344337, 0.344337;stroke-dashoffset:0;stroke-opacity:1"
          inkstitch:running_stitch_length_mm="1.5"
          sodipodi:nodetypes="cc"
          inkstitch:satin_column="False" />
       <path
          inkscape:connector-curvature="0"
          d="m 49.032089,81.666235 -0.02231,-5.058692 m 13.802104,4.748717 0.06149,-4.365702 m 7.901303,5.011334 -0.122973,-5.103569 m 5.656963,4.334957 -0.245954,-3.843047 m 1.813916,2.182853 c 0,0 -4.826865,1.106796 -6.978972,1.106796 0,0 -3.50486,-0.03074 -6.517811,-0.49191 0,0 -15.49517,0.153723 -15.956335,0.153723 0,0 -0.399677,0.0077 -0.864686,0.0269 -0.116252,0.0048 -0.34784,0.01647 -0.467034,0.02277 m 30.747096,-1.1807 c 0,0 -5.869681,-1.391332 -7.565366,-1.0435 0,0 -3.913121,0.08696 -5.869681,0.434793 l -16.56555,-0.173913 c 0,0 -0.336972,-0.01098 -0.755459,-0.03272"
-         style="display:inline;fill:none;fill-rule:evenodd;stroke:#b3b3b3;stroke-width:0.344337px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:0.344337px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          id="path6475"
          inkstitch:center_walk_underlay="False"
          inkstitch:zigzag_spacing_mm="0.33"
@@ -243,7 +270,7 @@
     <g
        style="display:inline;stroke:#ffffff"
        transform="translate(-19.2295, -53.0073)"
-       inkscape:label="Bottom Black Lettering"
+       inkscape:label="Bottom White Lettering"
        id="layer2"
        inkscape:groupmode="layer">
       <g
@@ -670,7 +697,7 @@
        transform="translate(-19.2295, -53.0073)"
        inkscape:groupmode="layer"
        id="layer4"
-       inkscape:label="Top Black Lettering">
+       inkscape:label="Top White Lettering">
       <g
          id="g4"
          inkscape:label="K"

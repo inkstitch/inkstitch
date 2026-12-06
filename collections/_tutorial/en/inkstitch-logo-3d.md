@@ -1,7 +1,7 @@
 ---
 title: 3D Ink/Stitch Logo on a Cap
 permalink: /tutorials/inkstitch-logo-3d/
-last_modified_at: 2026-09-28
+last_modified_at: 2026-10-26
 language: en
 excerpt: "Inkstitch logo 3D example file"
 image: "/assets/images/tutorials/inkstitch-logo-3d/cap.jpg"
@@ -30,10 +30,13 @@ foam to cut cleanly.  The text "INK" and "STITCH" have been modified.  The
 stitch density has been increased and pull compensation of "0.5mm" added to
 allow cutting and covering of embroidery foam to give a raised effect.  The
 letters in "STITCH" have each been slightly reduced in size to ensure they do
-not touch each other.  Caps have been added to cut the foam in regions where
-the stitch direction is parallel to the edge of the foam.  Planks have been
-added to keep the foam together where two regions join but do not have stitches
-across the full region.
+not touch each other.  Caps have been added to cover the open ends of the satin
+column, cut the foam and give it a clean edge.  Planks have been added to keep
+the foam together where two regions join but do not have stitches across the
+full region.  Points are used to cut regions that join two strokes at a sharp
+angle.
+
+![Example labelled cap, plank and point](/assets/images/tutorials/inkstitch-logo-3d/cap-plank-point.png)
 
 ![Embroidery preview](/assets/images/tutorials/inkstitch-logo-3d/inkstitch-3d-preview.png)
 
@@ -57,7 +60,8 @@ Further tips on 3D embroidery can be found at
 [https://www.mrxstitch.com/3d-foam-machine-embroidery](https://www.mrxstitch.com/3d-foam-machine-embroidery).
 
 *This tutorial has benefitted from many suggestions by Claudine Peyrat, Kaalleen,
-Lexelby and Michael Njuguna and from Evan Roth's perfect cap tutorial
+Lexelby, David Mwangi, David Njoroge, Betrice Tracy and from Evan Roth's perfect
+cap tutorial. Cap stitching by Double A Tailors.
 
 ## Ink/Stitch 3D logo file
 
