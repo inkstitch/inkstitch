@@ -236,69 +236,6 @@ jobs:
         with:
           name: inkstitch-windows64
           path: signed-artifacts
-  macx86:
-    runs-on: macos-15-intel
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          submodules: recursive
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.11.x'
-          cache: 'pip'
-      - name: install dependencies
-        shell: bash
-        run: |
-          brew update
-
-          brew install gtk+3 pkg-config gobject-introspection geos libffi gettext jq gnu-getopt libiconv || true
-
-          # These exports of libiconv to build wxpython
-          # inkscape libiconv has issues with wxpython pip wheel
-          export PATH="/usr/local/opt/libiconv/bin:$PATH"
-          export LDFLAGS="-L/usr/local/opt/libiconv/lib"
-          export CPPFLAGS="-I/usr/local/opt/libiconv/include"
-
-          export LDFLAGS="-L/usr/local/opt/libffi/lib"
-          export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig"
-
-          # for msgfmt
-          echo "/usr/local/opt/gettext/bin" >> $GITHUB_PATH
-
-          echo "GI_TYPELIB_PATH=/usr/local/lib/girepository-1.0/" >> $GITHUB_ENV
-
-          pip install --upgrade pip
-          pip --version
-          pip install wheel
-          pip install PyGObject
-          pip install wxPython==4.2.5 --no-binary wxPython
-
-          pip install -r requirements.txt
-
-          pip install pyinstaller
-
-          echo "${{ env.pythonLocation }}/bin" >> $GITHUB_PATH
-      - name: Tests
-        shell: bash
-        run: |
-          pytest
-      - shell: bash
-        run: |
-          make dist
-        env:
-          PLATFORM: osx
-          MACOS_CERTIFICATE: ${{ secrets.INKSTITCH_APPLE_DEVELOPER_CERTIFICATE }}
-          MACOS_CERTIFICATE_PWD: ${{ secrets.INKSTITCH_APPLE_DEVELOPER_CERTIFICATE_PASSWORD }}
-          KEYCHAIN_PWD: ${{ secrets.KEYCHAIN_PASSWORD }}
-          INSTALLER_CERTIFICATE: ${{ secrets.INKSTITCH_APPLE_INSTALLER_CERTIFICATE }}
-          INSTALLER_PWD: ${{ secrets.INKSTITCH_APPLE_INSTALLER_CERTIFICATE_PASSWORD }}
-          NOTARY_ACCOUNT: ${{ secrets.INKSTITCH_NOTARIZE_AC }}
-          NOTARY_PASSWORD: ${{ secrets.INKSTITCH_NOTARIZE_PASS }}
-
-      - uses: actions/upload-artifact@v7
-        with:
-          name: inkstitch-mac-x86
-          path: artifacts
   macarm64:
     runs-on: macos-15
     steps:
@@ -398,12 +335,6 @@ jobs:
         with:
           name: 'inkstitch-windows64'
           path: 'signed-artifacts/'
-        if: always()
-      - name: download macx86
-        uses: actions/download-artifact@v8
-        with:
-          name: 'inkstitch-mac-x86'
-          path: 'artifacts/'
         if: always()
       - name: download macarm64
         uses: actions/download-artifact@v8
