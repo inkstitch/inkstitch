@@ -300,7 +300,7 @@ jobs:
           name: inkstitch-mac-x86
           path: artifacts
   macarm64:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v6
         with:
