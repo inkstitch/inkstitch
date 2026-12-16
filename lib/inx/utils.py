@@ -33,8 +33,12 @@ def build_environment():
         else:
             env.globals["command_tag"] = '<command location="inx">../bin/inkstitch</command>'
             env.globals["icon_path"] = '../bin/icons/'
+    elif "LOCAL_VENV_PYTHON" in os.environ and os.environ["LOCAL_VENV_PYTHON"]:
+        # User is a developer using a venv, use the shim created by the Makefile
+        env.globals["command_tag"] = '<command location="inx" interpreter="shell">../inkstitch_venv.sh</command>'
+        env.globals["icon_path"] = '../icons/'
     else:
-        # user is running inkstitch.py directly as a developer
+        # User is running inkstitch.py directly as a developer with dependencies installed systemwide.
         env.globals["command_tag"] = '<command location="inx" interpreter="python">../inkstitch.py</command>'
         env.globals["icon_path"] = '../icons/'
     return env
