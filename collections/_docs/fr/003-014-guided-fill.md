@@ -27,12 +27,12 @@ Il est possible d'avoir dans un même groupe plusieurs formes de remplissage et 
 
 ![Guided fill group](/assets/images/docs/guided-fill-group.svg)
 
-Si un groupe comporte plusieurs lignes-guides, une seule d'entre elle est effective, les autres sont ignorées. De même si la ligne-guide est un chemin composite, un seul des sous chemin est effectif. 
-Toutefois, il est possible d'utiliser une ligne guide qui traverse plusieurs fois la frontière de la forme pour simuler l'effet de plusieurs lignes-guides:
+Si un groupe comporte plusieurs lignes-guides, une seule d'entre elle est effective, les autres sont ignorées. De même si la ligne-guide est un chemin composite, un seul des sous chemin est effectif, sauf dans le cas de la strategie buffer où tous les sous-chemins du chemin composite guident la broderie. 
+Toutefois, il est toujours possible d'utiliser une ligne guide qui traverse plusieurs fois la frontière de la forme pour simuler l'effet de plusieurs lignes-guides:
 
 ![Guided fill group](/assets/images/docs/guided-fill-complex.svg)
 
-L'utilisation de ligne guide très sinueuse ne donne pas toujours le résultat auquel on s'attend, il convient de tester les deux stratégies de remplissage et des modifications de la ligne guide jusqu'a obtenir l'effet souhaité.
+L'utilisation de ligne guide très sinueuse ne donne pas toujours le résultat auquel on s'attend, il convient de tester les trois stratégies de remplissage et des modifications de la ligne guide jusqu'à obtenir l'effet souhaité.
 
 ## Stratégies de remplissage
 
@@ -44,11 +44,11 @@ La stratégie "Copier", remplit la forme avec des copies non déformées de l'in
 
 ### Décalage parallèle
 
-La stratégie "Décalage parallèle", remplit la forme avec des copies déformées de l'intersection de la ligne guide et de la forme, en s'assurant que chaque copie reste à distance constante de sa voisine. Cette stratégie peut introduire des angles même si la ligne guide n'en  contient pas.
+La stratégie "Décalage parallèle", remplit la forme avec des copies déformées de l'intersection de la ligne guide et de la forme, en s'assurant que chaque copie reste à distance constante de sa voisine. Cette stratégie peut introduire des angles même si la ligne guide n'en contient pas.
 
 ### Buffer
 
-La méthode Buffer utilise des décalages autour de la ligne guide et contrairement aux autres méthodes permet  à une ligne guide d'être composée de plusieurs sous-chemins.
+La méthode Buffer utilise des décalages autour de la ligne guide et contrairement aux autres méthodes permet  à une ligne guide d'être composée de plusieurs sous-chemins. Attention, la restriction à une seule ligne guide reste vraie, il faut combiner tous les chemins que l'on désire utiliser comme guide en un seul chemin composite.
 
 ## Définir le point de départ et d'arrivée
 
