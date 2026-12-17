@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: inkstitch\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-11-25 07:31+0000\n"
-"PO-Revision-Date: 2026-11-25 07:31\n"
+"PO-Revision-Date: 2026-12-17 05:00\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "MIME-Version: 1.0\n"
@@ -2537,7 +2537,7 @@ msgstr "La colonne satin n'a pas de traverses"
 
 #: lib/elements/satin_column/validation_models.py:33
 msgid "Rungs control the stitch direction in satin columns. It is best practice to use them."
-msgstr ""
+msgstr "Les traverses contrôlent la direction des points des colonnes satin. Il est préférable de les utiliser."
 
 #: lib/elements/satin_column/validation_models.py:35
 #: lib/elements/satin_column/validation_models.py:67
@@ -2564,7 +2564,7 @@ msgstr "Satin simple"
 
 #: lib/elements/satin_column/validation_models.py:47
 msgid "If you need more control over the stitch directions within this satin column, convert it to a real satin path"
-msgstr ""
+msgstr "Si vous souhaitez plus de contrôle sur la direction des points de cette colonne satin, convertissez la en une colonne satin réelle"
 
 #: lib/elements/satin_column/validation_models.py:49
 msgid "* Select the satin path"
@@ -4970,7 +4970,7 @@ msgstr "CHANGEMENT COULEUR"
 
 #: lib/gui/simulator/drawing_panel.py:30
 msgid "Stitching..."
-msgstr ""
+msgstr "Broderie en cours..."
 
 #: lib/gui/simulator/drawing_panel.py:360
 #, python-brace-format
@@ -5014,7 +5014,7 @@ msgstr "Couleur de la croix"
 
 #: lib/gui/simulator/simulator_preferences.py:92
 msgid "Restore defaults"
-msgstr ""
+msgstr "Restaurer les valeurs par défaut"
 
 #: lib/gui/simulator/simulator_window.py:14
 msgid "Embroidery Simulation"
@@ -5499,7 +5499,7 @@ msgstr "Rétablir les valeurs par défaut"
 #: lib/stitch_plan/generate_stitch_plan.py:76
 #, python-format
 msgid "File does not exist and cannot be opened. Please correct the file path and try again: %s"
-msgstr ""
+msgstr "Ce fichier n'existe pas et ne peut pas être ouvert. Merci de corriger le chemin vers le fichier et d'essayer à nouveau : %s"
 
 #: lib/stitch_plan/lock_stitch.py:35 lib/stitch_plan/lock_stitch.py:223
 msgid "Custom"
