@@ -62,7 +62,7 @@ endif
 
 # Common local virtual environment directory names used by venv, virtualenv,
 # Poetry, PDM, pipenv, hatch, uv, conda, and hand-rolled setups.
-LOCAL_VENV_PYTHON := $(firstword $(wildcard \
+export LOCAL_VENV_PYTHON := $(firstword $(wildcard \
     .venv/$(VENV_BIN)/$(PYTHON_EXE) \
     venv/$(VENV_BIN)/$(PYTHON_EXE) \
     env/$(VENV_BIN)/$(PYTHON_EXE) \
@@ -123,6 +123,13 @@ manual:
 
 .PHONY: inx
 inx: version locales
+ifndef BUILD_DIST
+ifneq ($(LOCAL_VENV_PYTHON),)
+# venv detected outside of a dist build, emit a shim to allow INX files to enter it.
+	echo -e "#!/usr/bin/env bash\n" `pwd`/$(LOCAL_VENV_PYTHON) `pwd`/inkstitch.py '$$@' > inkstitch_venv.sh
+	chmod +x inkstitch_venv.sh
+endif
+endif
 	$(PYTHON_EXECUTABLE) bin/generate-inx-files;
 
 # see action: .github/workflows/translations.yml and https://translate.inkstitch.org
