@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<inkscape-extension translationdomain="inkstitch" xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+ <name>Auto Fill to Variable Satin (Experimental)</name><id>org.{{ id_inkstitch }}.auto_fill_to_variable_satin</id>
+ <param name="extension" type="string" gui-hidden="true">auto_fill_to_variable_satin</param>
+ <param name="panel" type="notebook"><page name="basic" gui-text="Basic"><param name="minimum" type="float" min="0.2" max="10" precision="2" gui-text="Minimum width (mm)">0.7</param>
+ <param name="maximum" type="float" min="0.5" max="20" precision="2" gui-text="Maximum width (mm)">7</param>
+ <param name="pitch" type="float" min="0.25" max="0.8" precision="2" gui-text="Satin zigzag spacing (mm)">0.40</param>
+ <param name="compensation" type="float" min="0" max="1" precision="2" gui-text="Max. pull compensation (mm)">0.15</param>
+ <param name="overlap" type="float" min="0" max="1.5" precision="2" gui-text="Max. adaptive end overlap (mm)">0.4</param>
+ <param name="mode" type="optiongroup" appearance="combo" gui-text="Conversion profile"><option value="balanced">Balanced</option><option value="quality">Quality</option><option value="coverage">Maximum coverage</option></param>
+ <param name="underlay" type="boolean" gui-text="Adaptive underlay (experimental)">true</param>
+ <param name="cleanup" type="boolean" gui-text="Remove micro tatami" gui-description="Only tiny residual islands next to satin. Larger fills are kept. Disable Keep original fill.">false</param>
+ <param name="keep" type="boolean" gui-text="Keep original fill">false</param>
+ </page><page name="advanced" gui-text="Advanced"><param name="resolution" type="float" min="0.04" max="0.5" precision="2" gui-text="Analysis resolution (mm)">0.12</param>
+ <param name="spacing" type="float" min="0.2" max="2" precision="2" gui-text="Rail sampling (mm)">0.30</param>
+ <param name="passes" type="int" min="1" max="5" gui-text="Conversion passes">3</param>
+ <param name="rungmode" type="optiongroup" appearance="combo" gui-text="Rung strategy"><option value="minimal">Minimal</option><option value="adaptive">Adaptive</option><option value="dense">Dense (v0.15)</option></param>
+
+ <param name="traveltrim" type="boolean" gui-text="Trim exposed satin travel (experimental)">false</param>
+ <param name="debug" type="boolean" gui-text="Report rejected candidates">false</param>
+ </page></param><effect><object-type>all</object-type><effects-menu><submenu name="{{ menu_inkstitch }}" translatable="no"><submenu name="Experimental"/></submenu></effects-menu></effect>
+ <script>{{ command_tag | safe }}</script>
+</inkscape-extension>

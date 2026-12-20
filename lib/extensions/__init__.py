@@ -9,6 +9,7 @@ from .apply_palette import ApplyPalette
 from .apply_threadlist import ApplyThreadlist
 from .auto_run import AutoRun
 from .auto_satin import AutoSatin
+from .auto_variable_satin.extension import AutoFillToVariableSatin
 from .batch_lettering import BatchLettering
 from .break_apart import BreakApart
 from .cleanup import Cleanup
@@ -89,6 +90,7 @@ extensions = [
     ApplyThreadlist,
     AutoRun,
     AutoSatin,
+    AutoFillToVariableSatin,
     BatchLettering,
     BreakApart,
     Cleanup,
