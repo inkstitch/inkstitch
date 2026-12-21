@@ -30,7 +30,7 @@
         <param name="default_variant" type="optiongroup" appearance="combo" gui-text="Default variant"
                gui-description="Default embroidery direction" indent="1">
              <option value="ltr" translatable="no">Left to right</option>
-             <option value="rtl" translatable="no">Right to left</option>s
+             <option value="rtl" translatable="no">Right to left</option>
              <option value="ttb" translatable="no">Top to bottom</option>
              <option value="btt" translatable="no">Bottom to top</option>
         </param>
