@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: inkstitch\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-18 04:26+0000\n"
-"PO-Revision-Date: 2026-12-18 04:26\n"
+"PO-Revision-Date: 2026-12-22 05:54\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "MIME-Version: 1.0\n"
@@ -30,7 +30,7 @@ msgstr ""
 #. description of font in fonts/Citizen_Body_small
 #: inkstitch-fonts-metadata.py:2
 msgid "Monospaced satin font. Both thin thread (60) and thin needle (60) are mandatory. Use even thinner thread (75) when scaling below 40%."
-msgstr ""
+msgstr "Police satin de largeur fixe. L'utilisation d'un fil fin (60) et d'une aiguille fine (60) est impérative. Utilisez un fil encore plus fin (75) pour toute réduction à une taille inférieure à 40 %."
 
 #. #-#-#-#-#  messages-babel.po (PROJECT VERSION)  #-#-#-#-#
 #. description of font in fonts/Citizen_Head
@@ -43,7 +43,7 @@ msgstr "Description"
 #. description of font in fonts/Citizen_Head_small
 #: inkstitch-fonts-metadata.py:6
 msgid "Sporty, versitile sans-serif typeface with cross stitches. The use of both thin thread (60) and thin needle (60) are mandatory."
-msgstr ""
+msgstr "Police de caractères sans empattement, au style sportif et polyvalent, e n points de croix. L'utilisation d'un fil fin (60) et d'une aiguille fine (60) est impérative."
 
 #. description of font in fonts/abecedaire
 #: inkstitch-fonts-metadata.py:8
@@ -123,7 +123,7 @@ msgstr "Apex Simple Small AGS est une version modifiée d'Apex Simple AGS pour p
 #. description of font in fonts/art_nouveau
 #: inkstitch-fonts-metadata.py:38
 msgid "Art nouveau  satin font"
-msgstr ""
+msgstr "Fonte  de style art nouveau en colonnes satin"
 
 #. description of font in fonts/auberge_marif
 #: inkstitch-fonts-metadata.py:40
@@ -396,7 +396,7 @@ msgstr "Fold Ink/Stitchest une large police de majuscules en points triples et q
 #. description of font in fonts/genesis
 #: inkstitch-fonts-metadata.py:144
 msgid "An Art Deco-inspired font supporting uppercase Greek and English letters and symbols."
-msgstr ""
+msgstr "Une police d’écriture inspirée de l’Art déco, prenant en charge les lettres grecques et latines en majuscules ainsi que des symboles."
 
 #. description of font in fonts/geneva_rounded
 #: inkstitch-fonts-metadata.py:146
@@ -456,7 +456,7 @@ msgstr "コルの書きこも est une police manuscrite japonaise en colonne sat
 #. description of font in fonts/inclusif(ve)
 #: inkstitch-fonts-metadata.py:170
 msgid "Inclusif(ve) is a pretty cross stitch font that includes many ligature aimed at French inclusive gender neutral scripting. \n"
-msgstr ""
+msgstr "Inclusif(ve) est une jolie police de caractères pour le point de croix qui inclut de nombreuses ligatures conçues pour l’écriture inclusive en français.\n"
 
 #. description of font in fonts/infinipicto
 #: inkstitch-fonts-metadata.py:172
@@ -500,7 +500,7 @@ msgstr "police de caractères pour point de croix de petite taille dérivée d'u
 #. description of font in fonts/kalinux
 #: inkstitch-fonts-metadata.py:188
 msgid "A tiny monospaced satin font"
-msgstr ""
+msgstr "Une petite fonte satin a chasse fixe"
 
 #. description of font in fonts/kum_tsoan_AGS
 #: inkstitch-fonts-metadata.py:190
