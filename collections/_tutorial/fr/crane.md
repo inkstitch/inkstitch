@@ -2,7 +2,7 @@
 permalink: /fr/tutorials/crane/
 title: "Grue en colonnes satin"
 language: fr
-last_modified_at: 2026-05-12
+last_modified_at: 2026-05-14
 excerpt: "fichier exemple de grue en colonnes satin"
 image: "/assets/images/tutorials/tutorial-preview-images/densecrane.jpg"
 tutorial-type:
