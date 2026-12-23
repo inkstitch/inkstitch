@@ -2,8 +2,8 @@
 permalink: /fr/tutorials/butterfly-template/
 title: "Stitch library butterfly template"
 language: fr
-last_modified_at: 2026-06-18
-excerpt: "Modele pour le papillon de la bibliothèque de points"
+last_modified_at: 2026-06-20
+excerpt: "Modèle pour le papillon de la bibliothèque de points"
 image: "/assets/images/galleries/butterfly-fill-project/running/01_running_stitch_mandala.png"
 tutorial-type:
   - Sample File
@@ -46,7 +46,7 @@ user-level:
   * simple: découpe le remplissage en deux ou quatre sections
   * complex: sections plus détaillées
 * Outlines: une sélection de bordures pour le papillon. Chaque bordure est un point multiple.
-  * Simple Outline: scontour simple
+  * Simple Outline: contour simple
   * Simple Redwork: contour simple, séparant les ailes supérieures et inférieures
   * Complex Redwork: contour suivant les détails des ailes
 * Satin: une simple colonne satin pour le corps du papillon
