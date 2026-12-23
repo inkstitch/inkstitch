@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: inkstitch\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-18 04:26+0000\n"
-"PO-Revision-Date: 2026-12-18 04:26\n"
+"PO-Revision-Date: 2026-12-23 05:11\n"
 "Last-Translator: \n"
 "Language-Team: Dutch\n"
 "MIME-Version: 1.0\n"
@@ -30,7 +30,7 @@ msgstr ""
 #. description of font in fonts/Citizen_Body_small
 #: inkstitch-fonts-metadata.py:2
 msgid "Monospaced satin font. Both thin thread (60) and thin needle (60) are mandatory. Use even thinner thread (75) when scaling below 40%."
-msgstr ""
+msgstr "Monospaced satijn lettertype. Zowel dun garen (60) als een dunne naald (60) zijn verplicht. Gebruik nog dunner garen (75) bij een schaalverkleining tot onder de 40%."
 
 #. #-#-#-#-#  messages-babel.po (PROJECT VERSION)  #-#-#-#-#
 #. description of font in fonts/Citizen_Head
@@ -43,7 +43,7 @@ msgstr "Beschrijving"
 #. description of font in fonts/Citizen_Head_small
 #: inkstitch-fonts-metadata.py:6
 msgid "Sporty, versitile sans-serif typeface with cross stitches. The use of both thin thread (60) and thin needle (60) are mandatory."
-msgstr ""
+msgstr "Sportief, veelzijdig schreefloos lettertype met kruissteken. Het gebruik van zowel dun garen (dikte 60) als een dunne naald (maat 60) is verplicht."
 
 #. description of font in fonts/abecedaire
 #: inkstitch-fonts-metadata.py:8
@@ -123,7 +123,7 @@ msgstr "Apex Simple Small AGS is een aangepaste versie van Apex Simple AGS die e
 #. description of font in fonts/art_nouveau
 #: inkstitch-fonts-metadata.py:38
 msgid "Art nouveau  satin font"
-msgstr ""
+msgstr "Art nouveau lettertype in satijn stijl"
 
 #. description of font in fonts/auberge_marif
 #: inkstitch-fonts-metadata.py:40
@@ -396,7 +396,7 @@ msgstr "Fold Ink/Stitch is een groot lettertype met drie-voudige en vijf-voudige
 #. description of font in fonts/genesis
 #: inkstitch-fonts-metadata.py:144
 msgid "An Art Deco-inspired font supporting uppercase Greek and English letters and symbols."
-msgstr ""
+msgstr "Een op Art Deco geïnspireerd lettertype dat hoofdletters uit het Griekse en Engelse alfabet, evenals symbolen, ondersteunt."
 
 #. description of font in fonts/geneva_rounded
 #: inkstitch-fonts-metadata.py:146
@@ -456,7 +456,7 @@ msgstr "Koru no Kakikomo is een satijn kolom lettertype in Japans schrift. Het b
 #. description of font in fonts/inclusif(ve)
 #: inkstitch-fonts-metadata.py:170
 msgid "Inclusif(ve) is a pretty cross stitch font that includes many ligature aimed at French inclusive gender neutral scripting. \n"
-msgstr ""
+msgstr "Inclusif(ve) is een fraai kruissteek lettertype dat vele ligaturen bevat, bedoeld voor genderneutraal schrijven in het Frans.\n"
 
 #. description of font in fonts/infinipicto
 #: inkstitch-fonts-metadata.py:172
@@ -501,7 +501,7 @@ msgstr "klein kruissteek lettertype afgeleid van een Victoriaans borduuralfabet"
 #. description of font in fonts/kalinux
 #: inkstitch-fonts-metadata.py:188
 msgid "A tiny monospaced satin font"
-msgstr ""
+msgstr "A tiny satijn lettertype met vaste tekenbreedte"
 
 #. description of font in fonts/kum_tsoan_AGS
 #: inkstitch-fonts-metadata.py:190
@@ -1429,7 +1429,7 @@ msgstr "Voer 'Extensies > Ink/Stitch > Problemen oplossen > Problemen met object
 
 #: lib/elements/empty_d_object.py:13
 msgid "EmptyD"
-msgstr ""
+msgstr "LeegD"
 
 #: lib/elements/empty_d_object.py:14
 msgid "There is an invalid object in the document without geometry information."
@@ -4032,7 +4032,7 @@ msgstr "Bepaalt of de instellingen voor alle geselecteerde elementen moeten word
 
 #: lib/gui/cross_stitch_assistant.py:170
 msgid "Pixelate"
-msgstr ""
+msgstr "Pixeleren"
 
 #: lib/gui/cross_stitch_assistant.py:172
 msgid "Defines whether the outlines of selected fill shapes should be pixelated or not."
@@ -4048,7 +4048,7 @@ msgstr "Voeg knooppunten toe op de horizontale raster afstand"
 
 #: lib/gui/cross_stitch_assistant.py:193
 msgid "Element handling"
-msgstr ""
+msgstr "Element afhandeling"
 
 #: lib/gui/cross_stitch_assistant.py:196
 msgid "Remove overlaps"
@@ -4152,7 +4152,7 @@ msgstr "Methode voor kleur reductie"
 
 #: lib/gui/cross_stitch_assistant.py:303
 msgid "Median cut"
-msgstr ""
+msgstr "Mediaan verdeling"
 
 #: lib/gui/cross_stitch_assistant.py:303
 msgid "Maxcoverage"
@@ -6545,7 +6545,7 @@ msgstr ""
 
 #: inx/inkstitch_batch_lettering.inx:92
 msgid "Ink/Stitch: batch lettering (.zip)"
-msgstr ""
+msgstr "Ink/Stitch: belettering in batch (.zip)"
 
 #: inx/inkstitch_batch_lettering.inx:93
 msgid "Create a zip with multiple files including embroidered text using Ink/Stitch"
@@ -6687,7 +6687,7 @@ msgstr "Kruis Steek Assistent"
 
 #: inx/inkstitch_cross_stitch_assistant.inx:9
 msgid "Prepare your shapes and document for cross stitching"
-msgstr ""
+msgstr "Bereid je vormen en document voor op kruissteek borduurwerk"
 
 #: inx/inkstitch_cut_satin.inx:3
 msgid "Cut Satin Column"
@@ -8346,7 +8346,7 @@ msgstr "Lettertype map"
 
 #: inx/inkstitch_letters_to_font.inx:57
 msgid "Margin left (mm)"
-msgstr ""
+msgstr "Linkermarge (mm)"
 
 #: inx/inkstitch_letters_to_font.inx:57
 msgid "With \"Use glyph width\" enabled in the json, the margin to the left page border defines the distance between glyphs"
@@ -8746,11 +8746,11 @@ msgstr "Ontwerp opslaan in QCC formaat met Ink/Stitch"
 
 #: inx/inkstitch_output_SEW.inx:3
 msgid "SEW file output"
-msgstr ""
+msgstr "SEW bestand uitvoer"
 
 #: inx/inkstitch_output_SEW.inx:9
 msgid "Save design in SEW format using Ink/Stitch"
-msgstr ""
+msgstr "Sla het ontwerp op in SEW bestand met behulp van Ink/Stitch"
 
 #: inx/inkstitch_output_SVG.inx:3
 msgid "SVG file output"
@@ -8919,11 +8919,11 @@ msgstr "Roodwerk drievoudige loop steek aantal herhalingen"
 
 #: inx/inkstitch_redwork.inx:25
 msgid "Split by color"
-msgstr ""
+msgstr "Op kleur gesplitst"
 
 #: inx/inkstitch_redwork.inx:25
 msgid "Split strokes by colors and generate Redwork for each color."
-msgstr ""
+msgstr "Splits lijnen op basis van kleuren en genereer Redwork voor elke kleur."
 
 #: inx/inkstitch_redwork.inx:30
 msgid "Combine elements"
@@ -9101,7 +9101,7 @@ msgstr "Geen onderborduren"
 
 #: inx/inkstitch_select_elements.inx:39
 msgid "Centerwalk"
-msgstr ""
+msgstr "Midden loop"
 
 #: inx/inkstitch_select_elements.inx:40
 msgid "Contour"
