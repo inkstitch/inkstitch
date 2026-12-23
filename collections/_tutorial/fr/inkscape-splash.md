@@ -1,8 +1,8 @@
 ---
 permalink: /fr/tutorials/inkscape-splash/
-title: "Stitching the Inkscape 1.4 Splash Screen Logo"
+title: "Broder le logo  Inkscape 1.4 Splash Screen"
 language: fr
-last_modified_at: 2024-12-28
+last_modified_at: 2026-12-23
 excerpt: "Original design by Inkonic"
 image: "/assets/images/tutorials/inkscape-splash-1.4/icon.jpg"
 classes: wide
