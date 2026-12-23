@@ -1,6 +1,6 @@
 ---
 permalink: /fr/tutorials/butterfly-template/
-title: "Stitch library butterfly template"
+title: "Modèle pour le papillon de la bibliothèque de points"
 language: fr
 last_modified_at: 2026-06-20
 excerpt: "Modèle pour le papillon de la bibliothèque de points"
