@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Ebene_2"
+   version="1.1"
+   viewBox="0 0 100 50.000002"
+   sodipodi:docname="Box_Eyes.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   width="100mm"
+   height="50mm"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:inkstitch="http://inkstitch.org/namespace">
+  <sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.9734857"
+     inkscape:cx="201.1669"
+     inkscape:cy="116.54506"
+     inkscape:window-width="1920"
+     inkscape:window-height="1131"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="C_white"
+     inkscape:document-units="mm" />
+  <metadata
+     id="metadata3">
+    <inkstitch:min_stitch_len_mm>0.3</inkstitch:min_stitch_len_mm>
+    <inkstitch:collapse_len_mm>11.0</inkstitch:collapse_len_mm>
+    <inkstitch:min_satin_stroke_width_mm>1.0</inkstitch:min_satin_stroke_width_mm>
+    <inkstitch:inkstitch_svg_version>4</inkstitch:inkstitch_svg_version>
+  </metadata>
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs
+     id="defs1">
+    <style
+       id="style1">
+      .st0 {
+        fill: #dfeed5;
+      }
+    </style>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       id="realistic-stitch-filter"
+       x="0"
+       width="1"
+       y="0"
+       height="1"
+       inkscape:auto-region="false">
+      <feGaussianBlur
+         edgeMode="none"
+         stdDeviation="0.9"
+         in="SourceAlpha"
+         id="feGaussianBlur1" />
+      <feSpecularLighting
+         result="result2"
+         surfaceScale="4.29"
+         specularConstant="0.65"
+         specularExponent="1.6"
+         id="feSpecularLighting1">
+        <feDistantLight
+           azimuth="154"
+           elevation="112"
+           id="feDistantLight1" />
+      </feSpecularLighting>
+      <feComposite
+         in2="SourceAlpha"
+         operator="atop"
+         id="feComposite1" />
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         result="result3"
+         k1="0"
+         k2="0.8"
+         k3="1.2"
+         k4="0"
+         id="feComposite2" />
+    </filter>
+  </defs>
+  <g
+     id="C_white"
+     transform="matrix(0.20897 0 0 0.20897 1.4765 17.376)"
+     style="stroke-width:4.78539">
+    <path
+       id="path2587"
+       style="stroke:#dfeed5;stroke-width:1.00000056;stroke-dasharray:3.00000159,1.00000056;fill:none;stroke-dashoffset:0"
+       transform="matrix(1.26613 0 0 1.26613 -7.06561 -83.1507)"
+       d="M368.81306,68.83229  8.7397,68.83899937278485  8.7397,119.82656349998818  8.891238033927394,120.31159460870822  9.62051134553073,120.32776000000001  368.3860520565428,120.32776000000001  368.81306,120.08021995167894  368.81306,69.04212998415674  " />
+    <path
+       class="st0"
+       d="M 463.9,0 H 0 V 73.2 H 463.9 Z M 455.9,8 H 8 V 65.2 H 455.9 Z M -2.2802294,-2.786947 10.64107,10.64107 M 11.654506,62.07291 -2.0268705,74.740851 M 453.25892,62.579628 465.67351,75.754286 M 452.24549,11.907864 466.68694,-2.5335882 M 453.25892,38.257181 H 466.18022 M 233.85019,63.086345 V 75.500927 M 236.63714,10.387711 V -2.0268705 M 13.143871,62.325477 V 77.081604 M -3.3765757,61.683906 10.737981,61.844299 M 11.379552,-3.4355256 V 10.358246 M -3.5369684,11.160209 H 11.219159 M 451.65748,10.03746 V -2.9543475 M 453.74259,12.924529 H 466.574 M 454.38416,62.004691 H 468.01753 M 452.13866,77.241997 452.13866,61.36312"
+       id="path1"
+       style="fill:none;stroke:#222421;stroke-width:1.2661307;stroke-dasharray:none"
+       inkstitch:satin_column="True"
+       inkstitch:satin_method="satin_column"
+       inkstitch:short_stitch_inset="30"
+       inkstitch:short_stitch_distance_mm="0.1"
+       inkstitch:zigzag_spacing_mm="0.2"
+       inkstitch:pull_compensation_percent="0"
+       inkstitch:pull_compensation_mm="0.2"
+       inkstitch:push_compensation_mm="0"
+       inkstitch:reverse_rails="none"
+       inkstitch:swap_satin_rails="False"
+       inkstitch:running_stitch_length_mm="1.5"
+       inkstitch:running_stitch_tolerance_mm="0.1"
+       inkstitch:running_stitch_position="50"
+       inkstitch:start_at_nearest_point="True"
+       inkstitch:end_at_nearest_point="True"
+       inkstitch:random_width_increase_percent="0"
+       inkstitch:random_width_decrease_percent="0"
+       inkstitch:random_zigzag_spacing_percent="0"
+       inkstitch:split_method="default"
+       inkstitch:max_stitch_length_mm="6"
+       inkstitch:random_split_jitter_percent="0"
+       inkstitch:random_split_phase="False"
+       inkstitch:min_random_split_length_mm=""
+       inkstitch:random_seed=""
+       inkstitch:min_stitch_length_mm=".3"
+       inkstitch:min_jump_stitch_length_mm="3"
+       inkstitch:contour_underlay="True"
+       inkstitch:center_walk_underlay="False"
+       inkstitch:contour_underlay_stitch_length_mm="2"
+       inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+       inkstitch:contour_underlay_inset_mm="0.2"
+       inkstitch:contour_underlay_inset_percent="0"
+       inkstitch:zigzag_underlay="False"
+       sodipodi:nodetypes="cccccccccccccccccccccccccccc"
+       inkstitch:force_lock_stitches="True" />
+    <path
+       class="st0"
+       d="M 211.1,36.6 C 203.6,23.3 189.4,15.1 174.1,15.1 158.8,15.1 144.7,23.3 137.2,36.6 144.7,49.8 158.9,58.1 174.1,58.1 189.4,58.1 203.5,49.8 211.1,36.6 M 188.8,36.6 C 188.8,28.5 182.3,21.9 174.1,21.9 166,21.9 159.4,28.5 159.4,36.6 159.4,44.7 165.9,51.3 174.1,51.3 182.3,51.3 188.8,44.7 188.8,36.6 M 161.64293,36.737028 133.26674,37.243746 M 175.07094,23.815729 V 12.414582 M 173.55079,48.898252 V 59.792681"
+       id="path2"
+       style="fill:none;stroke:#222421;stroke-width:1.2661307;stroke-dasharray:none"
+       sodipodi:nodetypes="cscsccsssccccccc"
+       inkstitch:satin_column="True"
+       inkstitch:satin_method="satin_column"
+       inkstitch:short_stitch_inset="30"
+       inkstitch:short_stitch_distance_mm="0.1"
+       inkstitch:zigzag_spacing_mm="0.2"
+       inkstitch:pull_compensation_percent="0"
+       inkstitch:pull_compensation_mm="0.2"
+       inkstitch:push_compensation_mm="0"
+       inkstitch:reverse_rails="none"
+       inkstitch:swap_satin_rails="False"
+       inkstitch:running_stitch_length_mm="1.5"
+       inkstitch:running_stitch_tolerance_mm="0.1"
+       inkstitch:running_stitch_position="50"
+       inkstitch:start_at_nearest_point="True"
+       inkstitch:end_at_nearest_point="True"
+       inkstitch:random_width_increase_percent="0"
+       inkstitch:random_width_decrease_percent="0"
+       inkstitch:random_zigzag_spacing_percent="0"
+       inkstitch:split_method="staggered"
+       inkstitch:max_stitch_length_mm="4"
+       inkstitch:random_split_jitter_percent="0"
+       inkstitch:random_split_phase="False"
+       inkstitch:min_random_split_length_mm=""
+       inkstitch:random_seed=""
+       inkstitch:min_stitch_length_mm=".3"
+       inkstitch:min_jump_stitch_length_mm="3"
+       inkstitch:contour_underlay="True"
+       inkstitch:center_walk_underlay="False"
+       inkstitch:contour_underlay_stitch_length_mm="2"
+       inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+       inkstitch:contour_underlay_inset_mm="0.2"
+       inkstitch:contour_underlay_inset_percent="0"
+       inkstitch:zigzag_underlay="False"
+       inkstitch:split_staggers="2" />
+    <path
+       class="st0"
+       d="M 253.35882,36.6 C 260.85882,23.3 275.05882,15.1 290.35882,15.1 305.65882,15.1 319.75882,23.3 327.25882,36.6 319.75882,49.8 305.55882,58.1 290.35882,58.1 275.05882,58.1 260.95882,49.8 253.35882,36.6 M 275.65882,36.6 C 275.65882,28.5 282.15882,21.9 290.35882,21.9 298.45882,21.9 305.05882,28.5 305.05882,36.6 305.05882,44.7 298.55882,51.3 290.35882,51.3 282.15882,51.3 275.65882,44.7 275.65882,36.6 M 302.81589,36.737028 331.19208,37.243746 M 289.38788,23.815729 V 12.414582 M 290.90803,48.898252 V 59.792681"
+       id="path4"
+       style="fill:none;stroke:#222421;stroke-width:1.2661307;stroke-dasharray:none"
+       sodipodi:nodetypes="cscsccsssccccccc"
+       inkstitch:satin_column="True"
+       inkstitch:satin_method="satin_column"
+       inkstitch:short_stitch_inset="30"
+       inkstitch:short_stitch_distance_mm="0.1"
+       inkstitch:zigzag_spacing_mm="0.2"
+       inkstitch:pull_compensation_percent="0"
+       inkstitch:pull_compensation_mm="0.2"
+       inkstitch:push_compensation_mm="0"
+       inkstitch:reverse_rails="none"
+       inkstitch:swap_satin_rails="False"
+       inkstitch:running_stitch_length_mm="1.5"
+       inkstitch:running_stitch_tolerance_mm="0.1"
+       inkstitch:running_stitch_position="50"
+       inkstitch:start_at_nearest_point="True"
+       inkstitch:end_at_nearest_point="True"
+       inkstitch:random_width_increase_percent="0"
+       inkstitch:random_width_decrease_percent="0"
+       inkstitch:random_zigzag_spacing_percent="0"
+       inkstitch:split_method="staggered"
+       inkstitch:max_stitch_length_mm="4"
+       inkstitch:random_split_jitter_percent="0"
+       inkstitch:random_split_phase="False"
+       inkstitch:min_random_split_length_mm=""
+       inkstitch:random_seed=""
+       inkstitch:min_stitch_length_mm=".3"
+       inkstitch:min_jump_stitch_length_mm="3"
+       inkstitch:contour_underlay="True"
+       inkstitch:center_walk_underlay="False"
+       inkstitch:contour_underlay_stitch_length_mm="2"
+       inkstitch:contour_underlay_stitch_tolerance_mm="0.1"
+       inkstitch:contour_underlay_inset_mm="0.2"
+       inkstitch:contour_underlay_inset_percent="0"
+       inkstitch:zigzag_underlay="False"
+       inkstitch:split_staggers="2" />
+  </g>
+</svg>
