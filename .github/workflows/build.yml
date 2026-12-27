@@ -252,7 +252,7 @@ jobs:
       - name: install deps
         shell: bash
         run: |
-          sudo port-N install gtk3 pkgconfig gobject-introspection geos gettext jq util-linux libiconv
+          sudo port -N install gtk3 pkgconfig gobject-introspection geos gettext jq util-linux libiconv
 
           export LDFLAGS="-L/opt/local/lib"
           export CPPFLAGS="-I/opt/local/include"
