@@ -247,7 +247,7 @@ jobs:
           python-version: '3.11.x'
           cache: 'pip'
       - name: install macports
-      - uses: melusina-org/setup-macports@v1
+        uses: melusina-org/setup-macports@v1
         id: 'macports'
       - name: install deps
         shell: bash
