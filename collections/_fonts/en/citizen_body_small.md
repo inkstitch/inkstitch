@@ -1,7 +1,7 @@
 ---
 title: "Citizen Body Small"
 permalink: /fonts/Citizen_Body_small/
-last_modified_at: 2025-12-25
+last_modified_at: 2026-12-28
 toc: false
 preview_image:
   - url: /assets/images/fonts/citizen_body_small.jpg
