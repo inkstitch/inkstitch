@@ -15,20 +15,15 @@ Watch the installation process for <i class="fab fa-apple"></i> [macOS](https://
 
 ## Download
 
-Download the latest release for your macOS version.
-
-### Ventura and higher
-
 {% assign tag_name = site.github.latest_release.tag_name %}
 {% assign tag_name = tag_name | slice: 1, tag_name.size %}
+
+We support macOS versions up from Monterey (12). We sadly cannot provide a release for older macOS sytems.
+{: .notice--info }
 
 <p><a href="{{ site.github.releases_url }}/latest/download/inkstitch-v{{ tag_name }}-osx-arm64.pkg" class="btn btn--info btn--large"><i class="fa fa-download " ></i> Apple Silicon</a></p>
 
 <p><a href="{{ site.github.releases_url }}/latest/download/inkstitch-v{{ tag_name }}-osx-x86_64.pkg" class="btn btn--info btn--large"><i class="fa fa-download " ></i> Intel</a></p>
-
-### High Sierra (10.13), Mojave (10.14), Catalina (10.15), Big Sur (11), Monterey (12)
-
-<p><a href="{{ site.github.releases_url }}/latest/download/inkstitch-{{ tag_name }}-old-osx-x86_64.pkg" class="btn btn--info btn--large"><i class="fa fa-download " ></i> Intel</a></p>
 
 **Latest release:** [Ink/Stitch v{{ tag_name }} ({{ site.github.latest_release.published_at | date: "%Y-%m-%d"  }})](https://github.com/inkstitch/inkstitch/releases/latest)
 
@@ -41,9 +36,7 @@ Ink/Stitch is an Inkscape extension. Download and install [Inkscape](https://ink
 If you have an arm processor make sure that Rosetta is installed with `softwareupdate --install-rosetta --agree-to-license`
 {: .notice--warning }
 
-**Ventura and higher:** Click on the downloaded file to run the installer.
-
-**High Sierra / Mojave / Catalina / Big Sur / Monterey:** Follow the [instructions for not notarized releases](#xxxx-cannot-be-opened-because-the-developer-cannot-be-verified)
+Click on the downloaded file to run the installer.
 
 Click on `Continue`.
 
@@ -110,6 +103,9 @@ This message is shown for releases for older macOS systems and development relea
 * `Control + Click` on the downloaded file
 * Choose `Open` from the context menu
 * If prompted enter your admin name and password to start the installation programm
+
+For detailed instructions specific to your macOS version, please follow the instructions on the Apple website: [Open a Mac app from an unidentified developer](https://support.apple.com/en-us/guide/mac-help/mh40616/mac).
+{: .notice--info}
 
 ### Installation fails
 

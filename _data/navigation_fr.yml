@@ -68,16 +68,14 @@ docs:
   - title: "Bibliothèque de points"
     url: /fr/docs/stitch-library/
     children:
-      - title: "Point manuel"
-        url: /fr/docs/stitches/manual-stitch/
-      - title: "Point droit"
+      - title: "Point droit / Point triple"
         url: /fr/docs/stitches/running-stitch/
-      - title: "Point triple"
-        url: /fr/docs/stitches/bean-stitch/
       - title: "Broderie ondulée"
         url: /fr/docs/stitches/ripple-stitch/
-      - title: "Zig-Zag (Satin Simple)"
+      - title: "Zig-Zag"
         url: /fr/docs/stitches/zigzag-stitch/
+      - title: "Point manuel"
+        url: /fr/docs/stitches/manual-stitch/
         class: menu-margin-after
       - title: "Colonne Satin"
         url: /fr/docs/stitches/satin-column/
@@ -88,18 +86,20 @@ docs:
       - title: "Satin en Zigzag"
         url: /fr/docs/stitches/zigzag-satin-stitch/
         class: menu-margin-after
-      - title: "Point de remplissage"
+      - title: "Tatami"
         url: /fr/docs/stitches/fill-stitch/
-      - title: "Remplissage selon contour"
-        url: /fr/docs/stitches/contour-fill/
-      - title: "Remplissage guidé"
-        url: /fr/docs/stitches/guided-fill/
-      - title: "Remplissage en méandres"
-        url: /fr/docs/stitches/meander-fill/
       - title: "Remplissage circulaire"
         url: /fr/docs/stitches/circular-fill/
+      - title: "Remplissage selon contour"
+        url: /fr/docs/stitches/contour-fill/
+      - title: "Point de croix"
+        url: /fr/docs/stitches/cross-stitch/
+      - title: "Remplissage guidé"
+        url: /fr/docs/stitches/guided-fill/
       - title: "Remplissage  en dégradé linéaire"
         url: /fr/docs/stitches/linear-gradient-fill/
+      - title: "Remplissage en méandres"
+        url: /fr/docs/stitches/meander-fill/
       - title: "Remplissage tartan"
         url: /fr/docs/stitches/tartan-fill/
         class: menu-margin-after

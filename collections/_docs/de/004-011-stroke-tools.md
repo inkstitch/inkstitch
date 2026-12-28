@@ -86,8 +86,8 @@ Dieses Werkzeug erstellt Geradstiche von der Endposition des ersten Elements zu 
 
 ### Optionen
 
-* Konvertiere nur Sprungstitch die länger sind als der angegebene Wert
-* Konvertiere nur Sprungstitche die kürzer sind als der angegebene Wert
+* Konvertiere Stiche länger aks (mm): bei einem Wert von 0 wird die eigentliche Sprungstichlänge genutzt
+* Konvertiere nur Stiche die kürzer sind (mm): bei einem Wert von 0 ist die Stihlänge nach oben hin nicht begrenzt
 * Verbinde nur Elemente innerhalb einer Gruppe oder einer Ebene
 * Verbinde Elemente mit Fadenschnittbefehl, Stopp-Befehl oder erzwungenen Vernähstichen nicht mit nachfolgenden Elementen
 
@@ -135,6 +135,8 @@ Der Hauptunterschied zum `Automatisch geführtem Laufstich` ist, dass jede Linie
 * Redwork Mehrfach-Geradstitch Anzahl der Wiederholungen
 
   Wendet den Wert für [Mehrfach-Geradstitch Anzahl der Wiederholungen](/de/docs/stitches/bean-stitch/) auf die Deckstiche an (nicht auf die Unterpfade).
+
+* Elemente nach Farbe sortieren: bearbeitet jede Farbe unabhängig voneinander
 
 * Elemente kombinieren: Kombiniere aufeinanderfolgende Elemente desselben Typs
 * Originalpfade behalten: legt fest, ob Originalpfade gelöscht werden sollen oder nicht

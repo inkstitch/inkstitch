@@ -1,7 +1,7 @@
 ---
 title: "Dépannage"
 permalink: /fr/docs/troubleshoot/
-last_modified_at: 2024-04-27
+last_modified_at: 2026-07-26
 toc: true
 ---
 ## Dépistage de problèmes avec des objets {#troubleshoot-objects}
@@ -14,6 +14,7 @@ Ink/Stitch est livré avec une extension de dépannage, conçue pour vous aider 
 
 * (Optionnel) Sélectionnez les objets que vous souhaitez tester. Si vous n'en sélectionnez aucun, l'ensemble du document sera testé.
 * Lancer `Extensions > Ink/Stitch > Résolution de problèmes > Dépistage de problèmes avec des objets`
+* Choisissez ce que vous voulez détecter : erreurs, avertissements, ou aavertissements sur les types d'objet. 
 
 Vous recevrez soit un message indiquant qu'aucune erreur ne peut être trouvée, soit un nouveau calque contenant les informations de dépannage sera ajouté à votre document SVG. Utilisez le panneau des objets(Ctrl + Shift + O) pour supprimer le calque une fois que vous avez terminé.
 
@@ -34,6 +35,8 @@ Cette extension affiche des informations sur divers paramètres des éléments d
 
 ![Element info](/assets/images/docs/en/element_info.png)
 
+Le bouton 'Copier' de l'onglet d'aide permet de copier toutes les informations dans le presse papier.
+
 
 ## Supprimer tous les paramètres de broderie {#remove-embroidery-settings}
 
@@ -51,6 +54,8 @@ Cette extension supprimera les paramètres de broderie de votre broderie toute e
 
 Parfois vous trouverez de très petites formes et des objets laissés par les différentes opération effectuées pendant la conception de votre fichier svg.
 Ink/Stitch  offre une fonction de nettoyage de votre document qui empêche ces objets de causer des problèmes.
+
+Si vous sélectionnez des éléments avant d'utiliser cette extension, le nettoyage ne s'appliquera qu'aux éléments sélectionnés. En l'absence de sélection, le nettoyage s'appliquera à l'ensemble du document.
 
 * Exécutez `Extensions > Ink/Stitch > Résolution de problèmes > Nettoyer le document...`
 * Choisissez quels types d'objets doivent être supprimés et définissez un seuil

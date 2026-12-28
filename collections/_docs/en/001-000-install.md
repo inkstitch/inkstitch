@@ -2,7 +2,7 @@
 title: "Install Ink/Stitch"
 permalink: /docs/install/
 excerpt: "How to quickly install Ink/Stitch."
-last_modified_at: 2025-06-09
+last_modified_at: 2026-04-08
 toc: false
 classes:
     - wide
@@ -17,5 +17,5 @@ classes:
 
 ## Manual Setup
 
-It is possible to install Ink/Stitch manually. It is not recommended though - unless you want to help developing the extension.
-In this case, please have a look at the [developer documentation](/developers/inkstitch/manual-setup/) section.
+If you'd like to help developing Ink/Stitch, install the plugin using the [manual install](/developers/inkstitch/manual-setup/) instructions.
+

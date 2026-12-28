@@ -1,0 +1,2603 @@
+categories:
+  - id: general
+    en: General Settings
+    de: Allgemeine Einstellungen
+    fr: Paramètres généraux
+  - id: repeats
+    en: Repeats
+    de: Widerholungen
+    fr: Répétitions
+  - id: length_position
+    en: Stitch length and placement
+    de: Stichlänge und Position
+    fr: Longueur et emplacement des points
+    subs:
+      - id: stitch_length
+        en: Stitch length
+        de: Stichlänge
+        fr: Longueur du point
+      - id: split_stitches
+        en: Split stitches
+        de: Zwischenstiche
+        fr: Découpage des points
+      - id: short_stitch
+        en: Short stitches
+        de: Kurzstiche
+        fr: Points Courts
+      - id: pattern
+        en: Stitch placement / Pattern
+        de: Stichpositionierung / Muster
+        fr: Stitch placement / Motif
+      - id: compensation
+        en: Pull compensation
+        de: Verzugsausgleich
+        fr: Compensation d’étirement
+      - id: satin_width
+        en: Satin width
+        de: Breite der Satinsäule
+        fr: Satin width
+      - id: size
+        en: Size
+        de: Größe
+        fr: Size
+      - id: density
+        en: Density
+        de: Dichte
+        fr: Densité
+      - id: travel
+        en: Travel stitches
+        de: Verbindungsstiche
+        fr: chemins de liaison
+      - id: random
+        en: Randomizing
+        de: Randomisierung
+        fr: Randomisation
+  - id: direction
+    en: Stitch direction, starting and ending position
+    de: Stichrichtung, Start- und Endposition
+    fr: Stitch direction, starting and ending position
+  - id: lock
+    en: Lock stitches
+    de: Vernähstiche
+    fr: Points d’arrêt
+  - id: commands
+    en: Commands
+    de: Befehle
+    fr: Commandes
+
+
+
+params:
+  - name: satin_column
+    category: general
+    applies-to:
+      - running-stitch
+      - ripple-stitch
+      - zigzag-stitch
+      - manual-stitch
+    en:
+      title: Running stitch along paths
+      description: Must be selected to use these settings.
+    de:
+      title: Geradstich
+      description: Muss aktiviert sein, damit diese Einstellungen wirksam werden.
+    fr:
+      title: Points droits le long des chemins
+      description: Doit être activé pour que ces paramètres prennent effet
+
+  # Geradstich
+
+  - name: stroke_method
+    category: general
+    applies-to:
+      - running-stitch
+      - ripple-stitch
+      - zigzag-stitch
+      - manual-stitch
+    en:
+      title: Method
+      description: Determines which stitch type to use.
+      add-descr:
+        - stitch-type: running-stitch
+          info: Select `Running stitch / Bean stitch`
+        - stitch-type: ripple-stitch
+          info: Select `Ripple stitch`
+        - stitch-type: zigzag-stitch
+          info: Select `ZigZag Stitch`
+        - stitch-type: manual-stitch
+          info: Select `Manual stitch`
+    de:
+      title: Methode
+      description: Bestimmt welche Stichart verwendet wird.
+      add-descr:
+        - stitch-type: running-stitch
+          info: "`Geradstich / Mehrfachgeradstich` auswählen"
+        - stitch-type: ripple-stitch
+          info: "`Ripple-Stich` auswählen"
+        - stitch-type: zigzag-stitch
+          info: "`Zickzack-Stich` auswählen"
+        - stitch-type: manual-stitch
+          info: "`Manuelle Stichpositionierung` auswählen"
+    fr:
+      title: Méthode
+      description: Determines which stitch type to use.
+      add-descr:
+        - stitch-type: running-stitch
+          info: Choisir `Point droit / Point multiple`
+        - stitch-type: ripple-stitch
+          info: Choisir `Broderie Ondulée`
+        - stitch-type: manual-stitch
+          info: Choisir `Point manuel`
+
+  - name: manual_pattern_placement
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Manual stitch placement
+      description: If selected, extra stitches will not be added to the original ripple pattern and the running stich length value will be ignored.
+    de:
+      title: Manuelle Stichpositionierung
+      description: Es werden keine zusätzlichen Stiche zum Originalmuster hinzugefügt. Der Wert für die Stichlänge wird nicht beachtet.
+    fr:
+      title: Placement manuel de points
+      description: Aucun point ne sera ajouté au motif de départ, chaque motif sera traité comme un point manuel et la longueur du point droit sera ignoré.
+
+  - name: running_stitch_length_mm
+    category: stitch_length
+    applies-to:
+      - running-stitch
+      - ripple-stitch
+    en:
+      title: Running stitch length
+      description: |
+        Determines the length of stitches (mm). By entering multiple values, it is possible to define a custom stitch length pattern.
+        For instance `2 4`  will create stitches of length alternatively 2 and 4 mm.
+    de:
+      title: Stichlänge
+      description: |
+        Länge der Stiche (mm). Durch Eingabe mehrerer Werte kann ein Stichlängenmuster erstellt werden.
+        Beispielsweise werden bei einem Wert von `2 4` eine Abfolge von Stichen erstellt, die abwechselnd eine Länge von 2mm und 4mm haben.
+    fr:
+      title: Longueur du point droit
+      description: |
+        Détermine la longueur des points (mm). En saisissant plusieurs valeurs, il est possible de définir un motif répétitif personnalisé.
+        Par exemple, `2 4` créera des points de longueur 2 et 4 mm en alternance.
+
+  - name: running_stitch_tolerance_mm
+    category: stitch_length
+    applies-to:
+      - running-stitch
+      - ripple-stitch
+      - satin_center_underlay
+      - satin_contour_underlay
+      - circular_fill
+      - contour_fill
+      - guided_fill
+      - meander_fill
+    en:
+      title: Running stitch tolerance
+      description: Determines the acceptable distance from the path. A lower tolerance will bring the stitches closer together. A higher tolerance allows for stitches to be farther away from the path.  A higher tolerance may mean sharp corners may be rounded.
+      image:
+        url: /assets/images/docs/run-tolerance.jpg
+        alt: 
+        title: 
+    de:
+      title: Geradstich Toleranz
+      description: Alle Stiche müssen innerhalb dieser Distanz zum Pfad liegen. Eine niedrigere Toleranz verkürzt die Stiche. Eine höhere Toleranz kann scharfe Ecken abrunden.
+      image:
+        url: /assets/images/docs/run-tolerance.jpg
+        alt: 
+        title: 
+    fr:
+      title: Tolerance du point droit
+      description: Les points ne peuvent pas être éloignés du chemin de plus que cette distance. Une tolerance basse peut impliquer des points plus courts dans les courbes. Une tolerance haute entraine un arrondissement des angles aigus.
+      image:
+        url: /assets/images/docs/run-tolerance.jpg
+        alt: 
+        title: 
+
+  # Ripple
+
+  - name: line_count
+    category: density
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Number of lines
+      description: Determines the number of ripples. Increasing the number of lines will increase the density of the lines.
+      image: 
+        url: /assets/images/docs/ripple_only_lines.svg
+        alt: Line count
+        title: Line count
+    de:
+      title: Anzahl der Linien
+      description: "Anzahl der Wiederholungen der Ripple-Form. Voreinstellung: 10."
+      image: 
+        url: /assets/images/docs/ripple_only_lines.svg
+        alt: Anzahl der Linien
+        title: Anzahl der Linien
+    fr:
+      title: Nombre de lignes
+      description: Choisir le nombre de réplications de l'ondulation dans la broderie. La valeur par défaut est 10.
+      image: 
+        url: /assets/images/docs/ripple_only_lines.svg
+        alt: Nombre de lignes
+        title: Nombre de lignes
+
+  - name: min_line_dist_mm
+    category: density
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Minimum line distance
+      description: Sets the minimum distance between each line. Overrides the number of lines setting.
+    de:
+      title: Minimaler Linienabstand
+      description: Diese Einstellung überschreibt den Wert "Anzahl der Linien"
+    fr:
+      title: Distance minimum entre les lignes
+      description: Est prioritaire sur le nombre de lignes
+
+  - name: satin_guide_pattern_position
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Pattern position
+      description: |
+        Pattern position for satin guided ripples:
+        * Line count / Minimum line distance (default): uses either the value for line count or minium line distance (if given)
+        * Render at rungs renders a pattern at each rung
+        * Adaptive + Minimum line distance: adapts the pattern distance according to it's size
+    de:
+      title: Musterposition
+      description: |
+        Musterposition für Satinsäulen-geführte Ripplestiche
+        * Anzahl der Linien / Minimaler Linienabstand (Standard): nutzt entweder den Wert für die Linienanzahl oder - wenn angegeben - den minimalen Linienabstand
+        * Muster an Richtungsvektoren positionieren: positioniert ein Muster an jedem Richtungsvektor
+        * Adaptiv + minialer Linienabstand passt den Abstand der Muster an die jweilige Skalierung an
+    fr:
+      title: Position des ondulations
+      description: |
+        Position des ondulations lorsque guidées par un satin.
+        * Nombre de lignes / Distance entre les lignes (valeur par défaut): utilise soit la valeur du nombre de lignes ou la distance minimum entre les lignes si elle a été définie.
+        * Rendu aux traverses une ondulation à chaque traverse seulement
+        * Adaptatif et distance minimum entre les lignes adapte la distance entre les ondulations selon leur taille
+
+  - name: skip_start
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: |
+        Skip first lines
+        Skip last lines 
+      description: Set the number of lines to skip (do not embroider) at the and/or end of the run.
+      image: 
+        url: /assets/images/docs/ripple_only_skip.svg
+        alt: Ripples with skip values
+        title: Ripples with skip values
+    de:
+      title: |
+        Erste Linien überspringen
+        Letzte Linien überspringen
+      description: Die ersten / letzten Ripple-Wiederholungen werden übersprungen und die Gesamtanzahl der Wiederholungen verringert sich.
+      image: 
+        url: /assets/images/docs/ripple_only_skip.svg
+        alt: Ripple mit übersprungen Linien am Start / Ende
+        title: Ripple mit übersprungen Linien am Start / Ende
+    fr:
+      title: |
+        Sauter les premières lignes
+        Sauter les dernières lignes
+      image: 
+        url: /assets/images/docs/ripple_only_skip.svg
+        alt: Sauter
+        title: Sauter
+      description: Set the number of lines to skip (do not embroider) at the and/or end of the run.
+
+  - name: flip_copies
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Flip every second line
+      description: "Linear ripple only: whether to flip the pattern every second line or not"
+    de:
+      title: Jede zweite Reihe umkehren
+      description: "Nur für lineare Ripples: bestimmt ob jede zweite Reihe des Musters in umgekehrter oder immer in gleicher Richtung verläuft"
+    fr:
+      title: Inverser une ligne sur deux
+      description: "Seulement pour des ondulations linéaires: inverser les ondulations une fois sur deux ou pas."
+
+  - name: exponent
+    category: density
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Line distance exponent
+      image: 
+        url: /assets/images/docs/ripple_only_exponent.svg
+        alt: Exponent
+        title: Exponent
+      description: |
+        Doesn't apply to satin guided ripples
+        * Default 1: constant distance between lines
+        * Value > 1: the space between two consecutive replications increases
+        * Value < 1: the space between two consecutive replications decreases
+    de:
+      title: Linienabstand Exponent
+      image: 
+        url: /assets/images/docs/ripple_only_exponent.svg
+        alt: Exponent
+        title: Exponent
+      description: |
+        Gilt nicht für Satinsäulen-geführte Ripples
+        * Voreinstellung 1: der Abstand zwischen den Linien ist konstant
+        * Wert > 1: der Abstand zwischen den Linien erhöht sich sukzessiv
+        * Wert < 1: der Abstand zwischen den Linien erringert sich
+    fr:
+      title: Exposant de la distance entre les lignes
+      image: 
+        url: /assets/images/docs/ripple_only_exponent.svg
+        alt: Exposant
+        title: Exposant
+      description: |
+        Ne s'applique pas aux ondulations guidées par un satin
+        * La valeur par défaut de 1 espace les réplications de manière constante
+        * Avec une valeur supérieure à 1 l'espace entre deux réplications consécutives augmente au fur et à mesure qu'on s'éloigne du chemin qui définit l'ondulation
+        * Avec une valeur inférieure à 1 l'espace entre deux réplications consécutives diminue au fur et à mesure qu'on s'éloigne du chemin qui définit l'ondulation.
+
+  - name: flip_exponent
+    category: density
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Flip exponent
+      description: Exchange role of first and last line in the computation of line distance
+    de:
+      title: Exponent umkehren
+      description: Kehrt den Effekt des Exponent-Wertes um.
+    fr:
+      title: Inverser effet exposant
+      description: Échange le rôle de la première et de la dernière réplication pour le calcul de la distance entre les réplications
+
+  - name: reverse
+    category: direction
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Reverse
+      description: Flip start and end point and run the path in revese direction
+    de:
+      title: Umkehren
+      description: Start- und Endpunkt vertauschen. Läuft den Pfad in umgekehrte Richtung ab.
+    fr:
+      title: Changer le sens
+      description: Intervertit le début et la fin
+
+  - name: grid_size_mm
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Grid size
+      description: If the size is strictly positive a grid effect is added. The grid size controls how far apart the new lines are.
+      image:
+        url: /assets/images/docs/ripple_only_grid.svg
+        alt: Grid
+        title: grid
+    de:
+      title: Größe des Gitters
+      description: Fügt quer verlaufende Linien hinzu, die zu einem Gittereffekt führen. Die Größe des Gitters kann auch Auswirkungen auf die Genauigkeit des Linienverlaufs haben.
+      image:
+        url: /assets/images/docs/ripple_only_grid.svg
+        alt: 
+        title: 
+    fr:
+      title: Taille de la grille
+      description: Si une distance positive est spécifiée, les ondulations de la broderie sont complétées en une "grille", par un chemin "perpendiculaire" aux ondulations. Le paramètre contrôle l'écart de ces perpendiculaires. Intervertir n'a pas d'influence sur ce paramètre.
+      image:
+        url: /assets/images/docs/ripple_only_grid.svg
+        alt: 
+        title: 
+
+  - name: grid_first
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Stitch grid first
+      description: Reverse the stitch path, so that the grid is stitched first.
+    de:
+      title: Gitter zuerst sticken
+      description: Dreht den Stickpfad um, so dass da Gitter zuerst gestickt wird
+    fr:
+      title: Broder d'abord la grille
+      description: Brode en sens inverse de telle sorte que la grille est brodée en premier.
+
+  - name: scale_axis
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Scale axes
+      description: guided ripple only
+    de:
+      title: Skalieren
+      description: Nur für geführte Ripples
+    fr:
+      title: Mettre à l'echelle sur l'axe
+      description: seulement pour des ondulations guidées.
+
+  - name: scale_start
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Starting scale
+      description: |
+        Size of the first copy of the line in percent.
+        For guided ripple only
+    de:
+      title: Start-Skalierung
+      description: |
+        Skalierung der ersten Linie in Prozent.
+        Nur für geführte Ripples.
+    fr:
+      title: Démarrer à
+      description: |
+        Taille de la première ondulation en pourcentage.
+        Seulement pour des ondulations guidées
+
+  - name: scale_end
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Ending scale
+      description: |
+        Size of the last copy of the line in percent.
+        For guided ripple only 
+    de:
+      title: End-Skalierung
+      description: |
+        Skalierung der letzten Linie in Prozent.
+        Nur für geführte Ripples.
+    fr:
+      title: Finir à
+      description: |
+        Taille de la dernière ondulation en pourcentage.
+        Seulement pour des ondulations guidées
+
+  - name: rotate_ripples
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Rotate
+      description: For guided ripple only
+    de:
+      title: Rotieren
+      description: Nur für geführte Ripples
+    fr:
+      title: Tourner
+      description: Seulement pour des ondulations guidées
+
+  - name: join_style
+    category: pattern
+    applies-to:
+      - ripple-stitch
+    en:
+      title: Join Style
+      description: "for non circular ripple, how the ripples are joined : Flat(top) or Point(bottom)"
+      image:
+        url: /assets/images/docs/flat_or_point.svg
+        alt: 
+        title: 
+    de:
+      title: Kantenstil
+      description: "Verbindungen zwischen den Linien: flach (oben) oder spitz (unten). Nur für offene Ripples."
+      image:
+        url: /assets/images/docs/flat_or_point.svg
+        alt: 
+        title: 
+    fr:
+      title: Style de Jointure
+      description: Pour des ondulations ouvertes,les réplications peuvent être jointes par un segment (en haut) ou en un seul point (en bas)
+      image:
+        url: /assets/images/docs/flat_or_point.svg
+        alt: 
+        title: 
+
+  - name: max_stitch_length_mm
+    category: stitch_length
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+      - satin_zigzag_underlay
+    en:
+      title: Maximum stitch length
+      description: Stitches wider than this will be split up (split stitches).
+      image:
+        url: /assets/images/docs/params-satin-maximum_stitch_length.png
+        alt: 
+        title: 
+    de:
+      title: Maximale Stichlänge
+      description: Stiche die diesen Wert übersteigen, werden geteilt.
+      image:
+        url: /assets/images/docs/params-satin-maximum_stitch_length.png
+        alt: 
+        title: 
+    fr:
+      title: Longueur maximale du point
+      description: Les points plus longs seront découpés en plusieurs points.
+      image:
+        url: /assets/images/docs/params-satin-maximum_stitch_length.png
+        alt: 
+        title: 
+
+  - name: split_method
+    category: split_stitches
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Split Method
+      description: |
+        Split stitches apply, when a maximum stitch length is set and the stitch length exceeds this value. Options:
+        * default
+        * Simple
+        * Staggered
+      image:
+        url: /assets/images/docs/param_split_satin.png
+        alt: 
+        title: 
+    de:
+      title: Zwischenstich-Methode
+      description: |
+        Zwischenstiche werden gesetzt, wenn ein Wert für die maximale Stichlänge festgelegt wurde und die Stichlänge diesen Wert überschreitet. Optionen:
+        * Standard
+        * Einfach
+        * Stichversatz
+      image:
+        url: /assets/images/docs/param_split_satin.png
+        alt: 
+        title: 
+    fr:
+      title: Méthode de découpage
+      description: |
+        Split stitches apply, when a maximum stitch length is set and the stitch length exceeds this value. Options:
+        * Par défaut
+        * Simple
+        * Décalé
+      image:
+        url: /assets/images/docs/param_split_satin.png
+        alt: 
+        title: 
+
+  - name: random_split_jitter_percent
+    category: split_stitches
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Random Jitter for split stitches
+      description: Randomizes split stitch length if random phase is enabled, stitch position if disabled.
+      image:
+        url: /assets/images/docs/params-satin-random-split-stitch-jitter.png
+        alt: 
+        title: 
+    de:
+      title: Zufälliges Zittern für Zwischenstiche
+      description: |
+        Wenn die Option für randomisierte Zwischenstiche aktiviert ist, wird die Stichlänge für Zwischenstiche randomisiert.
+        Ist die Option deaktiviert, bezieht sich der Wert auf die Zwischenstich-Positionen
+      image:
+        url: /assets/images/docs/params-satin-random-split-stitch-jitter.png
+        alt: 
+        title: 
+    fr:
+      title: Déplacement aléatoire pour le découpage des points
+      description: Si le découpage totalement aléatoire des points est activé, ce paramètre rend la longueur du point aléatoire, sinon, le déplacement aléatoire du découpage se fait autour de sa position normale
+      image:
+        url: /assets/images/docs/params-satin-random-split-stitch-jitter.png
+        alt: 
+        title: 
+
+  - name: random_split_phase
+    category: split_stitches
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+    en:
+      title: Random Phase for split stitches
+      description: Controls whether split stitches are centered or with a random phase (which may increase stitch count).
+    de:
+      title: Randomisierte Zwischenstiche
+      description: Kontrolliert ob die Zwischenstiche mittig liegen oder sich zufällig über die Stichkänge verteilen (dies kann ggf. die Stichanzahl erhöhen).
+    fr:
+      title: Découpage totalement aléatoire des points
+      description: Si activé, le découpage des points est totalement aléatoire (ce qui risque de modifier le nombre de points par zig (ou par zag)), sinon, le nombre de points par zig est conservé, mais leur position sur le zig peut varier du déplacement aléatoire paramétré.
+
+  - name: split_staggers
+    category: split_stitches
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+    en:
+      title: Stagger this many times before repeating
+      description: |
+        Stitches are staggered so that neighboring rows of stitches don't all fall in the same column (which would create a distracting valley effect).
+        Setting this dictates the length of the cycle by which successive stitch rows are staggered.
+        Fractional values are allowed and can have less visible diagonals than integer values.
+        **Active only when split method is staggered**
+      image:
+        url: /assets/images/docs/params-fill-stagger.png
+        alt: 
+        title: 
+    de:
+      title: Stichversatz
+      description: |
+        Die Einstellung bestimmt, wie viele Reihen die Stiche voneinander entfernt sind, bevor sie in die gleiche Position münden.
+        Dezimalwerte sind zulässig und zeigen weniger deutliche Diagonalen im Stickbild.
+        Die Einstellung bezieht sich auf die Zwischenstichmethode "Stichversatz".
+      image:
+        url: /assets/images/docs/params-fill-stagger.png
+        alt: 
+        title: 
+    fr:
+      title: Décaler les découpages de points autant de fois avant de répéter
+      description: |
+        Les points sont décalés de manière à ce que les rangées de points voisines ne tombent pas toutes dans la même colonne (ce qui créerait un effet de vallée).
+        Ce paramètre détermine la longueur du cycle de décalage des rangées.
+        N'est actif qu'avec l'option de découpage "décalé".
+      image:
+        url: /assets/images/docs/params-fill-stagger.png
+        alt: 
+        title: 
+
+  # Zigzag
+
+  - name: zigzag_angle
+    category: pattern
+    applies-to:
+      - zigzag-stitch
+    en:
+      title: Zig-zag angle
+      description: Creates spoke/radial effects on curves by rotating the zig-zag direction by this angle (degrees).
+    de:
+      title: Zickzack Winkel
+      description: Erzeugt einen Strahleneffekt bei Kurven, indem die Zickzack-Richtung um diesen Winkel gedreht wird (Grad).
+    fr:
+      title: Angle du Zig-Zag
+      description: Tourner la direction des zig-zags de cet angle (en degrés). Crée des effets de rayons sur les courbes.
+
+  - name: stroke_pull_compensation_mm
+    category: compensation
+    applies-to:
+      - zigzag-stitch
+    en:
+      title: Pull compensation
+      description: |
+        Zigzag stitches pull the fabric together, resulting in a column narrower than you draw in Inkscape.
+        This widens the zigzag line. You can use it to change the width of your zigzag. Negative values are allowed.
+    de:
+      title: Zugausgleich
+      description: |
+        Zickzack-Stitche ziehen den Stoff zusammen und werden dadurch schmaller als in Inkscape gezeichnet.
+        Diese Einstellung erweitert die Zickzack-Linie. Negative Werte sind erlaubt und haben den gegenteiligen Effekt.
+    fr:
+      title: Compensation d'étirement
+      description: |
+        Peut-être utilisée pour modifier la largeur du zigzag, s'ajoute  à la largeur définie par l'épaisseur du trait.
+        Peut être négative
+
+  # Manual
+
+  - name: max_stitch_length_mm
+    category: stitch_length
+    applies-to:
+      - manual-stitch
+    en:
+      title: Max stitch length
+      description: Stitches longer than this will be subdivided. Leave empty for no subdivision.
+    de:
+      title: Maximale Stitchlänge
+      description: |
+        Unterteilt Stiche die länger sind als dieser Wert. Leer lassen für keine Unterteilungen.
+        Kurze Stiche werden entsprechend den [Einstellungen](/docs/preferences/) herausgefiltert.
+    fr:
+      title: Longueur maximum de point
+      description: Les points plus longs seront subdivisés. Laissez vide si vous ne souhaitez pas de subdivision.
+
+  # Satin column
+
+  - name: satin_column
+    category: general
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Custom satin column
+      description: Must be enabled for these settings to take effect.
+    de:
+      title: Benutzerdefinierte Satinsäule
+      description: Muss aktiviert sein, damit diese Einstellungen wirksam werden.
+    fr:
+      title: Colonne de satin personnalisée
+      description: Doit être activé pour que ces paramètres prennent effet
+
+  - name: satin_method
+    category: general
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Method
+      description: 
+      add-descr:
+        - stitch-type: satin
+          info: Select `Satin Column`
+        - stitch-type: e-stitch
+          info: Select `E-Stitch`
+        - stitch-type: s-stitch
+          info: Select `S-Stitch`
+        - stitch-type: zigzag-satin
+          info: Select `Zigzag`
+    de:
+      title: Methode
+      description: 
+      add-descr:
+        - stitch-type: satin
+          info: "`Satinsäule` auswählen"
+        - stitch-type: e-stitch
+          info: "`E-Stitch` auswählen"
+        - stitch-type: s-stitch
+          info: "`S-Stitch` auswählen"
+        - stitch-type: zigzag-satin
+          info: "`Zickzack` auswählen"
+    fr:
+      title: Méthode
+      description: 
+      add-descr:
+        - stitch-type: satin
+          info: Choisir `Colonne Satin`
+        - stitch-type: e-stitch
+          info: Choisir `Point en E`
+        - stitch-type: s-stitch
+          info: Choisir `Point en S`
+        - stitch-type: zigzag_satin
+          info: Choisir `Zigzag`
+
+  - name: short_stitch_distance_mm
+    category: short_stitch
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Short stitch distance
+      description: Shortens stitchen when the distance between consecutive stitches is smaller than this value (mm).
+      image:
+        url: /assets/images/docs/params-satin-short_stitch_distance.png
+        alt: 
+        title: 
+    de:
+      title: Kurzstich-Einzug
+      description: Verkürzt Stiche falls der Abstand zwischen den Stichen schmaler als dieser Wert ist (mm).
+      image:
+        url: /assets/images/docs/params-satin-short_stitch_distance.png
+        alt: 
+        title: 
+    fr:
+      title: Distance des points courts
+      description: Faire des points courts si la distance entre les crêtes est inférieure à cette valeur.
+      image:
+        url: /assets/images/docs/params-satin-short_stitch_distance.png
+        alt: 
+        title: 
+
+  - name: short_stitch_inset
+    category: short_stitch
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Short stitch inset
+      description: |
+        Stitches in areas with high density will be inset by this amount (%)
+        Short stitch inset can take multiple values separated by a space.
+        When multiple values are set, the satin column will use these to level consecutive short stitches 
+      image:
+        url: /assets/images/docs/satin_multiple_short_stitch_inset_values.jpg
+        alt: 
+        title: 
+    de:
+      title: Kurzstich-Einzug
+      description: |
+        Stiche in Bereichen mit hoher Dichte werden um diesen Wert verkürzt (%).
+        Mehrere, durch ein Komma getrennte Eingabewerte ergeben verschiedene Einrückstufen bei direkt aufeinanderfolgenden Einzügen.
+      image:
+        url: /assets/images/docs/satin_multiple_short_stitch_inset_values.jpg
+        alt: 
+        title: 
+    fr:
+      title: Décalage des points courts
+      description: |
+        Les points dans les zones à forte densité seront raccourcis de ce pourcentage.
+        Il est possible d'entrer plusieurs valeurs séparées par un espace, la colonne satin les utilisera alternativement pour décaler les points courts consécutifs.
+      image:
+        url: /assets/images/docs/satin_multiple_short_stitch_inset_values.jpg
+        alt: 
+        title: 
+
+  - name: zigzag_spacing_mm
+    category: density
+    applies-to:
+      - zigzag-stitch
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+      - satin_zigzag_underlay
+      - meander_fill
+    en:
+      title: Zig-zag spacing (peak-to-peak)
+      description: The peak-to-peak distance between zig-zags
+      add-descr:
+        - stitch-type: meander_fill
+          info: A non null value turns the running stitch innto zigzag with the corresponding zigzag spacing.
+      image:
+        url: /assets/images/docs/params-satin-zig-zag-spacing.png
+        alt: 
+        title: 
+    de:
+      title: Zick-Zack Abstand (Spitze zu Spitze)
+      description: Der Abstand von Spitze zu Spitze auf einer gerade Linie
+      add-descr:
+        - stitch-type: meander_fill
+          info: Ein Wert größer als Null nutzt Zick-zack Linien anstelle auf Geradstichen mit dem entsprechenden Zick-Zack-Abstand
+      image:
+        url: /assets/images/docs/params-satin-zig-zag-spacing.png
+        alt: 
+        title: 
+    fr:
+      title: Espacement de Zig-zag
+      description: la distance de crête à crête entre les zig-zag
+      add-descr:
+        - stitch-type: meander_fill
+          info: Une valeur non nulle déclenche la transformation du point droit des méandres en zigzag et en défini l'espacement.
+      image:
+        url: /assets/images/docs/params-satin-zig-zag-spacing.png
+        alt: 
+        title: 
+
+  - name: random_zigzag_spacing_percent
+    category: density
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+    en:
+      title: Random zig-zag spacing percentage
+      description: Amount of random jitter added to zigzag spacing
+      image:
+        url: /assets/images/docs/params-satin-random-zigzag-spacing.png
+        alt: 
+        title: 
+    de:
+      title: Zufallswert Zick-Zack-Abstand (Prozent)
+      description: Maximale randomisierte Abweichung der Stichabstände in Prozent
+      image:
+        url: /assets/images/docs/params-satin-random-zigzag-spacing.png
+        alt: 
+        title: 
+    fr:
+      title: Pourcentage aléatoire pour l'espacement zigzag
+      description: Pourcentage maximum d'augmentation à appliquer à l'espacement zigzag.
+      image:
+        url: /assets/images/docs/params-satin-random-zigzag-spacing.png
+        alt: 
+        title: 
+
+  - name: pull_compensation_percent
+    category: compensation
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Pull compensation (%)
+      description: Additional pull compensation which varies as a percentage of stitch width. Two values separated by a space may be used for an asymetric effect.
+      image:
+        url: /assets/images/docs/params-satin-pull_compensation.png
+        alt: 
+        title: 
+    de:
+      title: Zugausgleich (%)
+      description: Zusätzliche Zugkompensation, die als Prozentwert der ursprünglichen Breite variiert. Zwei durch ein Leerzeichen getrennte Werte können für einen asymmetrischen Effekt verwendet werden.
+      image:
+        url: /assets/images/docs/params-satin-pull_compensation.png
+        alt: 
+        title: 
+    fr:
+      title: Pourcentage de compensation d'étirement
+      description: Compensation d'étirement proportionelle à la largeur du point satin. Deux valeurs séparées par un espace peuvent être utilisées pour un effet asymétrique.
+      image:
+        url: /assets/images/docs/params-satin-pull_compensation.png
+        alt: 
+        title: 
+
+  - name: pull_compensation_mm
+    category: compensation
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Pull compensation (mm)
+      description: |
+        Satin stitches [pull the fabric together](/tutorials/push-pull-compensation/), resulting in a column narrower than you draw in Inkscape.
+        This setting expands each pair of needle penetrations outward from the center of the satin column by a fixed length.
+        Two values separated by a space may be used for an asymetric effect.
+        Negative values lead to the opposite effect.
+      image:
+        url: /assets/images/docs/params-satin-pull_compensation.png
+        alt: 
+        title: 
+    de:
+      title: Zugausgleich (mm)
+      description: |
+        Satinstiche [ziehen den Stoff zusammen](/tutorials/push-pull-compensation/), was zu einer Säule führt, die schmaler ist, als in Inkscape geplant.
+        Diese Einstellung erweitert jedes Nadeleinstichpaar von der Mitte der Satinsäule nach außen.
+        Es muss experimentell bestimmt werden, wie viel Kompensation für deine Kombination aus Stoff, Faden und Stabilisator benötigt wird.
+        Zwei durch ein Leerzeichen getrennte Werte können für einen asymmetrischen Effekt genutzt werden.
+        Ein negativer Wert hat den Gegenteiligen Effekt.
+      image:
+        url: /assets/images/docs/params-satin-pull_compensation.png
+        alt: 
+        title: 
+    fr:
+      title: Compensation d'étirement
+      description: |
+        Les points Satin [resserrent le tissu](/fr/tutorials/push-pull-compensation/), il en résulte une colonne plus étroite que votre dessin dans Inkscape.
+        Ce paramètre étend chaque paire de pénétrations d’aiguilles vers l’extérieur de la colonne satin. Vous devrez expérimentalement déterminer le montant de la compensation en tenant compte de votre tissu, de votre fil et de votre stabilisateur.
+        Deux valeurs séparées par un espace peuvent être utilisées pour un effet asymétrique.
+        Une valeur négative contracte.
+      image:
+        url: /assets/images/docs/params-satin-pull_compensation.png
+        alt: 
+        title: 
+
+  - name: push_compensation_mm
+    category: compensation
+    applies-to:
+      - satin
+    en:
+      title: Push compensation
+      description: |
+        Satin stitches [push out to the ends](/tutorials/push-pull-compensation/), which results into a longer columns than drawn in Inkscape.
+        This settings shortens the column by the given amound (mm) at start and/or end.
+        Two values separated by a space may be used for an asymetric effect.
+        Negative values lead to the opposite effect.
+      image:
+        url: 
+        alt: 
+        title: 
+    de:
+      title: Druckausgleich
+      description: |
+        Satinstiche [drücken sich zu den Enden hin raus](/tutorials/push-pull-compensation/), was zu einer längeren Satinsäule führt, als in Inkscape geplant.
+        Diese Einstellung verkürzt die Säule um den angegebenen Wert (mm) am Anfang und/oder Ende.
+        Zwei durch ein Leerzeichen getrennte Werte können für einen asymmetrischen Effekt genutzt werden.
+        Ein negativer Wert hat den Gegenteiligen Effekt.
+      image:
+        url: 
+        alt: 
+        title: 
+    fr:
+      title: Push compensation
+      description: |
+        Satin stitches [push the fabric out to the ends](/tutorials/push-pull-compensation/), which results into a longer columns than drawn in Inkscape.
+        This settings shortens the column by the given amound (mm) at start and/or end.
+        Deux valeurs séparées par un espace peuvent être utilisées pour un effet asymétrique.
+        Une valeur négative contracte.
+      image:
+        url: 
+        alt: 
+        title: 
+
+  - name: reverse_rails
+    category: direction
+    applies-to:
+      - ripple-stitch
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Reverse rails
+      description: |
+        Enabling this may help if your satin renders very strangely. Options are:
+        * Automatic: detect and fix rails with opposing directions (default)
+        * Don't reverse , disable automatic detection
+        * Reverse first rail
+        * Reverse second rail
+        * Reverse both rails
+      image:
+        url: /assets/images/docs/satin-reverse-rung.png
+        alt: 
+        title: 
+      add-descr:
+        - stitch-type: ripple-stitch
+          info: Takes effect on a satin guide line.
+    de:
+      title: Konturlinien umkehren
+      description: |
+        Außenkonturen der Satin-Führungslinie umkehren. Optionen:
+        * Automatisch: gegenläufige Außenkonturen werden automatisch korrigiert (Standardeinstellung)
+        * Nicht umkehren, deaktiviert automatisches drehen
+        * Erste Konturlinie umkehren
+        * Zweite Konturlinie umkehren
+        * Beide Konturlinien umkehren
+      image:
+        url: /assets/images/docs/satin-reverse-rung.png
+        alt: 
+        title: 
+      add-descr:
+        - stitch-type: ripple-stitch
+          info: Nimmt Bezug auf Satin-Führungslinien.
+    fr:
+      title: Inverser la direction des rails
+      description: |
+        Ceci peut aider si le rendu de votre satin est étrange. Options:
+        * Automatique, valeur par défaut, cherche à détecter et corriger le cas des rails ayant des directions opposées.
+        * Ne pas inverser désactive la détection automatique
+        * Inverser la direction du premier rail
+        * Inverser la direction du second rail
+        * Inverser la direction des deux rails
+      image:
+        url: /assets/images/docs/satin-reverse-rung.png
+        alt: 
+        title: 
+      add-descr:
+        - stitch-type: ripple-stitch
+          info: Takes effect on a satin guide line.
+
+  - name: swap_rails
+    category: direction
+    applies-to:
+      - ripple-stitch
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Swap rails
+      description: Swaps the first and the second rails of a satin column. Affecting which side the thread finishes on as well as any other sided property.
+      add-descr:
+        - stitch-type: ripple-stitch
+          info: Takes effect on a satin guide line.
+    de:
+      title: Seiten umkehren
+      description: Kehrt die Seiten der Satinsäule um (links und rechts). Dies beeinflusst z.B. an welcher Seite der Faden startet und endet. Aber auch jede andere seitenbezogene Einstellung ist hiervon betroffen.
+      add-descr:
+        - stitch-type: ripple-stitch
+          info: Nimmt Bezug auf Satin-Führungslinien.
+    fr:
+      title: Échanger les rails
+      description: Échange les deux rails de la colonne satin, ce qui affecte le côté de fin de broderie ainsi que tous les paramètres asymétriques
+      add-descr:
+        - stitch-type: ripple-stitch
+          info: Takes effect on a satin guide line.
+
+  - name: running_stitch_length_mm
+    category: travel
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag_satin
+      - tatami
+      - circular_fill
+      - guided_fill
+      - linear_gradient_fill
+      - meander_fill
+      - tartan_fill
+    en:
+      title: Stitch length
+      description: Stitch length (in mm) of the underpaths from section to section
+      add-descr:
+        - stitch-type: circular_fill
+          info: For circular fill this is the overall stitch length.
+        - stitch-type: meander_fill
+          info: For meander fill this is the overall stitch length.
+    de:
+      title: Stichlänge
+      description: Stichlänge (in mm) der Unterpfade von Segment zu Segment
+      add-descr:
+        - stitch-type: circular_fill
+          info: Bei der Spiralfüllung ist dies der Wert für die Stichlänge des gesamten Füllelements.
+        - stitch-type: meander_fill
+          info: Bei der Meanderfüllung ist dies der Wert für die Stichlänge des gesamten Füllelements.
+    fr:
+      title: Longueur de point droit
+      description: Longueur du point (in mm) des chemins de dessous (connexions)
+      add-descr:
+        - stitch-type: circular_fill
+          info: Pour le remplissage circulaire il s'agit de longueur du point droit résultant.
+        - stitch-type: meander_fill
+          info: Pour le remplissage en méandres il s'agit de longueur du point droit résultant.
+
+  - name: running_stitch_length_mm
+    category: stitch_length
+    applies-to:
+      - satin_center_underlay
+      - satin_contour_underlay
+    en:
+      title: Stitch length
+      description: Stitch length (in mm)
+    de:
+      title: Stichlänge
+      description: Stichlänge (in mm)
+    fr:
+      title: Longueur de point droit
+      description: Longueur du point (in mm)
+
+  - name: running_stitch_tolerance_mm
+    category: travel
+    applies-to:
+      - satin
+      - tatami
+      - linear_gradient_fill
+      - tartan_fill
+    en:
+      title: Running stitch tolerance
+      description: Determines the acceptable distance from the path. A lower tolerance will bring the stitches closer together. A higher tolerance allows for stitches to be farther away from the path.  A higher tolerance may mean sharp corners may be rounded.
+      image:
+        url: /assets/images/docs/run-tolerance.jpg
+        alt: 
+        title: 
+    de:
+      title: Geradstich Toleranz
+      description: Alle Stiche müssen innerhalb dieser Distanz zum Pfad liegen. Eine niedrigere Toleranz verkürzt die Stiche. Eine höhere Toleranz kann scharfe Ecken abrunden.
+      image:
+        url: /assets/images/docs/run-tolerance.jpg
+        alt: 
+        title: 
+    fr:
+      title: Tolerance du point droit
+      description: Les points ne peuvent pas être éloignés du chemin de plus que cette distance. Une tolerance basse peut impliquer des points plus courts dans les courbes. Une tolerance haute entraine un arrondissement des angles aigus.
+      image:
+        url: /assets/images/docs/run-tolerance.jpg
+        alt: 
+        title: 
+
+  - name: running_stitch_position
+    category: travel
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag_satin
+    en:
+      title: Running stitch position
+      description: Position of underpath from between the rails. 0% is along the first rail, 50% is centered, 100% is along the second rail.
+    de:
+      title: Geradstich Position
+      description: Position der Verbindungslinien zwischen den Außenseiten. 0% liegt genau auf der ersten Seite, 50% in der Mitte, 100% auf der zweiten Seite.
+    fr:
+      title: Position du point droit
+      description: Position du chemin de dessous vis à vis des rails. À 0% il suit le premier rail, à 50% il est centré, à 100% il suit le second rail.
+
+  - name: running_stitch_position
+    category: pattern
+    applies-to:
+      - satin_center_underlay
+    en:
+      title: Running stitch position
+      description: Position of underpath from between the rails. 0% is along the first rail, 50% is centered, 100% is along the second rail.
+    de:
+      title: Geradstich Position
+      description: Position der Verbindungslinien zwischen den Außenseiten. 0% liegt genau auf der ersten Seite, 50% in der Mitte, 100% auf der zweiten Seite.
+    fr:
+      title: Position du point droit
+      description: Position du chemin de dessous vis à vis des rails. À 0% il suit le premier rail, à 50% il est centré, à 100% il suit le second rail.
+
+  - name: start_at_nearest_point
+    category: direction
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag_satin
+    en:
+      title: Start at nearest point
+      description: Start at nearest point to the previous element. A start position command will overwrite this setting.
+    de:
+      title: Automatischer Startpunkt 
+      description: Beginne am nächstgelegenen Punkt zum vorherigen Element. Diese Einstellung überschreibt den manuellen Startpositions-Befehl.
+    fr:
+      title: Départ au point le plus proche
+      description: Commence le plus près possible de l'élément précédent. Une commande début de satin sera prioritaire par rapport à ce choix.
+
+  - name: end_at_nearest_point
+    category: direction
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag_satin
+    en:
+      title: End at nearest point
+      description: End at nearest point to the next element. An end position command will overwrite this setting.
+    de:
+      title: Automatischer Endpunkt
+      description: Ende am nächstgelegenen Punkt zum nächsten Element. Diese Einstellung überschreibt den manuellen Endpositions-Befehl.
+    fr:
+      title: Terminer au point le plus proche
+      description: Termine le plus près possible de l'élément suivant. Une commande fin de satin sera prioritaire par rapport à ce choix.
+
+  - name: random_width_increase_percent
+    category: satin_width
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Random percentage of satin width increase
+      description: Lengthen stitch across rails at most this percent. Two values separated by a space may be used for an asymetric effect.
+      image:
+        url: /assets/images/docs/params-satin-random-width-increase.png
+        alt: 
+        title: 
+    de:
+      title: Zufälliger Prozentwert (Erweitern)
+      description: Verlängert Stiche bis zu maximal diesem Prozentwert. Zwei, durch ein Leerzeichen getrennte Werte können für einen asymmetrischen Effekt genutzt werden.
+      image:
+        url: /assets/images/docs/params-satin-random-width-increase.png
+        alt: 
+        title: 
+    fr:
+      title: Augmentation aléatoire de la largeur du satin (%)
+      description: Élargir le satin d'au plus ce pourcentage. Deux valeurs séparées par un espace peuvent être utilisées pour un effet asymétrique.
+      image:
+        url: /assets/images/docs/params-satin-random-width-increase.png
+        alt: 
+        title: 
+
+  - name: random_width_decrease_percent
+    category: satin_width
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Random percentage of satin width decrease
+      description: Shorten stitch across rails at most this percent. Two values separated by a space may be used for an aysmmetric effect.
+      image:
+        url: /assets/images/docs/params-satin-random-width-decrease.png
+        alt: 
+        title: 
+    de:
+      title: Zufälliger Prozentwert (Schrumpfen)
+      description: Verkürzt Stiche bis zu maximal diesem Prozentwert. Zwei, durch ein Leerzeichen getrennte Werte können für einen asymmetrischen Effekt genutzt werden.
+      image:
+        url: /assets/images/docs/params-satin-random-width-decrease.png
+        alt: 
+        title: 
+    fr:
+      title: Diminution aléatoire de la largeur du satin (%)
+      description: Réduire la largeur du satin d'au plus ce pourcentage. Deux valeurs séparées par un espace peuvent être utilisées pour un effet asymétrique.
+      image:
+        url: /assets/images/docs/params-satin-random-width-decrease.png
+        alt: 
+        title: 
+
+  - name: min_random_split_length_mm
+    category: split_stitches
+    applies-to:
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+    en:
+      title: Minimum length for random-phase split
+      description: Defaults to maximum stitch length. Smaller values allow for a transition between single-stitch and split-stitch.
+    de:
+      title: Minimale Stichlänge für randomisierte Zwischenstiche
+      description: Wenn leer, wird der Wert für die maximale Stichlänge verwendet. Kleinere Werte erlauben einen Übergang von Einzelstich zu Teilstich.
+    fr:
+      title: Longueur minimum du point si découpage totalement aléatoire
+      description: Par défaut, prend la valeur de la longueur maximum du point. Une valeur inférieure permet une meilleure transition entre les points découpés et les points non découpés.
+
+  - name: underlay_inset_mm
+    category: size
+    applies-to:
+      - satin_contour_underlay
+      - satin_zigzag_underlay
+    en:
+      title: Inset distance (fixed)
+      description: |
+        Shrink the outline by a fixed length, to prevent the underlay from showing around the outside of the satin column.
+        Negative values are possible.
+        It is possible to enter two space separated values to define different values for each side
+      add-descr:
+        stitch-type: satin_zigzag_underlay
+        info: "Default: half of contour underlay inset."
+    de:
+      title: Einzug (fest)
+      description: |
+        Einrückung um die Unterlage vollständig von der obenliegenden Schicht zu überdecken.
+        Negative Werte sind möglich.
+        Durch die Eingabe zweier, durch ein Leerzeichen getrennter Werte, können verschiedene Vorgaben für jede Seite erzeugt werden
+      add-descr:
+        stitch-type: satin_zigzag_underlay
+        info: "Voreinstellung: Hälfte des Einzuges der Konturunterlage."
+    fr:
+      title: Décalage de sous-couche contour (fixe)
+      description: |
+        Décale d'une valeur fixe pour couvrir la sous-couche entièrement par la couche supérieure.
+        Les valeurs négatives sont possibles.
+        Il est possible d'entrer deux valeurs séparées par un espace pour un effet asymétrique.
+      add-descr:
+        stitch-type: satin_zigzag_underlay
+        info: Par défaut la moitié de la valeur est appliquée de chaque coté.
+
+  - name: underlay_inset_percent
+    category: size
+    applies-to:
+      - satin_contour_underlay
+      - satin_zigzag_underlay
+    en:
+      title: Inset distance (proportional)
+      description: |
+        Shrink the outline by a proportion of the column width, to prevent the underlay from showing around the outside of the satin column.
+        Negative values are possible.
+        It is possible to enter two space separated values to define different values for each side
+      add-descr:
+        stitch-type: satin_zigzag_underlay
+        info: "Default: half of contour underlay inset."
+    de:
+      title: Einzug (proportional)
+      description: |
+        Rückt die Unterlage um einen Prozentwert der jeweiligen eigentlichen Länge ein. Dies verhindert das entstehen von Lücken um die Satinsäule herum.
+        Negative Werte sind erlaubt.
+        Durch die Eingabe zweier, durch ein Leerzeichen getrennter Werte, können verschiedene Vorgaben für jede Seite erzeugt werden
+      add-descr:
+        stitch-type: satin_zigzag_underlay
+        info: "Voreinstellung: Hälfte des Einzuges der Konturunterlage."
+    fr:
+      title: Décalage de sous-couche contour (proportionel)
+      description: |
+        Décale proportionellement à la largeur du satin pour couvrir la sous-couche entièrement par la couche supérieure.
+        Les valeurs négatives sont possibles.
+        Il est possible d'entrer deux valeurs séparées par un espace pour un effet asymétrique.
+      add-descr:
+        stitch-type: satin_zigzag_underlay
+        info: Par défaut la moitié de la valeur est appliquée de chaque coté.
+
+  # Fill
+
+  - name: fill
+    category: general
+    applies-to:
+      - tatami
+      - circular_fill
+      - contour_fill
+      - cross_stitch
+      - guided_fill
+      - linear_gradient_fill
+      - meander_fill
+      - tartan_fill
+      - legacy-fill
+    en:
+      title: Fill stitching
+      description: Enables or disables fill stitches for the selected object(s)
+    de:
+      title: Fill stitching
+      description: Must be enabled for these settings to take effect.
+    fr:
+      title: Remplissage
+      description: Doit être activé pour que ces paramètres prennent effet.
+
+  - name: fill_underlay
+    category: general
+    applies-to:
+      - tatami-underlay
+    en:
+      title: Underlay
+      description: Must be enabled for these settings to take effect.
+    de:
+      title: Unterlage
+      description: Muss aktiviert sein, damit diese Einstellungen wirksam werden.
+    fr:
+      title: Sous-couche
+      description: Doit être activé pour que ces paramètre fassent effet.
+
+  - name: fill_method
+    category: general
+    applies-to:
+      - tatami
+      - circular_fill
+      - contour_fill
+      - cross_stitch
+      - guided_fill
+      - linear_gradient_fill
+      - meander_fill
+      - tartan_fill
+      - legacy-fill
+    en:
+      title: Fill method
+      description: 
+      add-descr:
+        - stitch-type: tatami
+          info: Select `Tatami`
+        - stitch-type: circular_fill
+          info: Select `Circular Fill`
+        - stitch-type: contour_fill
+          info: Select `Contour Fill`
+        - stitch-type: legacy-fill
+          info: Select `Cross stitch`
+        - stitch-type: guided_fill
+          info: Select `Guided Fill`
+        - stitch-type: linear_gradient_fill
+          info: Select `Linear Gradient Fill`
+        - stitch-type: meander_fill
+          info: Select `Meander Fill`
+        - stitch-type: tartan_fill
+          info: Select `Tartan Fill`
+        - stitch-type: legacy-fill
+          info: Select `Legacy Fill`
+    de:
+      title: Flächenstickerei
+      description: 
+      add-descr:
+        - stitch-type: tatami
+          info: "`Tatami-Füllung` auswählen"
+        - stitch-type: circular_fill
+          info: "`Spiralfüllung` auswählen"
+        - stitch-type: contour_fill
+          info: "`Konturfüllung` auswählen"
+        - stitch-type: cross_stitch
+          info: "`Kreuzstich` auswählen"
+        - stitch-type: guided_fill
+          info: "`Kurvenfüllung` auswählen"
+        - stitch-type: linar_guided_fill
+          info: "`Lineare Verlaufsfüllung` auswählen"
+        - stitch-type: meander_fill
+          info: "`Meanderfüllung` auswählen"
+        - stitch-type: tartan_fill
+          info: "`Tartanfüllung` auswählen"
+        - stitch-type: legacy-fill
+          info: "`Veraltete Füllung` auswählen"
+    fr:
+      title: Méthode de remplissage
+      description: 
+      add-descr:
+        - stitch-type: tatami
+          info: Doit être sur `Remplissage Tatami`.
+        - stitch-type: circular_fill
+          info: Doit être sur `Remplissage circulaire`
+        - stitch-type: contour_fill
+          info: Doit être sur `Remplissage selon contour`
+        - stitch-type: cross_stitch
+          info: Doit être sur `Point de Croix`
+        - stitch-type: guided_fill
+          info: Doit être sur `Remplissage guidé`
+        - stitch-type: meander_fill
+          info: Doit être sur `Remplissage en méandres`
+        - stitch-type: tartan_fill
+          info: Doit être sur `Remplissage Tartan`
+        - stitch-type: legacy-fill
+          info: Doit être sur Remplissage `Manuel Legacy`
+
+  - name: contour_strategy
+    category: pattern
+    applies-to:
+      - contour_fill
+    en:
+      title: Contour Fill Strategy
+      description: |
+        **Inner to outer** (default) is able to fill shapes with bottlenecks
+        **Single spiral** fills a shape with a single spiral from the outside to the inside
+        **Double spiral** fills a shape with a double spiral, starts and ends at the outside border of the shape.
+      image:
+        url: /assets/images/docs/contour-fill-innertoouter-bottlenecks.jpg
+        alt: 
+        title: 
+    de:
+      title: Strategie
+      description: |
+        **Von Innen nach Außen** (Standard) kann auch Formen mit Engpässen füllen
+        **Einfach Spirale** füllt eine Fläche mit einer einfachen Spirale von außen nach innen
+        **Doppelte Spirale** füllt eine Fläche mit einer doppelten Spirale, die Außen beginnt und endet.
+      image:
+        url: /assets/images/docs/contour-fill-spirals.jpg
+        alt: 
+        title: 
+    fr:
+      title: Stratégie de remplissage selon le contour
+      description: |
+        **Intérieur vers extérieur** (valeur par défaut) est capable de remplir des formes avec un goulot d'étranglement
+        **Spirale Simple** remplit une forme avec une spirale unique de l'extérieur vers l'intérieur
+        **Spirale doublel** remplit une forme avec une double spirale, en commençant et terminant sur la frontière extérieure de la forme.
+      image:
+        url: /assets/images/docs/contour-fill-spirals.jpg
+        alt: 
+        title: 
+
+  - name: guided_fill_strategy
+    category: pattern
+    applies-to:
+      - guided_fill
+    en:
+      title: Guided Fill Strategy
+      description: |
+        * Copy( default), top, fill the shape with copies of the guide lines.
+        * Parallel offset, bottom, will ensure that each line is always a consistent distance from its neighbor. Sharp corners may be introduced.
+        * Buffer
+      image:
+        url: /assets/images/docs/guidedfillstrategies.svg
+        alt: 
+        title: 
+    de:
+      title: Strategie
+      description: |
+        * Kopieren (Standard), oben, füllt die Form mit Hilfe von Kopien der Führungslinie.
+        * Parallelverschiebung, unten, stellt sicher, dass die Abstände gleich bleiben (dies kann zu scharfen Kanten führen).
+        * Buffer
+      image:
+        url: /assets/images/docs/guidedfillstrategies.svg
+        alt: 
+        title: 
+    fr:
+      title: Stratégie pour le remplissage guidé
+      description: |
+        * Copier(valeur par défaut), en haut sur le dessin, remplit la forme avec des copies translatées de la ligne guide.
+        * Décalage parallèle, en bas sur le dessin, remplit avec des lignes qui sont calculées à partir de la ligne guide pour que chaque ligne soit a distance constante de la ligne précédente. Cette stratégie peut introduire des angles aigus.
+        * Buffer
+      image:
+        url: /assets/images/docs/guidedfillstrategies.svg
+        alt: 
+        title: 
+
+  - name: expand_mm
+    category: size
+    applies-to:
+      - tatami
+      - circular_fill
+      - contour_fill
+      - cross_stitch
+      - guided_fill
+      - linear_gradient_fill
+      - meander_fill
+      - tartan_fill
+      - legacy-fill
+    en:
+      title: Expand
+      description: Expand the shape before fill stitching, to compensate for gaps between shapes.
+      add-descr:
+        - stitch-type: cross_stitch
+          info: It is recommended to use at least a small expand value (e.g. 0.2) on cross stitch elements.
+      image:
+        url: /assets/images/docs/params-fill-expand.png
+        alt: 
+        title: 
+    de:
+      title: Erweitern
+      description:  Erweitern der Form vor dem Füllstich, um Lücken zwischen den Formen auszugleichen.
+      add-descr:
+        - stitch-type: cross_stitch
+          info: Für den Kreuzstich wird ein kleiner Wert (z.B. 0.1) empfohlen.
+      image:
+        url: /assets/images/docs/params-fill-expand.png
+        alt: 
+        title: 
+    fr:
+      title: Élargir
+      description: Etend la forme avant le point de remplissage pour compenser les écarts entre les formes en raison de l'étirement du tissu.
+      add-descr:
+        - stitch-type: cross_stitch
+          info: Il est recommandé d'utiliser au moins une petite valeur d'expansion (par exemple 0,2) sur les éléments de point de croix.
+      image:
+        url: /assets/images/docs/params-fill-expand.png
+        alt: 
+        title: 
+
+  - name: angle
+    category: pattern
+    applies-to:
+      - tatami
+      - tartan_fill
+      - tatami-underlay
+      - legacy-fill
+    en:
+      title: Angle of lines of stitches
+      description: |
+        The angle of the rows of stitches, in degrees.
+        0 is horizontal, and the angle increases in a counter-clockwise direction.
+        Negative angles are allowed.
+      image:
+        url: /assets/images/docs/params-fill-angle.png
+        alt: 
+        title: 
+    de:
+      title: Winkel der Stichlinien
+      description: |
+        Der Winkel nimmt gegen den Uhrzeigersinn zu.
+        0 ist horizontal.
+        Negative Winkel sind erlaubt.
+      image:
+        url: /assets/images/docs/params-fill-angle.png
+        alt: 
+        title: 
+    fr:
+      title: Angle des rangées de points
+      description: |
+        L'angle des rangées de points, en degrés.
+        0 est horizontal et l'angle augmente dans le sens contraire des aiguilles d'une montre.
+        Les angles négatifs sont autorisés.
+      image:
+        url: /assets/images/docs/params-fill-angle.png
+        alt: 
+        title: 
+
+  - name: gap_fill_rows
+    category: compensation
+    applies-to:
+      - tatami
+    en:
+      title: Gap Filling
+      description: Add extra rows to compensate for gaps between sections caused by distortion.Rows are always added in pairs, so this number will be rounded up to the nearest multiple of 2.
+      image:
+        url: /assets/images/docs/fill_gap_filling.jpg
+        alt: 
+        title: 
+    de:
+      title: Lücken schließen
+      description: Fügt zusätzliche Reihen zwischen Abschnitten hinzu, um Verzug auszugleichen. Reihen werden immer in Paaren hinzugefügt. Ungerade Eingaben werden aufgerundet.
+      image:
+        url: /assets/images/docs/fill_gap_filling.jpg
+        alt: 
+        title: 
+    fr:
+      title: Boucher les espaces entre sections
+      description: Ajoute des rangées supplémentaires pour compenser les espaces entre les sections causés par la distorsion. Les rangées sont toujours ajoutées par paires donc ce nombre sera arrondi au nombre pair supérieur le plus proche.
+      image:
+        url: /assets/images/docs/fill_gap_filling.jpg
+        alt: 
+        title: 
+
+  - name: max_stitch_length_mm
+    category: stitch_length
+    applies-to:
+      - tatami
+      - contour_fill
+      - cross_stitch
+      - guided_fill
+      - linear_gradient_fill
+      - tartan_fill
+      - tatami-underlay
+      - legacy-fill
+    en:
+      title: Maximum fill stitch length
+      description: The length of each stitch in a row. "Max" is because a shorter stitch may be used at the start or end of a row.
+      image:
+        url: /assets/images/docs/params-fill-stitch_length.png
+        alt: 
+        title: 
+    de:
+      title: Maximale Füll-Stichlänge
+      description: Die Stichlänge in einer Reihe. Ein kürzerer Stich kann am Anfang oder am Ende einer Reihe verwendet werden.
+      image:
+        url: /assets/images/docs/params-fill-stitch_length.png
+        alt: 
+        title: 
+    fr:
+      title: Longueur maximale du point de remplissage
+      description: La longueur de chaque point dans une rangée. "Max", c'est parce qu'un point plus court peut être utilisé au début ou à la fin d'une ligne.
+      image:
+        url: /assets/images/docs/params-fill-stitch_length.png
+        alt: 
+        title: 
+
+  - name: row_spacing
+    category: density
+    applies-to:
+      - tatami
+      - circular_fill
+      - contour_fill
+      - guided_fill
+      - linear_gradient_fill
+      - tartan_fill
+      - legacy-fill
+      - tatami-underlay
+    en:
+      title: Spacing between rows
+      description: Distance between rows of stitches
+      image:
+        url: /assets/images/docs/params-fill-spacing_between_rows.png
+        alt: 
+        title: 
+    de:
+      title: Reihenabstand
+      description: Abstand zwischen den Stichreihen.
+      image:
+        url: /assets/images/docs/params-fill-spacing_between_rows.png
+        alt: 
+        title: 
+    fr:
+      title: Espacement entre les rangées
+      description: Espacement entre les rangées de points.
+      image:
+        url: /assets/images/docs/params-fill-spacing_between_rows.png
+        alt: 
+        title: 
+
+  - name: end_row_spacing_mm
+    category: density
+    applies-to:
+      - tatami
+      - circular_fill
+      - legacy-fill
+    en:
+      title: End row spacing
+      description: If set, increases or decreases the row spacing towards the end
+      image:
+        url: /assets/images/docs/params-fill-end_row_spacing.png
+        alt: 
+        title: 
+    de:
+      title: Reihenabstand (Ende)
+      description: Erhöht oder verringert den Reihenabstand zum Ende hin.
+      image:
+        url: /assets/images/docs/params-fill-end_row_spacing.png
+        alt: 
+        title: 
+    fr:
+      title: Espacement final entre les rangées
+      description: Si une valeur est saisie, l'espacement entre les rangées augmente ou diminue au fur et à mesure jusqu'à atteindre la valeur finale.
+      image:
+        url: /assets/images/docs/params-fill-end_row_spacing.png
+        alt: 
+        title: 
+
+  - name: staggers
+    category: pattern
+    applies-to:
+      - tatami
+      - ripple-stitch
+      - guided_fill
+      - linear_gradient_fill
+      - tartan_fill
+      - legacy-fill
+    en:
+      title: Stagger rows this many times before repeating
+      image: 
+        url: /assets/images/docs/params-fill-stagger.png
+        alt: 
+        title: 
+      description: |
+        Stitches are staggered so that neighboring rows of stitches don't all fall in the same column (which would create a distracting valley effect).
+        Setting this dictates the length of the cycle by which successive stitch rows are staggered.
+        Fractional values are allowed and can have less visible diagonals than integer values.
+      add-desc:
+        - stitch-type: ripple-stitch
+          info: For linear ripples only.
+    de:
+      title: Stichversatz
+      image: 
+        url: /assets/images/docs/params-fill-stagger.png
+        alt: 
+        title: 
+      description: Dieser Wert beschreibt, nach wie vielen Reihen die Einstichstellen von benachbarten Reihen wieder übereinander liegen. Dezimalwerte sind zulässig und zeigen weniger deutliche Diagonalen im Stickbild.
+      add-descr:
+        - stitch-type: ripple-stitch
+          info: Nur für lineare Ripples.
+    fr:
+      title: Décaler autant de fois avant de répéter
+      image: 
+        url: /assets/images/docs/params-fill-stagger.png
+        alt: 
+        title: 
+      description: |
+        Les points sont décalés de manière à ce que les rangées de points voisines ne tombent pas toutes dans la même colonne (ce qui créerait un effet de vallée).
+        Ce paramètre détermine la longueur du cycle de décalage des rangées.
+        Les fractions sont autorisées et peuvent produire des diagonales moins visibles que les valeurs entières.
+      add-desc:
+        - stitch-type: ripple-stitch
+          info: For linear ripples only.
+
+  - name: pull_compensation_mm
+    category: compensation
+    applies-to:
+      - tatami
+    en:
+      title: Pull compensation
+      description: Fill stitch can pull the fabric together, resulting in a shape narrower than you draw in Inkscape. This setting expands each row of stitches outward from the center of the row by a fixed length. Two values separated by a space may be used for an asymmetric effect.
+      image:
+        url: /assets/images/docs/fill-pull_comp_mm.jpg
+        alt: 
+        title: 
+    de:
+      title: Zugausgleich
+      description: Füllstitche ziehen den Stoff zusammen. Dadurch wird das Stickbild schmaler, als die in Inkscape gezeichnete Form. Diese Einstellung erweitert jede Reihe um einen festen Wert, um diesen Effekt auszugleichen. Zwei durch ein Leerzeichen getrennte Werte können für einen asymmetrischen Effekt genutzt werden.
+      image:
+        url: /assets/images/docs/fill-pull_comp_mm.jpg
+        alt: 
+        title: 
+    fr:
+      title: Compensation d'étirement
+      description: Les points de remplissage resserrent le tissu, ce qui entraîne une forme plus étroite que celle que vous dessinez dans Inkscape. Ce paramètre allonge d'une valeur fixe chaque rangée de ponts. Deux valeurs séparées par un espace peuvent être utilisées pour un effet asymétrique.
+      image:
+        url: /assets/images/docs/fill-pull_comp_mm.jpg
+        alt: 
+        title: 
+
+  - name: pull_compensation_percent
+    category: compensation
+    applies-to:
+      - tatami
+    en:
+      title: Pull compensation percent
+      description: Additional pull compensation which varies as a percentage of row width. Two values separated by a space may be used for an asymmetric effect.
+      image:
+        url: /assets/images/docs/fill-pull_comp_percent.jpg
+        alt: 
+        title: 
+    de:
+      title: Zugausgleich (%)
+      description: Zusätzliche Zugkompensation, die als Prozentwert der ursprünglichen Länge variiert. Zwei durch ein Leerzeichen getrennte Werte können für einen asymmetrischen Effekt verwendet werden.
+      image:
+        url: /assets/images/docs/fill-pull_comp_percent.jpg
+        alt: 
+        title: 
+    fr:
+      title: ourcentage de compensation d'étirement
+      description: Compensation d'étirement supplémentaire qui varie comme un pourcentage de la longueur de la rangée. Deux valeurs séparées par un espace peuvent être utilisées pour un effet asymétrique.
+      image:
+        url: /assets/images/docs/fill-pull_comp_percent.jpg
+        alt: 
+        title: 
+
+  - name: skip_last
+    category: density
+    applies-to:
+      - tatami
+      - guided_fill
+      - linear_gradient_fill
+      - tatami-underlay
+      - legacy-fill
+    en:
+      title: Skip last stitch in each row
+      description: The last stitch in each row is quite close to the first stitch in the next row. Skipping it decreases stitch count and density.
+      image:
+        url: /assets/images/docs/params-fill-skip_stitches.png
+        alt: 
+        title: 
+    de:
+      title: Letzten Stich in jeder Reihe überspringen
+      description: Der letzte Stich in jeder Reihe ist dem darauffolgenden Stich sehr nah. Ihn zu überspringen verringert die Stichanzahl und Dichte.
+      image:
+        url: /assets/images/docs/params-fill-skip_stitches.png
+        alt: 
+        title: 
+    fr:
+      title: Sauter le dernier point dans chaque rangée
+      description: Le dernier point de chaque rangée est assez proche du premier point de la rangée suivante. Le sauter diminue le nombre de points et la densité.
+      image:
+        url: /assets/images/docs/params-fill-skip_stitches.png
+        alt: 
+        title: 
+
+  - name: underpath
+    category: travel
+    applies-to:
+      - tatami
+      - circula_fill
+      - guided_fill
+      - tatami-underlay
+    en:
+      title: Underpath
+      description: Must be enabled to let running stitches travel inside shape instead of around the border when moving from section to section
+      image:
+        url: /assets/images/docs/params-fill-underpathing.png
+        alt: 
+        title: 
+    de:
+      title: Verbindungsstiche innerhalb des Objektes
+      description: Muss aktiviert sein, um Geradstiche zum Verbinden der Abschnitte innerhalb des Objekts verlaufen zu lassen, anstatt sie am Rand entlang zu führen.
+      image:
+        url: /assets/images/docs/params-fill-underpathing.png
+        alt: 
+        title: 
+    fr:
+      title: Chemin de dessous
+      description: Doit être activé pour permettre aux points droits de se placer à l'intérieur de la forme plutôt que de suivre la bordure lors du déplacement d'une section à l'autre.
+      image:
+        url: /assets/images/docs/params-fill-underpathing.png
+        alt: 
+        title: 
+
+  - name: fill_underlay_inset_mm
+    category: size
+    applies-to:
+      - tatami-underlay
+    en:
+      title: Inset
+      description: Inset to cover the underlay entirely by the top layer. Negative values are possible (usefull for "knockdown" stitches).
+    de:
+      title: Einzug
+      description: Einzug, um die Unterlage vollständig durch die oberste Schicht abzudecken. Negative Werte sind möglich (nützlich für "Knockdown-Stiche").
+    fr:
+      title: Décalage
+      description: Décalage pour que la sous-couche soit totalement masquée par la couche supérieure. Une valeur négative est possible (utile pour les "knockdown" - par exemple pour broder sur de l'éponge).
+
+  - name: flip
+    category: direction
+    applies-to:
+      - legacy-fill
+    en:
+      title: Flip fill
+      description: The flip option can help you with routing your stitch path. When you enable flip, stitching goes from right-to-left instead of left-to-right. Using flip and rotating 180 additional degrees (by adding or subtracting 180 from **angle**), you can cause fill stitching for a given shape to start from any of the four possible corners.
+    de:
+      title: Füllung umkehren (von rechts nach links)
+      description: Die Umkehr-Option kann bei der Reihenfolge des Stichpfads helfen. Wenn Umdrehen aktiviert wird, wird das Sticken von rechts nach links anstatt von links nach rechts ausgeführt.
+    fr:
+      title: Inverser le remplissage (début à la droite vers la gauche) 
+      description: L’option intervertir peut vous aider avec l'agencement de votre chemin de broderie. Lorsque vous activez l'inversion, la broderie va de droite à gauche au lieu de gauche à droite. En utilisant cette option conjointement avec une modification de l'angle (en ajoutant ou soustrayant 180 degrés), vous pouvez choisir n'importe lequel des quatre coins comme point de départ.
+
+  - name: reverse
+    category: direction
+    applies-to:
+      - legacy-fill
+    en:
+      title: Reverse fill
+      description: Reverses fill path
+    de:
+      title: Rückwärtsfüllung
+      description: Stickt den Pfad rückwärts 
+    fr:
+      title: Inverser le remplissage
+      description: Inverse le chemin de remplissage.
+
+  - name: cross_stitch_method
+    category: pattern
+    applies-to:
+      - cross_stitch
+    en:
+      title: Cross stitch method
+      description: Choose method (for detailed information see above)
+    de:
+      title: Kreuzstich-Methode
+      description: Wähle eine Methode. Für detailierte Informationen siehe oben.
+    fr:
+      title: Méthode de Point de Croix
+      description: Choisir la méthode (voir ci-dessus pour des informations détaillées)
+
+  - name: pattern_size_mm
+    category: pattern
+    applies-to:
+      - cross_stitch
+    en:
+      title: Pattern size
+      description: Defines the size of the cross stitch (grid)
+    de:
+      title: Mustergröße
+      description: Definiert die Größe des Kreuzstichgitters
+    fr:
+      title: Dimension des cellules
+      description: Défini les dimensions de la grille de point de croix
+
+  - name: canvas_grid_origin
+    category: pattern
+    applies-to:
+      - cross_stitch
+    en:
+      title: Align grid with canvas
+      description: |
+        This ensures good alignment for adjacent cross stitch areas, but it also means that the outcome may change when the element is moved off the grid.
+        Disable this option to ensure, that this element stitches the same, independently on its position on the canvas.
+    de:
+      title: Gitter an Arbeitsfläche ausrichten
+      description: |
+        Dies gewährleistet eine gute Ausrichtung benachbarter Kreuzstichbereiche, bedeutet jedoch auch, dass sich das Ergebnis ändern kann, wenn das Element verschoben wird.
+        Ist die Option deaktiviert, wird das Element unabhängig von seiner Position auf der Leinwand immer gleich gestickt wird.
+    fr:
+      title: Aligner la grille avec le canevas
+      description: |
+        Cela garantit un bon alignement des zones de point de croix adjacentes, mais cela signifie également que le résultat peut changer lorsque l'élément est déplacé hors de la grille. 
+        Désactivez cette option pour garantir que cet élément soit brodé de la même manière, quelle que soit sa position sur le canevas.
+
+  - name: cross_offset_mm
+    category: pattern
+    applies-to:
+      - cross_stitch
+    en:
+      title: Grid Offset
+      description: Shifts the cross stitch grid by given values. X and Y values are separated by a space. Only one input value offsets the pattern evenly for x and y.
+    de:
+      title: Gitter-Versatz
+      description: Verschiebt das Gitter um die angebenen Werte. X und Y Werte werden durch ein Leerzeichen getrennt angegeben. Ist nur ein Wert definiert, wird er für beide Richtungen verwendet.
+    fr:
+      title: Décalage de la grille
+      description: Translate la grille de point de croix selon des valeurs données X et Y séparées par un espace. Une valeur unique induit une translation identique sur les axes horizontaux et verticaux
+
+  - name: fill_coverage
+    category: pattern
+    applies-to:
+      - cross_stitch
+    en:
+      title: Fill coverage
+      description: Percentage of overlap for each cross with the fill area.
+    de:
+      title: Füllabdeckung
+      description: Prozentuale Überlappung für jeden Kreuzstich mit der Füllfläche
+    fr:
+      title: Couverture du remplissage
+      description: Pourcentage de superposition avec le remplissage nécessaire à la création d'une croix
+
+  - name: meander_pattern
+    category: pattern
+    applies-to:
+      - meander_fill
+    en:
+      title: Meander Pattern
+      description: Various patterns to choose from
+    de:
+      title: Muster
+      description: Various patterns to choose from
+    fr:
+      title: Motif de méandre
+      description: Divers motifs au choix
+
+  - name: meander_angle
+    category: pattern
+    applies-to:
+      - meander_fill
+    en:
+      title: Meander pattern angle
+      description: Rotates Pattern
+    de:
+      title: Winkel des Musters
+      description: Rotiert das Muster
+    fr:
+      title: Angle du motif de méandre
+      description: en degré
+
+  - name: meander_scale_percent
+    category: pattern
+    applies-to:
+      - meander_fill
+    en:
+      title: Meander pattern scale
+      description: Scale the pattern (%)
+    de:
+      title: Muster skalieren
+      description: Skaliert das Muster (%)
+    fr:
+      title: Angle du motif de méandre
+      description: 
+
+  - name: clip
+    category: pattern
+    applies-to:
+      - meander_fill
+    en:
+      title: Clip path
+      description: Constrain stitching to the shape.  Useful when smoothing and expand are used. 
+    de:
+      title: Pfad auf Form beschränken
+      description: Nützlich bei der Verwendung von Glätten und Erweitern. Sorgt dafür, dass keine Stiche außerhalb der ursprünglichen Form liegen.
+    fr:
+      title: Échelle du motif de méandre
+      description: Mise à l'échelle du motif (en %)
+
+  # Wiederholungen
+
+  - name: repeats
+    category: repeats
+    applies-to:
+      - running-stitch
+      - ripple-stitch
+      - zigzag-stitch
+      - satin_center_underlay
+      - circular_fill
+      - meander_fill
+    en:
+      title: Repeats
+      description: |
+        Defines how many times to stitch  along the path
+        * Odd number: stitches will end at the end of the path
+        * Even number: stitching will return to the start of the path
+      add-descr:
+        - stitch-type: satin_center_underlay
+          info: Odd numbers of repeats will reverse the stitch direction of the satin column, causing it to start and end at the same position.
+    de:
+      title: Wiederholungen
+      description: |
+        Legt fest, wie oft der Pfad durchlaufen werden soll
+        * Ungerade Zahl: Stiche enden am Ende des Pfades
+        * Gerade Zahl: Stiche starten und Enden am gleichen Punkt
+      add-descr:
+        - stitch-type: satin_center_underlay
+          info: Bei einer ungeraden Anzahl an Wiederholungen wird die Richtung, in die die Satinsäule verläft umgekehrt. Sie endet entsprechend wieder am Startpunkt.
+    fr:
+      title: Répétitions
+      description: |
+        Définir combien de fois aller et revenir le long du chemin
+        * Nombre impair: les points se termineront à la fin du chemin
+        * Nombre pair: la broderie va revenir au début du chemin
+      add-descr:
+        - stitch-type: satin_center_underlay
+          info: Un nombre impair renverse la direction de broderie de la colonne satin, la broderie commencera et terminera au même endroit.
+
+  - name: bean_stitch_repeats
+    category: repeats
+    applies-to:
+      - running-stitch
+      - ripple-stitch
+      - zigzag-stitch
+      - manual-stitch
+      - circular_fill
+      - cross_stitch
+      - guided_fill
+      - meander_fill
+      - tartan_fill
+    en:
+      title: Bean stitch number of repeats
+      description: |
+        Determines the number of times to repeat each stitch.
+        * A value of `0` does not repeat the stitch (normal stitch)
+        * A value of `1` repeats each stitch three times (forward, back, forward).
+        * A value of `2` repeats the stitch six times.
+        * By entering multiple numbers, it is possible to define a custom repeat pattern. For instance `0 1` will create alternating single and triple stitches (`≡-≡-≡`).
+    de:
+      title: Mehrfachgeradstich Wiederholungen
+      description: |
+        * Jeden Stich vervielfachen.
+        * Ein Wert von `0` wiederholt den Stich nicht, er wird einal gestickt.
+        * Ein Wert von `1` verdreifaht den Stich (vorwärts, rückwärts, vorwärts).
+        * Ein Wert von `2` führt jeden Stich fünffach aus, usw.<br/>* Die Eingabe mehrerer durch ein Leerzeichen getrennte Werte erzeugt ein Muster (z.B ergibt der Wert `1 0` einen Wechsel von einfachen Geradstichen und Dreifachstichen: `≡-≡-≡`)
+    fr:
+      title: Nombre de répétitions du point triple
+      description: |
+        * Repasse sur chaque point le nombre de fois indiqué.
+        * Une valeur de 1 triplera chaque point (avant, arrière, avant).
+        * Une valeur de 2 permettra de quintupler chaque point, etc..
+        * Il est possible de définir un motif de répétitions en entrant plusieurs valeurs séparées par un espace (ces valeurs seront utilisées alternativement par les points)
+
+  - name: join_style
+    category: pattern
+    applies-to:
+      - contour_fill
+    en:
+      title: Join Style
+      description: Method to handle the edges when the size the contour is reduced for the inner spirals (Round, Mitered, Beveled)
+    de:
+      title: Stil der Verbindungen
+      description: Legt fest, wie Ecken beim Herunterskalieren der Kontur für die inneren Spiralen behandelt werden sollen (rund, spitz oder abgeschrägt)
+    fr:
+      title: Style de jointure
+      description: Rond, à onglet, biseauté|Méthode pour gérer les arêtes lorsque la taille du contour est réduite pour les spirales intérieures
+
+  - name: avoid_self_crossing
+    category: pattern
+    applies-to:
+      - contour_fill
+    en:
+      title: Avoid self-crossing 
+      description: Wheter inner to outer is allowed to cross itself or not
+      image:
+        url: /assets/images/docs/contour-fill-self-crossing.jpg
+        alt: 
+        title: 
+    de:
+      title: Selbstüberschneidungen vermeiden
+      description: Legt fest, ob die Pfade sich bei der Methode `Von Innen nach Außen` überkreuzen dürfen oder nicht
+      image:
+        url: /assets/images/docs/contour-fill-self-crossing.jpg
+        alt: 
+        title: 
+    fr:
+      title: Eviter l'auto croisement
+      description: Choisir si intérieur vers extérieur est autorisé à se croiser, ne s'applique pas aux autres stratégies de remplissage.
+      image:
+        url: /assets/images/docs/contour-fill-self-crossing.jpg
+        alt: 
+        title: 
+
+  - name: clockwise
+    category: pattern
+    applies-to:
+      - contour_fill
+    en:
+      title: Clockwise
+      description: Direction to move around the contour
+    de:
+      title: Uhrzeigersinn
+      description: Bestimmt die Richtung in der die Kontur gestickt wird
+    fr:
+      title: Sens des aiguilles d'une montre
+      description: Direction de déplacement autour du contour.
+
+  - name: smoothness_mm
+    category: pattern
+    applies-to:
+      - contour_fill
+      - meander_fill
+    en:
+      title: Smoothness
+      description: |
+        Smooth the stitch path.
+        Smoothness limits how far the smoothed stitch path is allowed to deviate from the original path. Try low numbers like 0.2.
+        Hint: a lower running stitch tolerance may be needed too.
+    de:
+      title: Glätten
+      description: |
+        Glättet den Stichpfad.
+        Diese Einstellung definiert, wie weit der geglättete Stichpfad vom ursprünglichen Pfad abweichen darf. Versuche niedrige Zahlen wie z.B. 0.2.
+        Hinweis: Eventuell ist auch eine geringere Geradstich-Toleranz erforderlich.
+    fr:
+      title: Lissage
+      description: |
+        Lisse la broderie.
+        Le lissage détermine la mesure dans laquelle le chemin lissé peut s'éloigner du chemin originel. Essayez de petites valeurs comme 0.2.
+        Attention, il est possible qu'il faille aussi modifier la tolérance du point droit.
+
+  - name: stop_at_ending_point
+    category: direction
+    applies-to:
+      - linear_gradient_fill
+    en:
+      title: Stop at ending point
+      description: If this option is disabled, the ending point will only be used to define a general direction for stitch routing. When enabled the last section will end at the defined spot.
+    de:
+      title: Endposition erzwingen
+      description: Ist diese Option deaktivert, gibt der Endpunkt nur eine generelle Stickrichtung an. Bei aktivierter Option endet der letzte Farbabschnitt genau an diesem Punnkt.
+    fr:
+      title: Terminer à la position de fin
+      description: Si cette option est désélectionnée, la position de fin ne sera utilisée que pour déterminer la direction générale de la broderie. Si sélectionné, la dernière section terminera au point désigné.
+
+  - name: zigzag_width_mm
+    category: pattern
+    applies-to:
+      - meander_fill
+    en:
+      title: Zigzag width
+      description: |
+        Width of zigzag if spacing is non null
+    de:
+      title: Zick-Zack Breite
+      description: Die Breite der Zick-Zack-Linie, bzw. deren Höhe
+    fr:
+      title: Largeur du zigzag
+      description: La largeur du zigzag est définie ici
+
+  - name: rows_per_thread
+    category: pattern
+    applies-to:
+      - tartan_fill
+    en:
+      title: Rows per tartan thread
+      description: Consecutive rows of the same color
+    de:
+      title: Reihen pro Tartan-Faden
+      description: Aufeinanderfolgende Reihen gleicher Farbe
+    fr:
+      title: Nombre de rangées par fil du Tartan
+      description: Nombre de rangées consécutives de la même couleur
+
+  - name: 
+    category: 
+    applies-to:
+      - tartan_fill
+    en:
+      title: Herringbone width
+      description: |
+        Defines the width of a herringbone pattern.
+        Use 0 for regular rows.
+        It is recommended to use a multiple or a fraction of the defined stripe width (or to use only one color on warp and an other color on weft).
+    de:
+      title: Fischgrätenmuster-Breite
+      description: |
+        Definiert die Breite des Frischgrätenmusters.
+        Nutze 0 für das klassische Tartanmuster.
+        Es wird empfohlen ein mehrfaches oder einen teilbaren Wert der Streifen-Breite zu nutzen.
+        Ein schönes Ergebnis lässt sich auch erzielen, wenn für Kette und Schuss jeweils nur eine Farbe definiert wurde.
+    fr:
+      title: Largeur de chevron
+      description: |
+        Defini la largeur du motif en chevron.
+        Choisir 0 pour des bandes normales.
+        Il est recommandé d'utiliser un multiple ou une fraction de la largeur de bande (ou d'utiliser seulement une couleur pour la trame et une autre couleur pour la chaîne).
+
+  # Random options (running)
+
+  - name: enable_random_stitch_length
+    category: stitch_length
+    applies-to:
+      - running-stitch
+      - ripple-stitch
+      - tatami
+      - circular_fill
+      - cotour_fill
+      - guided_fill
+      - linear_gradient_fill
+      - meander_fill
+    en:
+      title: Randomize stitch length
+      description: Allows for randomize stitch length.
+    de:
+      title: Zufällige Stichlänge
+      description: Anstatt einer gleichmäßigen Verteilung, erfolgt die Stichlänge und -phase nach dem Zufallsprinzip. Dies wird besonders für eng beieinander liegende Kurvenfüllungen empfohlen, um Moiré-Artefakte zu vermeiden.
+    fr:
+      title: Rendre aléatoire
+      description: Rendre la longueur du point aléatoire plutôt que de découper ou décaler régulièrement. Ceci est recommandé lorsque le remplissage est dense pour éviter les effets de moiré.
+
+  - name: random_stitch_length_jitter_percent
+    category: stitch_length
+    applies-to:
+      - running-stitch
+      - ripple-stitch
+      - tatami
+      - circular_fill
+      - cotour_fill
+      - guided_fill
+      - linear_gradient_fill
+      - meander_fill
+    en:
+      title: Random stitch length jitter
+      description: Only available if `Randomize stitch length` is selected. Determines the variation in the length of each stitch.
+    de:
+      title: Zufallsabweichung von der Stichlänge
+      description: Maximale randomisierte Abweichung der Stichabstände in Prozent. Zufällige Stichlänge randomisieren muss aktiviert sein.
+    fr:
+      title: Mouvement aléatoire de la longueur du point
+      description: Pourcentage maximum de variation de la longueur du point (appliqué si la longueur est rendue aléatoire).
+
+  - name: random_seed
+    category: random
+    applies-to:
+      - running-stitch
+      - ripple-stitch
+      - satin
+      - e-stitch
+      - s-stitch
+      - zigzag-satin
+      - tatami
+      - circula_fill
+      - contour_fill
+      - guided_fill
+      - linear_gradient_fill
+      - meande_fill
+    en:
+      title: Random seed
+      description: |
+        Change the result of random stitches.
+        If empty, the seed is the element ID.
+        Re-roll if you are not happy with the result.
+    de:
+      title: Zufallszahl
+      description: |
+        Ändert das Ergebnis für randomisierte Stiche.
+        Ohne Wert wird die Element-ID verwendet.
+        Würfel erneut, wenn dir das Ergebnis nicht gefällt.
+    fr:
+      title: Graine Aléatoire
+      description: |
+        Utiliser cette graine aléatoire pour le calcul du plan de broderie.
+        Si vide, utilise l'identificateur de l'élément.
+        Relancer le dé si vous n'êtes pas satisfait du résultat.
+
+  # All elements
+
+  - name: min_stitch_length_mm
+    category: stitch_length
+    applies-to:
+      - all-types
+    en:
+      title: Minimum stitch length
+      description: |
+        Stitches smaller than this value will be removed.
+        Overwrites the global minimum stitch length setting.
+    de:
+      title: Minimale Stichlänge
+      description: |
+        Stiche, die kleiner sind als dieser Wert werden entfernt.
+        Überschreibt die globale Einstellung für die minimale Stichlänge.
+    fr:
+      title: Longueur minimum de point
+      description: |
+        Les points plus courts seront supprimés.
+        Est prioritaire par rapport à la valeur de la longueur minimum de point définie dans les préférences.
+
+  - name: min_jump_stitch_length_mm
+    category: lock
+    applies-to:
+      - all-types
+    en:
+      title: Minimum jump stitch length
+      description: |
+        Shorter distances to the next object will have no lock stitches.
+        Overwrites the global minimum jump stitch length setting.
+    de:
+      title: Minimale Länge für Sprungstiche
+      description: |
+        Kleinere Entfernungen zum nächsten Objekt haben keine Vernähstiche.
+        Überschreibt die globale Einstellung für die minimale Länge für Sprungstiche.
+    fr:
+      title: Longueur minimum de saut
+      description: |
+        Si la distance à l'objet suivant est inférieure, il n'y aura pas de points d'arrêt, sauf si les points d'arrêts sont forcés.
+        Est prioritaire par rapport à la valeur de la longueur minimum de saut définie dans les préférences.
+
+  - name: ties
+    category: lock
+    applies-to:
+      - all-types
+    en:
+      title: Allow lock stitches
+      description: Enables lock stitches in only desired positions
+    de:
+      title: Vernähen erlauben
+      description: Vernäht bei Bedarf an den ausgewählten Positionen
+    fr:
+      title: Autoriser des points d'arrêts
+      description: Permet l'ajout d'un point d'arrêt à la ou les positions choisies si la longueur minimum de saut (locale ou à défaut globale au fichier) l'impose.
+
+  - name: force_lock_stitches
+    category: lock
+    applies-to:
+      - all-types
+    en:
+      title: Force lock stitches
+      description: If checked, lock stitches are sewn after this element,regardless of the minimum jump stitch length value.
+    de:
+      title: Vernähen erzwingen
+      description: Vernäht den Faden nach diesem Element, unabhängig vom Wert für die Minimale Länge für Sprungstiche
+    fr:
+      title: Forcer des points d'arrêts
+      description: Force un point d'arrêt après l'objet indépendament de la valeur de "longueur minimum de saut".
+
+  - name: lock_start
+    category: lock
+    applies-to:
+      - all-types
+    en:
+      title: Tack stitch
+      description: |
+        Determines the type of tack stitch.
+        Tack stitches are small stitches at the beginning of a stitch. They help to secure the beginning of the thread.
+        [Read more](/docs/stitches/lock-stitches/)
+    de:
+      title: Anstecher
+      description: |
+        Bestimmt die Art des Anstehers.
+        Ansteche sind kleine Stiche zu Beginn des Stickpfades. Sie sichern so den Faden. [Mehr lesen](/de/docs/stitches/lock-stitches/)
+    fr:
+      title: Point d'arrêt initial
+      description: Choisir le [style désiré](/fr/docs/stitches/lock-stitches/)
+
+  - name: lock_end
+    category: lock
+    applies-to:
+      - all-types
+    en:
+      title: Lock stitch
+      description: |
+        Determines the type of lock stitch.
+        Lock stitches are small stitches at the end of stitch. They help to secure the end of the thread.
+        [Read more](/docs/stitches/lock-stitches/)
+    de:
+      title: Verstecher
+      description: |
+        Bestimmt die Art des Verstechers.
+        Verstecher sind kleine Stiche am Ende des Stickpfades. Sie sichern so den Faden.
+        [Mehr lesen](/de/docs/stitches/lock-stitches/)
+    fr:
+      title: Point d'arrêt final
+      description: Choisir le [style désiré](/fr/docs/stitches/lock-stitches/)
+
+  - name: lock_scale
+    category: lock
+    applies-to:
+      - all-types
+    en:
+      title: Scale tack stitch / Scale lock stitch
+      description: Some lock stitches have a scaling option in either mm or percent.
+    de:
+      title: Anstecher / Verstecher skalieren
+      description: Manche Vernähstiche können in Prozent- oder Milimeterwerten skaliert werden
+    fr:
+      title: Échelle du point d'arrêt initial / final
+      description: Some lock stitches have a scaling option in either mm or percent.
+
+  - name: lock_custom_start
+    category: lock
+    applies-to:
+      - all-types
+    en:
+      title: Custom path
+      description: |
+        This setting is only available for custom lock stitches.
+        Enter a custom mm or svg path.
+        The first node of an svg path will not be emboirdered, but represents the first (tack) or last (lock) stitch of the element.
+        [Read more](/docs/stitches/lock-stitches/#custom-svg-path)
+    de:
+      title: Benutzerdefinierter Pfad
+      description: |
+        Diese Einstellung bezieht sich auf benutzerdefinierte Vernähstiche.
+        Füge einen benutzerdefinierten Milimeter- oder SVG-Pfad ein.
+        Der erste Knoten eines SVG-Pfads wird nicht gestickt, sondern repräsentiert den ersten (Anstecher) oder letzten (Verstecher) Stich des Elements.
+        [Mehr lesen](/de/docs/stitches/lock-stitches/#benutzerdefinierte-vernähstiche)
+    fr:
+      title: Chemin personnalisé
+      description: |
+        This setting is only available for custom lock stitches.
+        Entrez un chemin personnalisé.
+        Pour les chemins svg, le dernier nœud ne sera pas brodé, mais représente le premier point de l'élément.
+        [En savoir plus](/fr/docs/stitches/lock-stitches/#points-darrêt-personnalisés)
+
+  - name: trim_after
+    category: commands
+    applies-to:
+      - all-types
+    en:
+      title: Trim After
+      description: Determines if the thread is trimmed after sewing this object.
+    de:
+      title: Fadenschnitt
+      description: Schneidet den Faden nachdem dieses Objekt genäht wurde
+    fr:
+      title: Couper après
+      description: Couper le fil après avoir brodé cet objet
+
+  - name: stop_after
+    category: commands
+    applies-to:
+      - all-types
+    en:
+      title: Stop After
+      description: Determines if the machine is stopped after sewing this object. Before stopping it will jump to the stop position (frame out) if defined.
+    de:
+      title: Stopp
+      description: Stoppt die Maschine nachdem dieses Objekt genäht wurde und springt zur Stopp-Position (sofern vorhanden)
+    fr:
+      title: Arrêter après
+      description: Arrêter (pause machine) après avoir brodé cet objet. Avant l'arrêt, il y aura un saut vers la position d'arrêt si elle a été définie
+
+
+
+
+
+
+
+
+
+
+
+

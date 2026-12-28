@@ -1,6 +1,6 @@
 ---
 permalink: /de/tutorials/autoroute_sashiko/
-title: "Sashiko "
+title: "Sashiko"
 language: de
 last_modified_at: 2025-02-17
 excerpt: "Automatisch Geführter Geradstich und Sashiko-Erweiterung"
@@ -8,12 +8,12 @@ image: "/assets/images/tutorials/sashiko/sashiko.jpg"
 tutorial-typ:
   - Beispieldatei
 stichart:
-  - Mehrfach-Geradstich
+  - Mehrfachgeradstich
 werkzeug:
   - Linie
 techniken:
 schwierigkeitsgrad: 
-  - mittel
+  - Mittel
 ---
 ![Sample](/assets/images/tutorials/sashiko/sashiko.jpg)
 

@@ -1,7 +1,7 @@
 ---
 title: "Troubleshoot"
 permalink: /docs/troubleshoot/
-last_modified_at: 2024-03-13
+last_modified_at: 2026-07-26
 toc: true
 ---
 
@@ -15,6 +15,8 @@ Ink/Stitch comes with an troubleshoot extension, which is designed to help you t
 
 * (Optional) Select objects that you want to test. If you select none, the whole document will be tested.
 * Run `Extensions > Ink/Stitch > Troubleshoot > Troubleshoot Objects`
+* Chose what you want to detect among errors, warnings and object type warning.
+
 
 You will either get a message, that no error could be found or a new layer with the troubleshoot information will be added to your SVG document. Use the objects panel (Ctrl + Shift + O) to delete the layer once you are finished.
 
@@ -28,6 +30,8 @@ You will either get a message, that no error could be found or a new layer with 
 This extension informs about various parameters of selected stitch elements.
 
 ![Element info](/assets/images/docs/en/element_info.png)
+
+The 'Copy' button on the help tab allows you to copy all the information to the clipboard.
 
 ## Remove embroidery settings
 
@@ -52,6 +56,9 @@ The extensions will remove embroidery settings from your entire design or from s
 ## Cleanup Document
 
 Sometimes you will find very small shapes and leftover objects from various operations during your designing process in your SVG file. Ink/Stitch offers a function to clean up your document and prevent those objects from causing trouble.
+
+If you select elements before using this extension, the cleanup will apply only to the selected elements. If nothing is selected, the cleanup will apply to the entire document.
+
 
 * Run `Extensions > Ink/Stitch > Troubleshoot > Cleanup Document...`
 * Choose which types of objects should be removed and define a threshold

@@ -1,7 +1,7 @@
 ---
 title: "Preferences"
 permalink: /docs/preferences/
-last_modified_at: 2024-05-22
+last_modified_at: 2026-04-06
 toc: true
 ---
 The preferences are found in `Extensions > Ink/Stitch > Preferences`.
@@ -17,11 +17,11 @@ If you chose a local value as default, it will set the glocal value to the local
 
 If a jump between two consecutive paths is shorter than this value, lock stitches at ending of first path and tack stiches at starting point of second path are only created if *Force lock stitches* is enabled in the corresponding path.  If the jump is longer, lock stitches and tack stitches are true to their settings.
 
-Up from v 3.1.0 it is possible to overwrite the global value for single elements in the [params dialog](/doc/params).
+Up from v 3.1.0 it is possible to overwrite the global value for single elements in the [params dialog](/docs/params).
 
 ### Minimum stitch length (mm)
 
-#### What it is
+#### Creation
 
 Stitches smaller than this value will be dropped (exception: lock stitches). This value is only used at the very end of the stitch plan computation to filter too short stitches. Be aware that the behavior may not be what you expected : for instance if Minimum stitch length is set to 2mm and you have running stitches with maximum stitch length of 1.5mm, every other stich is droped, yielding a running path  with 3mm stiches.
 
@@ -33,9 +33,9 @@ These are  the results of simulation for 1.5mm *running stitch length* running s
 
 When *Minimum stitch length* is set to 2mm, except for lock stitchs, every other stitch  is dropped,  as  1.5 is smaller than 2 and 1.5+1.5 is larger than 2. The number of stitches is divided by two. Should we set *minimum stitch length* to 3.1, then we would get  4.5mm running stitches.
 
-Up from v 3.1.0 it is possible to overwrite the global value for single elements in the [params dialog](/doc/params).
+Up from v 3.1.0 it is possible to overwrite the global value for single elements in the [params dialog](/docs/params).
 
-#### How it affects embroidery 
+#### Effect on embroidery
 
 *Minimum stitch length*  also affects the **sides of fills** (in a similar way as skip last stitch of row, - a good option for dense fills) if set to value smaller than the *row spacing*. It also affects **sharp corners** of running stitches where actual stitch length may be much lower than *running  stitch  length* (tolerance is important there).
 
@@ -56,6 +56,17 @@ It also affects **Satin stiches** and threfore lettering fonts. You do not want 
 
 **W6 machine owners:** Set your global minimum stitch length value at least to 0.3 mm, otherwise your stitch out may have missing stitches where you wouldn't expect them.
 {: .notice--warning }
+
+### Minimum satin stroke width
+
+Whether or not a a stroke can be rendered as a satin, depends on the stroke width and this preference value for the minimum satin stroke width.
+The stroke width has to be wider than the preference setting, otherwise this element will be treated as a running stitch.
+
+To not produce hard stitches, it is recommended to only use satins wider than 1mm. The usage of thin threads is an exception to this rule.
+
+### For this document only : Rotate on export
+
+This option rotates the embroidery 90°. Is useful when the embroidery  machine does not automatically rotate to fit the hoop.
 
 ### Global only: Cache size (mb)
 

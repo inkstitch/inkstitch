@@ -1,7 +1,7 @@
 ---
 title: "Ink/Stitch personalisieren"
 permalink: /de/docs/customize/
-last_modified_at: 2025-04-13
+last_modified_at: 2026-04-08
 toc: true
 ---
 
@@ -52,22 +52,19 @@ Wenn du deine eigenen Tastenkürzel verwenden willst, füge sie in den Tastenkü
 Benutze die Suchfunktion um die Erweiterungen schneller zu finden. [Mehr informationen](http://wiki.inkscape.org/wiki/index.php/Customizing_Inkscape)
 {: .notice--info }
 
-## Zoomkorrektur
+## Inkscape Einstellungen
 
-Beim Sticken ist es wichtig, ein Gefühl für die tatsächliche Größe des Entwurfs zu bekommen. Inkscape verfügt über eine Einstellung, mit der man die Zoomstufen die Bildschirmgröße anpassen kann.
+Die Benutzung von Ink/Stitch kann durch das Vornehmen der unten aufgeführten Inkscape-Einstellungen erleichtert werden.
 
-* Navigiere zu `Bearbeiten > Einstellungen > Benutzeroberfläche`
-* Nun hält man ein Lineal auf das Display und passt den Schieberegler an, bis die Länge übereinstimmt.
- 
-![Zoom correction](/assets/images/docs/de/customize-zoom-correction_ruler.jpg)
+### Werkzeuge
 
-## Gitter
+#### Objektrahmen
 
-Um Vektoren richtig auszurichten, kann die Rasterfunktion von Inkscape verwendet werden. Gehe zu `Ansicht` und aktiviere das `Seitengitter`. Stelle in der `Einrasten-Kontrollleiste` sicher, dass `Am Gitter einrasten` aktiviert ist. Es ist auch möglich, den Abstand und den Ursprung der Gitter unter `Datei > Dokumenteinstellungen > Gitter` anzupassen.
+Wir empfehlen die Verwendung des geometrischen Objektrahmens, da so die Dimensionen nicht durch die Breite der Konturen beeinflusst werden.
 
-![Gitter](https://user-images.githubusercontent.com/11083514/40359052-414d3554-5db9-11e8-8b49-3be75c5e9732.png)
+`Bearbeiten > Einstellungen > Werkzeuge > Zu verwendender Objektrahmen > Geometrischer Objektrahmen`
 
-## Pfadkonturen & Pfadrichtungen
+####  Pfadkonturen & Pfadrichtungen
 
 Bei der Arbeit mit Ink/Stitch ist es wichtig, erkennen zu können, in welche Richtung ein Pfad verläuft. Wir empfehlen daher, die Kontrollkästchen `Umriss zeigen` und `Zeige temporär Umrandung für ausgewählte Pfade` unter `Bearbeiten > Einstellungen > Werkzeuge > Knoten` zu aktivieren.
 
@@ -75,9 +72,62 @@ Damit die Pfadrichtungen auch wirklich angezeigt werden, aktiviere außerdem die
 
 [![Path outlines & directions](/assets/images/docs/de/customize-path-outlines.png)](/assets/images/docs/de/customize-path-outlines.png)
 
+#### Stil des Zeichen- und Malwerkzeugs
+
+Um einen bestimmten Stil für ein Werkzeug festzulegen, gehe wie folgt vor:
+
+- die Werkzeugleiste anzeigen (`Anzeige > Anzeigen/Ausblenden > Werkzeugleiste`)
+- Werkzeug auswählen (z.B. Zeichenwerkzeug)
+- Wähle ein Objekt mit den richtigen Stileinstellungen auf der Arbeitsfläche aus
+- Doppelklick auf das Werkzeug (z.B. Zeichenwerkzeug), um die Einstellungen zu öffnen
+- Klicke auf `Aus Auswahl übernehmen`
+
+### Benutzeroberfläche
+
+#### Sprache
+
+Nutze nicht die Standardeinstellungen, sondern lege deine Sprache in den Inkscape Einstellungen fest. Ansonsten kann es passieren, dass die Ink/Stitch-Menüs nicht richtig übersetzt werden.
+
+`Bearbeiten > Einstellungen > Benutzeroberfläche > Sprache`
+
+#### Ursprung und Y-Achse
+
+Für die Nutzung des Kreuzstich-Gitters empfehlen wir, die Option `Ursprung in der oberen linken Ecke, wobei die y-Achse nach unten zeigt` zu aktivieren.
+
+`Bearbeiten > Einstellungen > Benutzeroberfläche > Ursprung in der oberen linken Ecke, wobei die y-Achse nach unten zeigt`
+
+### Verhalten
+
+#### Schwellwert für Vereinfachungen
+
+Die Standardeinstellung für den Schwellwert für Vereinfachungen ist ein bisschen zu aggresiv.
+Eine Wert von `0.001` erlaubt es, Formveränderungen bei Anwendung der Funktion zu verringern.
+
+`Bearbeiten > Einstellungen > Verhalten > Schwellwert für Vereinfachungen`
+
+#### Klone
+
+Damit Ink/Stitch-Befehle gut funktionieren, sollte die Option `Duplizierte Klone neu verbinden` aktiviert sein.
+
+`Bearbeiten > Einstellungen > Verhalten > Duplizierte Klone neu verbinden`
+
+### Automatische Sicherung
+
+Um bei Absturz des Programms Verluste harter Arbeit zu vermeiden, aktiviere die automatische Sicherung unter `Bearbeiten > Einstellungen > Eingabe/Ausgabe > Automatische Sicherung`.
+
+## Gitter
+
+Um Vektoren richtig auszurichten, kann die Rasterfunktion von Inkscape verwendet werden. Gehe zu `Ansicht` und aktiviere das `Seitengitter`. Stelle in der `Einrasten-Kontrollleiste` sicher, dass `Am Gitter einrasten` aktiviert ist. Es ist auch möglich, den Abstand und den Ursprung der Gitter unter `Datei > Dokumenteinstellungen > Gitter` anzupassen.
+
+![Gitter](https://user-images.githubusercontent.com/11083514/40359052-414d3554-5db9-11e8-8b49-3be75c5e9732.png)
+
 ## Vorlagen
 
-Wenn man Ink/Stitch häufiger verwendet, möchte man nicht die gleichen Arbeitsschritte immer und immer wieder wiederholen. In diesem Fall kann eine Vorlage für die grundlegende Stickkonfiguration erstellt werden. Nachdem alles nach Wunsch eingerichtet wurde, speichere die Datei einfach in dem Vorlagenverzeichnis. Das geht über `Datei > Als Vorlage speichern`. Nun kann mit `Datei > Neu aus Vorlage > Benutzerdefiniert` darauf zugegriffen werden. Wer Inkscape hautpsächlich für Ink/Stitch nutzt, kann beim Abspeichern der Vorlage auch die Option `Als Standartvorlage festlegen` anwählen.
+Wenn man Ink/Stitch häufiger verwendet, bietet es sich an eine Vorlage für die grundlegende Stickkonfiguration zu erstellen. So kann man die Dokumenteinstellungen wiederverwenden und muss nicht wiederholt die gleichen Einstellungen vornehmen.
+
+Nach der vollständigen Einrichtung des Dokumentes wird die Datei über `Datei > Als Vorlage speichern` abgspeichert und kann nun über `Datei > Neu aus Vorlage > Benutzerdefiniert` aufgerufen werden.
+
+Wer Inkscape hautpsächlich für Ink/Stitch nutzt, kann beim Abspeichern der Vorlage auch die Option `Als Standartvorlage festlegen` anwählen.
 
 **Tip:** Hier gibt es [Vorlagen](/de/tutorials/resources/templates/) die du nutzen kannst.
 {: .notice--info }

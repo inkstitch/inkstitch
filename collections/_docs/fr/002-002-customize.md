@@ -1,7 +1,7 @@
 ---
 title: "Personnaliser Ink/Stitch"
 permalink: /fr/docs/customize/
-last_modified_at: 2024-09-10
+last_modified_at: 2026-05-12
 toc: true
 ---
 ## Raccourcis Clavier
@@ -25,13 +25,13 @@ Raccourcis&nbsp;Clavier | Effet | Remplace
 <key>ctrl</key>+<key>shift</key>+<key>I</key> | Export PDF 
 <key>ctrl</key>+<key>shift</key>+<key>Q</key> | Lettrage (Q pour QWERTY) | Objet > Selecteurs et CSS
 <span style="white-space: nowrap;"><key>ctrl</key>+<key>shift</key>+<key>Del</key></span> | Dépistage de problèmes avec les objets
-<key>ctrl</key>+<key>shift</key>+<key>+</key> | Attacher des commandes aux objets selectionnés
+<key>ctrl</key>+<key>shift</key>+<key>+</key> | Attacher des commandes aux objets sélectionnés
 <key>ctrl</key>+<key>shift</key>+<key>U</key> | Trait en satin  (U ressemble à deux rails) | Objet > Grouper (utiliser Ctrl+G à la place)
 <key>ctrl</key>+<key>shift</key>+<key>J</key> | Intervertir les rails satin  (J ressemble à une flèche)
 <key>ctrl</key>+<key>shift</key>+<key>B</key> | Scinder colonne satin  (B est coupé en deux parties) | Chemin > Union (utiliser Ctrl++ à la place )
 <key>ctrl</key>+<key>shift</key>+<key>*</key> | Agencement automatique de colonnes satin (ordonne tout)
 
-\* Monter et Descendre dans la pile d'objets permet de contrôler précisement l'ordre dans lequel les objets sont brodés. Très utile en combinaison avec le panneau Calques et Objets (`Objet > Calques et Objets`).  L'ordre de la pile défini l'ordre dans lequel les éléments sont brodés (le bas de la pile en premier, pour finir par le haut de la pile).<br><br>** Pour les colonnes satin et les points droits, ceci change la direction des points. A utiliser avec `Afficher le sens des chemins sur le contour` selectionné dans `Edition > Préférences > Outils > Noeuds`. Si vous selectionnez un seul sommet en utilisant l'éditeur de noeuds et que vous effectuez un `Ctrl+R`, Inkscape ne renverse que le sous-chemin qui contient ce noeud. Vous pouvez de cette manière vous assurer que les deux rails d'une colonne satin sont orientés dans le même sens.
+\* Monter et Descendre dans la pile d'objets permet de contrôler précisement l'ordre dans lequel les objets sont brodés. Très utile en combinaison avec le panneau Calques et Objets (`Objet > Calques et Objets`).  L'ordre de la pile défini l'ordre dans lequel les éléments sont brodés (le bas de la pile en premier, pour finir par le haut de la pile).<br><br>** Pour les colonnes satin et les points droits, ceci change la direction des points. A utiliser avec `Afficher le sens des chemins sur le contour` sélectionné dans `Edition > Préférences > Outils > Noeuds`. Si vous sélectionnez un seul sommet en utilisant l'éditeur de noeuds et que vous effectuez un `Ctrl+R`, Inkscape ne renverse que le sous-chemin qui contient ce noeud. Vous pouvez de cette manière vous assurer que les deux rails d'une colonne satin sont orientés dans le même sens.
 {: .notice--info }
 {: style="font-size: 70%" }
 
@@ -49,8 +49,37 @@ Si vous voulez définir vos propres raccourcis, entrez simplement la combinaison
 Utiliser la fonction de recherche pour trouver les extensions plus rapidement. [Plus d'informations](http://wiki.inkscape.org/wiki/index.php/Customizing_Inkscape)
 {: .notice--info }
 
+## Grilles
 
-## Correction du facteur de zoom
+Pour aligner correctement vos formes vectorielles, vous pouvez utiliser la fonctionnalité de grille d’Inkscape. Aller à  `Affichage` et activer  la `Grille`. N'oubliez pas d'activer le magnetisme (en haut à droite) et  vérifiez que `Aimanter aux grilles` est activé. Il est également possible de régler l'espacement et l'origine de vos grilles dans `Fichier> Propriétés du document> Grilles`.
+
+![Grids](/assets/images/docs/fr/grille.png)
+
+## Préférences inkscape
+Nous vous recommandons certains choix pour les préférences d'inkscape
+### Outils
+#### Boite englobante
+Nous vous conseillons de travailler avec des boites englobantes géométriques (dans Outils) afin que les dimensions des objets ne tiennent pas compte de l'épaisseur des contours.
+
+#### Noeuds: Activation de la direction des chemins
+
+Il est important de connaître les directions de chemin en travaillant avec Ink/Stitch. Par conséquent, nous vous recommandons d'activer les cases à cocher **Afficher la direction du chemin sur les contours** et **Afficher le contour temporaire pour les chemins sélectionnés** dans `Édition > Préférences > Outils > Noeuds`.
+
+Vérifier aussi que **Afficher le contour du chemin** est activé dans la  `Barre de contrôle de l'outil noeud` comme dans l'image ci-dessous
+![Path outlines & directions](/assets/images/docs/fr/contour.png)
+
+#### Outils, style des outils de dessin
+
+Il est commode pour définir les styles des outils crayon et plume de 
+- afficher la barre de contrôle des outils (menu afficher afficher/cacher)
+- sélectionner par exemple l'outil plume
+- sélectionner un objet créé avec cet outil ayant le style que vous voulez pour l'outil
+- double cliquer sur le style de l'outil affiché à droite de la barre de contrôle des outils pour ouvrir les préférences
+- cliquer sur capturer le style depuis la sélection
+
+### Interface
+Langue principale : choisir votre langue et non pas valeur par défaut du système. A defaut les menus d'ink/stitch ne seront pas correctement traduits.
+#### Correction du facteur de zoom
 
 Pour broder il est essentiel d'avoir une bonne idée de la véritable taille du dessin. Inkscape a un réglage pour adapter le niveau de zoom à votre écran:
 
@@ -59,18 +88,18 @@ Pour broder il est essentiel d'avoir une bonne idée de la véritable taille du 
  
 ![Correction de zoom](/assets/images/docs/fr/customize-zoom-correction.png)
 
-## Grilles
+#### Position de l'origine
+Pour une utilisation plus simple des grilles du point de croix, nous vous recommandons de cocher "Origine en haut et à gauche, l'axe y pointant vers le bas"
 
-Pour aligner correctement vos formes vectorielles, vous pouvez utiliser la fonctionnalité de grille d’Inkscape. Aller à  `Affichage` et activer  la `Grille`. N'oubliez pas d'activer le magnetisme (en haut à droite) et  vérifiez que `Aimanter aux grilles` est activé. Il est également possible de régler l'espacement et l'origine de vos grilles dans `Fichier> Propriétés du document> Grilles`.
+### Comportement
+#### Seuil de simplification
+La valeur par défaut du seuil de simplification dans l'onglet Comportement est un peu agressive. La réduire à 0,001 vous permettra de simplifier vos chemins avec un effet moindre sur leur forme.
 
-![Grids](/assets/images/docs/fr/grille.png)
+#### Clones
+Pour une bonne utilisation des commandes ink/stitch il est necessaire de cocher la case "Relier les clones dupliqués"
 
-## Activation de la direction des chemins
-
-Il est important de connaître les directions de chemin en travaillant avec Ink/Stitch. Par conséquent, nous vous recommandons d'activer les cases à cocher **Afficher la direction du chemin sur les contours** et **Afficher le contour temporaire pour les chemins sélectionnés** dans `Édition > Préférences > Outils > Noeuds`.
-
-Vérifier aussi que **Afficher le contour du chemin** est activé dans la  `Barre de contrôle de l'outil noeud` comme dans l'image ci-dessous
-[![Path outlines & directions](/assets/images/docs/fr/contour.png)
+### Entrée/Sortie
+Dans Enregistrement automatique, activer l'enregistrement automatique. 
 
 ## Travailler avec des modèles
 

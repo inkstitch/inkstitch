@@ -1,14 +1,14 @@
 ---
 title: "Outils Satin"
 permalink: /fr/docs/satin-tools/
-last_modified_at: 2025-04-16
+last_modified_at: 2026-04-08
 toc: true
 ---
 `Extensions > Ink/Stitch > Outils : Satin` inclut un certain nombre d’aides utiles, facilitant le travail avec [les colonnes satin](/fr/docs/stitches/satin-column/).
 
 **Exemple:**
 * Créer un chemin à l'aide de l'outil courbes de Bézier (`B`)
-* Faire [Ligne en Satin](#ligne-en-satin)
+* Faire [Trait en Satin](#trait-en-satin)
 * Utiliser le [Dialogue de Paramétrage](/fr/docs/params/#paramètres-satin) pour choisir une sous-couche
 * Lancer [Agencement automatique des colonnes satin](#agencement-automatique-de-colonnes-satin) pour obtenir des colonnes de satin bien organisées
 
@@ -16,7 +16,6 @@ toc: true
 
 **Astuce** Pour un accès plus rapide [activer les raccourcis](/fr/docs/customize/) des outils satin spécifiques.
 {: .notice--info}
-
 
 ## Agencement automatique de Colonnes Satin {#auto-route-satin-columns}
 
@@ -51,16 +50,19 @@ Cette extension convertira un trait en une (ou plusieurs) colonne satin avec une
 
 ## Scinder une colonne Satin
 
-Scinder une colonne Satin à un point précis. La coupure a lieu à la limite d'un point pour que les deux satins résultants soient cousus exactement comme l'original. Tous les paramètres définis sur le satin d'origine restent sur les deux nouveaux satins et toutes les traverses sont conservées. Si l'un des satins n'a plus de traverse, de nouvelles sont ajoutées.
+Scinder une colonne Satin à un point précis. La coupure a lieu à la limite d'un point pour que les deux satins résultants soient brodés exactement comme l'original. Tous les paramètres définis sur le satin d'origine restent sur les deux nouveaux satins et toutes les traverses sont conservées. Si l'un des satins n'a plus de traverse, de nouvelles sont ajoutées.
+
 
 ### Usage
 
 1. Sélectionnez une colonne satin (le satin simple ne fonctionne pas)
-2. Ajouter la commande "Point de partage..." avec `Extensions > Ink/Stitch > Commandes > Attacher des Commandes à un objet sélectionné`.
+2. Ajouter une ou plusieurs commandes "Point de partage..." avec `Extensions > Ink/Stitch > Commandes > Attacher des Commandes à un objet sélectionné`.
 3. Déplacez le symbole (ou simplement l'extrémité de la ligne de connexion) pour pointer sur l'endroit exact où vous souhaitez diviser le satin.
 4. Sélectionnez à nouveau la colonne satin.
 5. Faire `Extensions > Ink/Stitch > Outils de Satin > Scinder colonne Satin`.
-6. La commande de point de partage et la ligne de connexion disparaissent et il semble que rien ne s'être passé. Sélectionnez votre satin et vous verrez qu'il a été divisé.
+6. La ou les commandes de point de partage  disparaissent et il semble que rien ne s'être passé. Sélectionnez votre satin et vous verrez qu'il a été divisé.
+
+Vous pouvez utiliser plusieurs commandes sur la même colonne de satin pour la diviser en plus de deux morceaux en une seule action.
 
 ## Remplissage en Satin {#fill-to-satin}
 
@@ -89,7 +91,7 @@ Début / fin à la traverse | Lorsque cette option est activée, les sections d'
 Sous-couche de passage central | Ajoute une sous-couche centrale par défaut au(x) satin(s)
 Sous-couche de contour | Ajoute une sous-couche de contour par défaut au(x) satin(s)
 Sous-couche en zigzag | Ajoute une sous-couche zigzag par défaut au(x) satin(s)
-Conserver les chemins originels | Conserver ou supprimer les chemins sélectionnés
+Garder (ne pas supprimer) | Choisir entre les 4 options: <br>• Aucun (supprime tous les éléments séléctionnés)<br>• Remplissages (ne supprime que les traverses) <br>• Remplissages et traverses (tout garder)<br>• Les remplissages disconnectés non convertis
 
 ### Intersections
 

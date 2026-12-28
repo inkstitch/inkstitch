@@ -1,0 +1,1410 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Ebene_2"
+   version="1.1"
+   viewBox="0 0 260 120"
+   sodipodi:docname="Pattern2.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   width="260mm"
+   height="120mm"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:inkstitch="http://inkstitch.org/namespace">
+  <sodipodi:namedview
+     id="namedview44"
+     pagecolor="#000000"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.7412"
+     inkscape:cx="527.52294"
+     inkscape:cy="209.12035"
+     inkscape:window-width="1920"
+     inkscape:window-height="1131"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g55"
+     inkscape:document-units="mm" />
+  <metadata
+     id="metadata44">
+    <inkstitch:min_stitch_len_mm>0.1</inkstitch:min_stitch_len_mm>
+    <inkstitch:collapse_len_mm>3</inkstitch:collapse_len_mm>
+    <inkstitch:min_satin_stroke_width_mm>1</inkstitch:min_satin_stroke_width_mm>
+    <inkstitch:inkstitch_svg_version>4</inkstitch:inkstitch_svg_version>
+  </metadata>
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs
+     id="defs1">
+    <style
+       id="style1">
+      .st0 {
+        fill: #eb5d9d;
+      }
+    </style>
+    <symbol
+       id="inkstitch_ending_point"
+       transform="scale(0.25)"
+       style="opacity:0.7">
+      <title
+         id="inkstitch_title9427">Ending point</title>
+      <path
+         id="inkstitch_circle13166"
+         d="M 9.220113,0.0792309 C 9.2201111,5.1859599 5.0802889,9.3257809 -0.02644,9.3257809 -5.1331693,9.3257809 -9.2729921,5.1859599 -9.272994,0.0792309 -9.2729939,-2.3731071 -8.2988061,-4.7250041 -6.5647409,-6.4590701 -4.8306756,-8.1931351 -2.4787785,-9.1673221 -0.02644,-9.1673221 5.0802901,-9.1673221 9.2201128,-5.0274991 9.220113,0.0792309 9.220113,0.0792309 9.220113,0.0792309 9.220113,0.0792309"
+         style="opacity:1;vector-effect:none;fill:#fafafa;fill-opacity:1;fill-rule:evenodd;stroke:#003399;stroke-width:1.065;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.195, 3.195;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+      <path
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.27154;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:4.81867, 4.81867;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke"
+         d="M -4.570439,-4.5704391 C -4.570439,-4.5704391 4.570439,-4.5704391 4.570439,-4.5704391 4.570439,-4.5704391 4.570439,4.5704309 4.570439,4.5704309 4.570439,4.5704309 -4.570439,4.5704309 -4.570439,4.5704309 -4.570439,4.5704309 -4.570439,-4.5704391 -4.570439,-4.5704391"
+         id="inkstitch_rect5371-2"
+         inkscape:connector-curvature="0" />
+    </symbol>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Layer 1"
+     style="display:inline"
+     transform="translate(0, -219.177)">
+    <path
+       d="M 27.133235,242.4742 C 44.462557,242.48411 61.821408,242.40744 79.1032,240.99657 87.632215,240.1155 96.132214,238.92561 104.60557,237.61649 107.95231,236.92224 111.57502,236.54624 114.46016,234.57793 115.49852,233.61031 114.3801,232.09645 114.03595,231.02356 113.15607,228.80226 110.59135,227.81109 108.37108,228.47648 106.92873,228.78665 104.32639,229.18953 104.68291,231.20109 104.61098,232.30709 105.09898,233.25044 106.18158,233.63128 108.72354,235.27994 111.47439,236.67121 114.53845,236.95122 123.49922,238.57725 132.35547,240.7978 141.41676,241.84444 151.54035,243.2116 161.76695,244.02188 171.98458,243.47765 177.43771,243.18176 182.93812,243.1468 188.32135,242.13762 180.63053,238.46526 172.87317,234.91162 164.83754,232.04847 162.57704,231.10843 160.10928,230.54994 158.03337,229.23029 157.142,228.44619 157.62197,226.71573 158.7752,226.49834 162.17813,226.51207 165.49559,227.68951 168.82358,228.3527 177.63386,230.48521 186.44011,232.68868 195.07078,235.46423 206.75849,238.39189 218.69225,240.21027 230.59554,242.01226 230.89888,242.05135 231.20222,242.09045 231.50556,242.12955 M 27.125541,245.47419 C 44.543908,245.48456 61.991993,245.40575 79.362425,243.98538 87.901458,243.11069 96.409142,241.91017 104.89328,240.61098 108.87202,239.79768 113.23898,239.33997 116.52894,236.75242 118.36833,235.28472 118.07065,232.71267 117.20709,230.79584 116.1382,227.37804 112.67533,224.75491 109.02146,225.35464 106.14222,225.66738 102.32181,226.65464 101.69867,229.96936 101.54231,232.08483 101.84245,234.70124 103.96189,235.78013 106.95714,237.71297 110.15312,239.50881 113.77154,239.86116 122.78579,241.48958 131.69279,243.72685 140.80529,244.78975 151.09146,246.18163 161.48228,247.02684 171.86543,246.48307 178.3935,246.07861 185.07376,246.25171 191.41359,244.43617 192.99575,244.17068 194.17046,242.04263 192.66996,240.91765 189.68214,239.30815 186.46601,238.08025 183.43226,236.5277 180.98257,235.37312 168.87967,230.94633 166.3767,229.91163 155.53528,228.2453 188.21884,236.41009 194.22124,238.3417 205.92031,241.29724 217.87376,243.10429 229.79027,244.93328 L 231.12205,245.10494 M 73.565853,244.73524 73.308062,241.14448 M 79.081552,244.31241 78.752741,240.72746 M 86.178805,243.53321 C 86.02031,242.34372 85.861816,241.15423 85.703321,239.96475 M 99.433239,241.75004 98.907407,238.18865 M 105.07271,237.2319 C 105.27576,238.41459 105.47882,239.59728 105.68187,240.77998 M 117.83436,235.50026 C 116.75885,234.96803 115.68333,234.4358 114.60782,233.90356 M 117.76015,231.48896 C 116.61596,231.85066 115.47177,232.21237 114.32758,232.57407 M 116.66171,228.94771 C 115.63219,229.56422 114.60266,230.18073 113.57314,230.79723 M 114.98585,226.86873 C 114.17621,227.75444 113.36656,228.64015 112.55692,229.52586 M 112.40353,229.39578 C 113.11479,228.42929 113.82604,227.46279 114.53729,226.4963 M 113.89067,226.05478 C 113.28803,227.09248 112.68538,228.13017 112.08273,229.16787 M 110.78157,225.03783 C 110.64976,226.23057 110.51796,227.42331 110.38615,228.61605 M 107.09153,225.37088 C 107.34412,226.544 107.5967,227.71711 107.84929,228.89023 M 104.70783,226.10973 C 105.17703,227.21419 105.64624,228.31865 106.11545,229.42312 M 102.22425,227.99829 C 103.20454,228.69041 104.18483,229.38252 105.16512,230.07464 M 101.46224,232.06363 C 102.65384,231.92191 103.84544,231.7802 105.03704,231.63848 M 102.99212,235.43339 105.44639,232.79966 M 117.71882,240.89658 C 117.94711,239.71849 118.17539,238.54041 118.40367,237.36233 M 121.53364,241.67214 C 121.78349,240.49844 122.03335,239.32475 122.2832,238.15104 M 126.92626,242.79792 C 127.16799,241.62252 127.40971,240.44712 127.65144,239.27172 M 130.83176,243.54173 C 131.04072,242.36006 131.24968,241.17839 131.45864,239.99673 M 135.90743,244.3877 C 136.08865,243.20146 136.26986,242.01522 136.45108,240.82898 M 140.6064,245.0661 141.07743,241.49705 M 145.71941,242.07657 C 145.58427,243.26894 145.44912,244.4613 145.31397,245.65367 M 148.46652,246.00361 C 148.58102,244.80909 148.69553,243.61457 148.81003,242.42004 M 161.11559,246.90022 161.21813,243.30168 M 170.64575,246.82265 C 170.60697,245.62328 170.56819,244.42391 170.52942,243.22454 M 173.81378,246.70281 173.63837,243.10709 M 185.44492,237.15387 C 184.92805,238.23685 184.41118,239.31984 183.89432,240.40282 M 179.70412,234.48335 C 179.21764,235.58031 178.73117,236.67728 178.24469,237.77425 M 180.2337,234.6215 C 180.53756,233.4606 180.84141,232.29971 181.14526,231.13882 M 204.6403,240.99416 C 204.86913,239.81618 205.09796,238.6382 205.32678,237.46022 M 221.71565,244.00128 C 221.90216,242.81587 222.08868,241.63045 222.27519,240.44504"
+       inkstitch:satin_column="True"
+       id="path9415"
+       style="display:inline;fill:none;stroke:#007d39;stroke-width:0.264583px"
+       inkscape:label="None"
+       sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+       inkstitch:center_walk_underlay="True"
+       inkstitch:contour_underlay="True" />
+    <g
+       inkscape:label="Redwork Group - #7ee570"
+       id="g55"
+       transform="matrix(10 0 0 10 -34.8124 252.878)"
+       style="display:inline">
+      <g
+         inkscape:label="Connected Group"
+         id="g46"
+         transform="matrix(0.0723283 0 0 0.0723283 3.51586 0.733971)">
+        <path
+           id="underpath_4562"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 1.889,100 H 22.411 L 22.239,81.73 V 81.73 L 36.948,84.409 49.302,79.596"
+           inkscape:label="Redwork Underpath 1"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3194"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 49.302,79.596 36.948,84.409 22.239,81.73"
+           inkscape:label="Redwork 2"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_1277"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 22.239,81.73 9.956,79.493 V 79.493 L 8.981,79.316 1.327,80.44 0.904,80.345 0.951,51.663 4.553,50.256 8.26,48.921 8.851,48.872 37.961,53.614 49.244,50.398 49.394,50.548 50.376,51.38 51.606,51.891 53.724,52.429 V 52.429 L 53.577,53.008 53.72,80.295 V 80.295 L 59.573,81.728 66.608,83.475 67.817,83.804 69.029,83.815 70.235,83.597 71.423,83.24 77.402,81.787 78.505,81.513 V 81.513 L 78.522,81.579 H 112.015 V 72.306 72.306 L 114.495,69.826 133.51,69.682 133.487,64.773 114.382,64.611 113.974,64.381 113.693,64.033 113.38,63.105 113.172,62.074 112.797,61.187 111.574,58.673 109.985,56.39 108.079,54.363 105.907,52.615 103.516,51.171 100.957,50.056 98.279,49.294 95.531,48.909 95.223,49.031 V 49.031 L 95.023,49.691 94.994,50.391 95.015,51.808 95.022,61.901 V 61.901 L 95.025,65.208 V 65.208 L 95.027,68.515 V 68.515 H 99.229 L 99.477,68.516 V 68.516 68.629 L 99.528,73.98 V 73.98 L 99.852,74.446 100.404,74.389 100.912,74.167 101.812,73.495 102.877,72.515 103.856,71.445 105.226,69.258 105.733,68.07 106.093,66.831 106.2,65.534 106.045,64.239 105.855,63.087 105.504,61.978 104.459,59.894 103.81,58.779 103.042,57.746 101.329,55.816 100.93,55.372 100.371,55.077 99.836,55.095 99.508,55.588 99.489,61.902"
+           inkscape:label="Redwork Underpath 3"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_845"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 99.489,61.902 99.508,55.588 99.836,55.095 100.371,55.077 100.93,55.372 101.329,55.816 103.042,57.746 103.81,58.779 104.459,59.894 105.504,61.978 105.855,63.087 106.045,64.239 106.2,65.534 106.093,66.831 105.733,68.07 105.226,69.258 103.856,71.445 102.877,72.515 101.812,73.495 100.912,74.167 100.404,74.389 99.852,74.446 99.528,73.98 V 73.98 L 99.477,68.629 V 68.516"
+           inkscape:label="Redwork 4"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_6150"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 99.477,68.516 99.482,65.209"
+           inkscape:label="Redwork Underpath 5"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_7734"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 99.482,65.209 99.477,68.516 V 68.516 L 99.229,68.515 H 95.027 V 68.515 L 95.025,65.208"
+           inkscape:label="Redwork 6"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_376"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 95.025,65.208 H 99.229 L 99.482,65.209 V 65.209 L 99.485,63.278 99.489,61.902"
+           inkscape:label="Redwork Underpath 7"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_9808"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 99.489,61.902 99.485,63.278 99.482,65.209 V 65.209 L 99.229,65.208 H 95.025 V 65.208 L 95.022,61.901"
+           inkscape:label="Redwork 8"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_6122"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 95.022,61.901 H 99.229 L 99.489,61.902"
+           inkscape:label="Redwork Underpath 9"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_9923"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 99.489,61.902 99.229,61.901 H 95.022 V 61.901 L 95.015,51.808 94.994,50.391 95.023,49.691 95.223,49.031 V 49.031 L 95.531,48.909 98.279,49.294 100.957,50.056 103.516,51.171 105.907,52.615 108.079,54.363 109.985,56.39 111.574,58.673 112.797,61.187 113.172,62.074 113.38,63.105 113.693,64.033 113.974,64.381 114.382,64.611 133.487,64.773 133.51,69.682 114.495,69.826 112.015,72.306"
+           inkscape:label="Redwork 10"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_4791"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 112.015,72.306 111.256,73.065 109.504,74.558 107.663,75.931 105.731,77.159 103.706,78.216 101.589,79.077 99.376,79.716 98.277,79.881 97.046,80.192 95.895,80.27 95.416,80.103 95.036,79.735 95.027,68.515"
+           inkscape:label="Redwork Underpath 11"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_1709"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 95.027,68.515 95.036,79.735 95.416,80.103 95.895,80.27 97.046,80.192 98.277,79.881 99.376,79.716 101.589,79.077 103.706,78.216 105.731,77.159 107.663,75.931 109.504,74.558 111.256,73.065 112.015,72.306 V 72.306 81.579 H 78.522 L 78.505,81.513"
+           inkscape:label="Redwork 12"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_9254"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 78.505,81.513 83.846,80.184 85.854,79.728 86.855,79.46 87.795,79.067 87.912,76.804 87.914,74.502 87.853,66.359 87.9,50.593"
+           inkscape:label="Redwork Underpath 13"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_1777"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 87.9,50.593 87.853,66.359 87.914,74.502 87.912,76.804 87.795,79.067 86.855,79.46 85.854,79.728 83.846,80.184 78.505,81.513 V 81.513 L 77.402,81.787 71.423,83.24 70.235,83.597 69.029,83.815 67.817,83.804 66.608,83.475 59.573,81.728 53.72,80.295 V 80.295 L 53.577,53.008 53.724,52.429"
+           inkscape:label="Redwork 14"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_8374"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 53.724,52.429 54.211,52.553 57.705,53.26 61.231,53.774 68.296,54.72 76.836,53.661 82.121,52.774 84.719,52.139 87.221,51.209 87.599,50.545 87.556,50.012 87.187,49.591 86.586,49.259 85.069,48.782 83.761,48.413 79.983,47.632 76.168,47.034 69.829,46.259 V 46.259 L 88.249,46.331 V 46.331 L 88.25,46.14 88.379,40.452 V 40.452 L 93.599,40.579 92.874,38.66 91.947,36.757 89.839,33.271 90.716,33.315 91.945,33.263 92.093,32.971 V 29.429 L 91.953,29.153 91.616,28.989 86.525,28.97 84.271,27.083 84.154,26.583 86.795,23.497 86.943,23.005 86.824,22.721 84.201,20.429 83.913,20.361 83.496,20.558 81.125,23.371 80.152,24.288 79.471,24.115 76.896,22.903 76.611,22.574 76.59,22.272 78.11,18.95 78.113,18.605 77.926,18.349 77.142,17.943 74.715,16.887 74.428,16.902 74.138,17.142 73.165,19.369 72.072,21.49 70.041,21.214 68.206,21.06 68.102,16.39 64.024,16.42 63.946,20.925 63.83,21.304 60.258,22.342 56.987,23.828 54.017,25.721 51.346,27.978 48.973,30.558 46.896,33.42 45.114,36.522 43.626,39.823 45.562,40.751 47.672,41.542 51.886,42.99"
+           inkscape:label="Redwork Underpath 15"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_8044"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 51.886,42.99 47.672,41.542 45.562,40.751 43.626,39.823 45.114,36.522 46.896,33.42 48.973,30.558 51.346,27.978 54.017,25.721 56.987,23.828 60.258,22.342 63.83,21.304 63.946,20.925 64.024,16.42 68.102,16.39 68.206,21.06 70.041,21.214 72.072,21.49 73.165,19.369 74.138,17.142 74.428,16.902 74.715,16.887 77.142,17.943 77.926,18.349 78.113,18.605 78.11,18.95 76.59,22.272 76.611,22.574 76.896,22.903 79.471,24.115 80.152,24.288 81.125,23.371 83.496,20.558 83.913,20.361 84.201,20.429 86.824,22.721 86.943,23.005 86.795,23.497 84.154,26.583 84.271,27.083 86.525,28.97 91.616,28.989 91.953,29.153 92.093,29.429 V 32.971 L 91.945,33.263 90.716,33.315 89.839,33.271 91.947,36.757 92.874,38.66 93.599,40.579 88.379,40.452"
+           inkscape:label="Redwork 16"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2295"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 88.379,40.452 88.219,40.448 74.493,40.494 70.236,35.572 62.003,35.839 51.886,42.99"
+           inkscape:label="Redwork Underpath 17"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_4213"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 51.886,42.99 62.003,35.839 70.236,35.572 74.493,40.494 88.219,40.448 88.379,40.452 V 40.452 L 88.25,46.14 88.249,46.331"
+           inkscape:label="Redwork 18"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_6174"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 88.249,46.331 110.625,46.418 110.739,46.318 V 46.318 L 106.316,41.278 101.632,35.84 100.657,34.644 100.093,33.801 111.463,34.004 113.539,34.044 113.527,20.984 113.554,20.338 113.399,19.798 113.034,19.392 112.433,19.146 V 19.146 L 106.262,15.95 100.006,12.959 106.328,9.25 107.332,8.693 V 8.693 L 113.415,5.319 116.257,3.792 V 3.792 L 121.577,0.932 H 125.2 V 0.932 H 135.94 V 12.091 12.091 H 147.176 L 147.612,12.195 V 12.195 L 150.126,1.712 154.848,1.64 V 1.64 L 154.85,1.764 151.095,18.7"
+           inkscape:label="Redwork Underpath 19"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_5334"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 151.095,18.7 154.85,1.764 154.848,1.64"
+           inkscape:label="Redwork 20"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2893"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 154.848,1.64 162.759,1.519 169.089,1.434 175.416,1.544 179.314,19.208 182.994,36.98 V 37.2 37.2 H 182.604 165.914 V 37.2 H 162.265 V 37.2 L 162.25,12.394"
+           inkscape:label="Redwork Underpath 21"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_8689"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 162.25,12.394 162.265,37.2"
+           inkscape:label="Redwork 22"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_5415"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 162.265,37.2 162.273,50.832 V 50.832 H 162.271 L 158.773,50.835 V 50.835 L 151.916,50.84 141.91,50.668 V 50.668 L 141.692,50.208 141.618,45.028"
+           inkscape:label="Redwork Underpath 23"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_5495"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 141.618,45.028 141.692,50.208 141.91,50.668 V 50.668 L 151.916,50.84 158.773,50.835"
+           inkscape:label="Redwork 24"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_4656"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 158.773,50.835 158.765,37.2 V 37.2 L 158.75,12.394"
+           inkscape:label="Redwork Underpath 25"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_1751"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 158.75,12.394 158.765,37.2"
+           inkscape:label="Redwork 26"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2614"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 158.765,37.2 H 142.896"
+           inkscape:label="Redwork Underpath 27"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_1444"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 142.896,37.2 H 158.765 V 37.2 L 158.773,50.835"
+           inkscape:label="Redwork 28"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_7493"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 158.773,50.835 158.792,81.961 V 82.13"
+           inkscape:label="Redwork Underpath 29"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_827"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 158.792,82.13 V 81.961 L 158.773,50.835 V 50.835 L 162.271,50.832 H 162.273"
+           inkscape:label="Redwork 30"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_3746"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 162.273,50.832 165.922,50.825"
+           inkscape:label="Redwork Underpath 31"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_7165"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 165.922,50.825 162.273,50.832"
+           inkscape:label="Redwork 32"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_7954"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 162.273,50.832 162.292,81.519 162.074,81.974 V 82.136"
+           inkscape:label="Redwork Underpath 33"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_93"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 162.074,82.136 V 81.974 L 162.292,81.519 162.273,50.832 V 50.832 L 162.265,37.2"
+           inkscape:label="Redwork 34"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2417"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 162.265,37.2 H 158.765"
+           inkscape:label="Redwork Underpath 35"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_7578"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 158.765,37.2 H 162.265 V 37.2 H 165.914"
+           inkscape:label="Redwork 36"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_3262"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 165.914,37.2 165.9,12.394"
+           inkscape:label="Redwork Underpath 37"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_4596"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 165.9,12.394 165.914,37.2 V 37.2 H 182.604 182.994"
+           inkscape:label="Redwork 38"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_5951"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 182.994,37.2 V 50.791 L 165.922,50.825 V 50.825 L 165.914,37.2"
+           inkscape:label="Redwork Underpath 39"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_4029"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 165.914,37.2 165.922,50.825"
+           inkscape:label="Redwork 40"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_1563"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 165.922,50.825 165.931,67.959 V 67.959 H 171.392 V 67.959 60.4 L 188.032,60.436 188.448,60.246 188.629,59.855 188.606,53 V 53 H 188.733 202.527"
+           inkscape:label="Redwork Underpath 41"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_2207"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 202.527,53 H 188.733 188.606"
+           inkscape:label="Redwork 42"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_8582"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 188.606,53 188.591,48.6 V 48.6 H 188.733 202.527"
+           inkscape:label="Redwork Underpath 43"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_2878"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 202.527,48.6 H 188.733 188.591"
+           inkscape:label="Redwork 44"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_1026"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 188.591,48.6 188.571,42.645 188.75,42.259 189.139,42.078 211.317,42.3"
+           inkscape:label="Redwork Underpath 45"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_8801"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 211.317,42.3 189.139,42.078 188.75,42.259 188.571,42.645 188.591,48.6 V 48.6 L 188.606,53 V 53 L 188.629,59.855 188.448,60.246 188.032,60.436 171.392,60.4 V 67.959"
+           inkscape:label="Redwork 46"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_6058"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 171.392,67.959 V 90.725 90.725 L 175.381,89.675 181.662,82.597 184.444,89.857 191.665,87.424 192.051,75.048 196.18,74.978 V 74.978 L 196.161,69.702 196.264,68.295 196.655,67.657 215.877,43.837 223.122,43.282 230.247,42.991 231.035,46.531"
+           inkscape:label="Redwork Underpath 47"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3100"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 231.035,46.531 230.247,42.991 223.122,43.282 215.877,43.837 196.655,67.657 196.264,68.295 196.161,69.702 196.18,74.978"
+           inkscape:label="Redwork 48"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2846"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 196.18,74.978 196.2,80.661 200.463,83.362 V 83.362 L 200.467,86.937 200.612,87.245 202.689,89.54 215.374,89.495 223.603,75.363 223.967,75.233 V 75.233 L 229.987,92.139 230.244,92.118 V 92.118 L 230.28,92.563 230.641,92.891 242.218,96.922 248.707,95.661 254.783,84.455 272.127,43.464 272.91,43.351 278.55,43.373 279.176,43.658 279.169,44.445 278.789,45.353 258.012,95.514 258.827,97.927 270.082,101.743 271.713,102.037 288.451,101.208 305.283,100.609 305.701,100.39 305.749,100.444 315.379,91.962 V 91.962 L 320.398,91.908 334.1,91.901 334.572,91.679 334.754,91.22 334.617,82.674 334.618,76.993 V 76.993 H 347.163 V 99.785 100 100 H 337.089"
+           inkscape:label="Redwork Underpath 49"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3257"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 337.089,100 H 347.163"
+           inkscape:label="Redwork 50"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2362"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 347.163,100 H 357.611"
+           inkscape:label="Redwork Underpath 51"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3836"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 357.611,100 H 347.163 V 100 99.785 76.993 H 334.618"
+           inkscape:label="Redwork 52"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_450"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 334.618,76.993 334.619,74.004 334.739,56.68 334.546,56.253 334.192,56.09 V 56.09 H 347.226 L 347.675,55.874 347.849,55.443 347.833,51.557 347.647,51.154 347.226,50.962 H 344.55 V 50.962 H 315.774 L 315.353,51.154 315.167,51.557 315.151,55.443 315.325,55.874 315.774,56.09 V 56.09 H 330.255"
+           inkscape:label="Redwork Underpath 53"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3438"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 330.255,56.09 H 315.774 V 56.09 L 315.325,55.874 315.151,55.443 315.167,51.557 315.353,51.154 315.774,50.962 H 344.55"
+           inkscape:label="Redwork 54"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2191"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 344.55,50.962 345.295,50.719 345.99,50.302 347.225,49.104 349.293,46.271 350.463,44.272 351.356,42.145 351.975,39.923 352.321,37.641 352.397,35.333 352.206,33.032 351.749,30.772 351.029,28.586 350.04,26.707 348.865,24.926 347.49,23.305 345.895,21.904 344.962,21.194 344.294,20.375 344.148,19.929 344.175,19.459 344.411,18.966 344.891,18.453 346.598,15.944 348.41,13.511 352.055,8.664 352.25,7.865 352.194,7.12 351.927,6.438 351.487,5.831 350.252,4.878 348.808,4.341 347.756,4.302 346.759,4.481 345.812,4.84 344.914,5.34 343.245,6.611 341.723,7.987 338.621,11.619 335.923,15.571 335.424,16.274 334.838,16.849 334.204,17.262 333.56,17.477 332.943,17.46 332.393,17.177 331.946,16.593 331.64,15.674 330.414,13.501 329.08,11.392 327.58,9.406 325.859,7.602 324.276,6.229 322.465,5.115 320.48,4.434 319.44,4.31 318.376,4.358 317.464,4.389 316.784,4.686 316.321,5.192 316.058,5.848 315.982,6.597 316.077,7.382 316.328,8.145 316.72,8.828 318.54,12.323 320.686,15.625 325.356,21.987 325.001,22.626 324.505,23.155 323.9,23.56 323.222,23.826 322.503,23.937 321.777,23.878 321.077,23.635 320.437,23.192 317.996,22.316 315.469,21.614 312.919,21.309 V 21.309 L 312.898,21.307 311.609,21.371 310.326,21.616 309.422,21.967 308.656,22.497 308.043,23.172 307.595,23.96 307.328,24.827 307.255,25.741 307.389,26.667 307.744,27.573 308.381,28.713 309.154,29.759 311.011,31.613 313.127,33.209 315.314,34.624 315.227,36.59 315.308,38.63 315.909,42.813 316.985,46.926 318.405,50.726"
+           inkscape:label="Redwork Underpath 55"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_8799"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 318.405,50.726 316.985,46.926 315.909,42.813 315.308,38.63 315.227,36.59 315.314,34.624 313.127,33.209 311.011,31.613 309.154,29.759 308.381,28.713 307.744,27.573 307.389,26.667 307.255,25.741 307.328,24.827 307.595,23.96 308.043,23.172 308.656,22.497 309.422,21.967 310.326,21.616 311.609,21.371 312.898,21.307 312.919,21.309"
+           inkscape:label="Redwork 56"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_7358"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 312.919,21.309 312.975,20.846 V 0.556 H 252.312 V 15.9 L 233.344,16.178 233.297,16.188 V 16.188 L 233.33,16.335 231.746,23.466 221.946,30.205 215.711,34.397 215.255,34.586 214.345,34.592 190.773,34.585 190.396,34.422 V 34.422 L 190.216,34.083 190.223,33.127 190.501,20.553 190.559,20.509"
+           inkscape:label="Redwork Underpath 57"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_9815"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 190.559,20.509 190.501,20.553 190.223,33.127 190.216,34.083 190.396,34.422 V 34.422 L 190.773,34.585 214.345,34.592 215.255,34.586 215.711,34.397 221.946,30.205 231.746,23.466 233.33,16.335 233.297,16.188"
+           inkscape:label="Redwork 58"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_8950"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 233.297,16.188 233.271,16.069 226.929,6.894 207.408,7.603 190.559,20.509 V 20.509 L 192.412,8.776 196.483,7.116 196.95,7.109 197.333,7.428 200.623,12.76"
+           inkscape:label="Redwork Underpath 59"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_1009"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 200.623,12.76 197.333,7.428 196.95,7.109 196.483,7.116 192.412,8.776 190.559,20.509 V 20.509 L 207.408,7.603 226.929,6.894 233.271,16.069 233.297,16.188 V 16.188 L 233.344,16.178 252.312,15.9 V 0.556 H 312.975 V 20.846 L 312.919,21.309 V 21.309 L 315.469,21.614 317.996,22.316 320.437,23.192 321.077,23.635 321.777,23.878 322.503,23.937 323.222,23.826 323.9,23.56 324.505,23.155 325.001,22.626 325.356,21.987 320.686,15.625 318.54,12.323 316.72,8.828 316.328,8.145 316.077,7.382 315.982,6.597 316.058,5.848 316.321,5.192 316.784,4.686 317.464,4.389 318.376,4.358 319.44,4.31 320.48,4.434 322.465,5.115 324.276,6.229 325.859,7.602 327.58,9.406 329.08,11.392 330.414,13.501 331.64,15.674 331.946,16.593 332.393,17.177 332.943,17.46 333.56,17.477 334.204,17.262 334.838,16.849 335.424,16.274 335.923,15.571 338.621,11.619 341.723,7.987 343.245,6.611 344.914,5.34 345.812,4.84 346.759,4.481 347.756,4.302 348.808,4.341 350.252,4.878 351.487,5.831 351.927,6.438 352.194,7.12 352.25,7.865 352.055,8.664 348.41,13.511 346.598,15.944 344.891,18.453 344.411,18.966 344.175,19.459 344.148,19.929 344.294,20.375 344.962,21.194 345.895,21.904 347.49,23.305 348.865,24.926 350.04,26.707 351.029,28.586 351.749,30.772 352.206,33.032 352.397,35.333 352.321,37.641 351.975,39.923 351.356,42.145 350.463,44.272 349.293,46.271 347.225,49.104 345.99,50.302 345.295,50.719 344.55,50.962 V 50.962 H 347.226 L 347.647,51.154 347.833,51.557 347.849,55.443 347.675,55.874 347.226,56.09 H 334.192"
+           inkscape:label="Redwork 60"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2474"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 334.192,56.09 H 330.255"
+           inkscape:label="Redwork Underpath 61"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_6616"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 330.255,56.09 H 334.192"
+           inkscape:label="Redwork 62"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_9740"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 334.192,56.09 334.143,56.067 330.257,56.089 330.255,56.09 V 56.09 L 329.884,56.281 329.708,56.7 329.792,86.5 329.613,86.924 329.229,87.121 312.6,87.233 V 87.233 87.195 L 305.452,81.4"
+           inkscape:label="Redwork Underpath 63"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3376"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 305.452,81.4 312.6,87.195 V 87.233"
+           inkscape:label="Redwork 64"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_154"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 312.6,87.233 305.871,87.279 305.692,87.281 V 87.281 L 305.679,86.031 305.452,81.4 V 81.4 L 304.618,79.72 303.779,79.415 286.105,84.86 V 84.86 L 288.212,79.521 290.5,74.145 295.461,63.326 296.415,61.336 V 61.336 L 296.349,61.305 292.273,59.56 V 59.56 L 286.067,74.253 277.836,70.95 284.121,56.07 292.273,59.56"
+           inkscape:label="Redwork Underpath 65"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3991"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 292.273,59.56 284.121,56.07 277.836,70.95 286.067,74.253 292.273,59.56 V 59.56 L 296.349,61.305 296.415,61.336"
+           inkscape:label="Redwork 66"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_7196"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 296.415,61.336 305.616,42.133 V 42.133 L 305.82,42.231 300.776,71.962 310.974,65.049 311.026,65.126 310.809,65.58 310.793,77.42 310.996,77.904 311.48,78.107"
+           inkscape:label="Redwork Underpath 67"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3962"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 311.48,78.107 310.996,77.904 310.793,77.42 310.809,65.58 311.026,65.126"
+           inkscape:label="Redwork 68"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2731"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 311.026,65.126 311.48,64.946 323.32,64.961 323.746,65.153 323.939,65.58 323.954,77.42 323.774,77.874 323.32,78.092 311.48,78.107"
+           inkscape:label="Redwork Underpath 69"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_9603"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 311.48,78.107 323.32,78.092 323.774,77.874 323.954,77.42 323.939,65.58 323.746,65.153 323.32,64.961 311.48,64.946 311.026,65.126 310.974,65.049 300.776,71.962 305.82,42.231 305.616,42.133"
+           inkscape:label="Redwork 70"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_7103"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 305.616,42.133 305.807,41.734 288.449,20.122 287.658,20.12 V 20.12 L 263.5,20.056"
+           inkscape:label="Redwork Underpath 71"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3446"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 263.5,20.056 287.658,20.12"
+           inkscape:label="Redwork 72"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_5098"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 287.658,20.12 288.048,19.946 288.23,19.554 V 11.845 L 288.048,11.454 287.606,11.257 277.286,11.315 263.694,11.257 263.252,11.454 263.07,11.845 V 19.554 L 263.252,19.945 V 19.946 L 263.5,20.056 V 20.056 H 263.3 L 252.089,32.886 247.303,41.715 244.587,47.028 239.361,63.798 237.509,69.622 V 69.622 L 237.533,69.629 244.027,71.96 249.191,56.711 242.359,54.472"
+           inkscape:label="Redwork Underpath 73"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_9774"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 242.359,54.472 249.191,56.711 244.027,71.96 237.533,69.629 237.509,69.622 V 69.622 L 239.361,63.798 244.587,47.028 247.303,41.715 252.089,32.886 263.3,20.056 H 263.5 V 20.056 L 263.252,19.946 V 19.945 L 263.07,19.554 V 11.845 L 263.252,11.454 263.694,11.257 277.286,11.315 287.606,11.257 288.048,11.454 288.23,11.845 V 19.554 L 288.048,19.946 287.658,20.12 V 20.12 L 288.449,20.122 305.807,41.734 305.616,42.133 V 42.133 L 296.415,61.336 V 61.336 L 295.461,63.326 290.5,74.145 288.212,79.521 286.105,84.86"
+           inkscape:label="Redwork 74"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_4850"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 286.105,84.861 276.04,88.597"
+           inkscape:label="Redwork Underpath 75"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_1152"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 276.04,88.597 286.105,84.861 V 84.86 L 303.779,79.415 304.618,79.72 305.452,81.4 V 81.4 L 305.679,86.031 305.692,87.281 V 87.281 L 305.871,87.279 312.6,87.233 V 87.233 L 329.229,87.121 329.613,86.924 329.792,86.5 329.708,56.7 329.884,56.281 330.255,56.09 V 56.09 L 330.257,56.089 334.143,56.067 334.192,56.09 V 56.09 L 334.546,56.253 334.739,56.68 334.619,74.004 334.618,76.993 V 76.993 L 334.617,82.674 334.754,91.22 334.572,91.679 334.1,91.901 320.398,91.908 315.379,91.962"
+           inkscape:label="Redwork 76"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_7351"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 315.379,91.962 306.19,92.061"
+           inkscape:label="Redwork Underpath 77"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_5265"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 306.19,92.061 315.379,91.962 V 91.962 L 305.749,100.444"
+           inkscape:label="Redwork 78"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2207"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 305.701,100.39 305.868,99.953 305.739,95.317 305.726,90.673 305.692,87.281"
+           inkscape:label="Redwork Underpath 79"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_6072"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 305.692,87.281 305.726,90.673 305.739,95.317 305.868,99.953 305.701,100.39 V 100.39 L 305.283,100.609 288.451,101.208 271.713,102.037 270.082,101.743 258.827,97.927 258.012,95.514 278.789,45.353 279.169,44.445 279.176,43.658 278.55,43.373 272.91,43.351 272.127,43.464 254.783,84.455 248.707,95.661 242.218,96.922 230.641,92.891 230.28,92.563 230.244,92.118"
+           inkscape:label="Redwork 80"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_843"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 230.244,92.118 230.237,92.026 234.671,78.55 237.509,69.622"
+           inkscape:label="Redwork Underpath 81"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3853"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 237.509,69.622 234.671,78.55 230.237,92.026 230.244,92.118 V 92.118 L 229.987,92.139 223.967,75.233"
+           inkscape:label="Redwork 82"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2255"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 223.967,75.233 220.721,66.117 V 66.117 L 226.966,64.926 V 64.926 L 239.269,62.58"
+           inkscape:label="Redwork Underpath 83"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_1115"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 239.269,62.58 226.966,64.926"
+           inkscape:label="Redwork 84"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2228"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 226.966,64.926 226.954,64.864 224.916,56.511 229.902,55.382 229.909,55.416 V 55.416 L 231.772,63.735"
+           inkscape:label="Redwork Underpath 85"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_2395"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 231.772,63.735 229.909,55.416"
+           inkscape:label="Redwork 86"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_4532"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 229.909,55.416 230.031,55.389 230.83,54.615 231.549,53.701 232.156,52.679 232.617,51.583 232.897,50.447 232.963,49.305 232.782,48.19 232.319,47.136 230.338,47.198 227.042,47.463 221.71,47.831 217.582,48.234 200.566,69.676 200.451,71.087 200.455,74.906"
+           inkscape:label="Redwork Underpath 87"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_9537"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 200.455,74.906 200.451,71.087 200.566,69.676 217.582,48.234 221.71,47.831 227.042,47.463 230.338,47.198 232.319,47.136 232.782,48.19 232.963,49.305 232.897,50.447 232.617,51.583 232.156,52.679 231.549,53.701 230.83,54.615 230.031,55.389 229.909,55.416 V 55.416 L 229.902,55.382 224.916,56.511 226.954,64.864 226.966,64.926 V 64.926 L 220.721,66.117"
+           inkscape:label="Redwork 88"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_8635"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 220.615,66.011 219.837,66.191 218.826,66.787 217.187,68.01 216.329,68.738 215.606,69.592 214.352,71.463 213.799,73.261 213.666,74.791"
+           inkscape:label="Redwork Underpath 89"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_5032"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 213.666,74.791 213.799,73.261 214.352,71.463 215.606,69.592 216.329,68.738 217.187,68.01 218.826,66.787 219.837,66.191 220.615,66.011"
+           inkscape:label="Redwork 90"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_8491"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 220.597,66.04 219.975,67.039 219.27,68.076 218.574,70.226 217.767,72.344 216.898,74.566 215.819,76.696 215.522,77.37 214.992,77.852 214.38,77.939 214.091,77.771 213.838,77.427 213.637,75.132 213.666,74.791"
+           inkscape:label="Redwork Underpath 91"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_6516"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 213.666,74.791 213.637,75.132 213.838,77.427 214.091,77.771 214.38,77.939 214.992,77.852 215.522,77.37 215.819,76.696 216.898,74.566 217.767,72.344 218.574,70.226 219.27,68.076 219.975,67.039 220.597,66.04 220.721,66.117 223.967,75.233 V 75.233 L 223.603,75.363 215.374,89.495 202.689,89.54 200.612,87.245 200.467,86.937 200.463,83.362"
+           inkscape:label="Redwork 92"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_1841"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 200.463,83.362 200.455,74.906 V 74.906 L 212.618,74.7 213.666,74.791"
+           inkscape:label="Redwork Underpath 93"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_6870"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 213.666,74.791 212.618,74.7 200.455,74.906 V 74.906 L 200.463,83.362 V 83.362 L 196.2,80.661 196.18,74.978"
+           inkscape:label="Redwork 94"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_4402"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 196.18,74.978 200.455,74.906"
+           inkscape:label="Redwork Underpath 95"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_8824"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 200.455,74.906 196.18,74.978 V 74.978 L 192.051,75.048 191.665,87.424 184.444,89.857 181.662,82.597 175.381,89.675 171.392,90.725"
+           inkscape:label="Redwork 96"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_5362"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 171.392,90.725 164.207,92.615"
+           inkscape:label="Redwork Underpath 97"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_4021"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 164.207,92.615 171.392,90.725 V 90.725 67.959 67.959 H 165.931"
+           inkscape:label="Redwork 98"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_8689"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 165.931,67.959 165.939,81.519 165.747,81.946 165.311,82.142 162.074,82.136 V 82.136 L 158.792,82.13 V 82.13 L 145.647,82.106 V 82.106 81.857 70.322 L 145.641,70.059 V 70.059 L 146.121,70.047 146.859,69.796 147.741,69.202 148.369,68.337 148.688,67.315 148.642,66.251 148.284,65.507 147.792,64.845 147.165,64.329 146.399,64.02 145.36,63.946 144.357,64.229 143.503,64.822 142.91,65.681 142.651,66.275 142.585,66.918"
+           inkscape:label="Redwork Underpath 99"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_7332"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 142.585,66.918 142.651,66.275 142.91,65.681 143.503,64.822 144.357,64.229 145.36,63.946 146.399,64.02 147.165,64.329 147.792,64.845 148.284,65.507 148.642,66.251 148.688,67.315 148.369,68.337 147.741,69.202 146.859,69.796 146.121,70.047 145.641,70.059"
+           inkscape:label="Redwork 100"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_7170"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 145.641,70.059 145.365,70.066 144.629,69.881 143.951,69.523 143.369,69.018 142.921,68.397 142.647,67.687 142.585,66.918"
+           inkscape:label="Redwork Underpath 101"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_6044"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 142.585,66.918 142.647,67.687 142.921,68.397 143.369,69.018 143.951,69.523 144.629,69.881 145.365,70.066 145.641,70.059 V 70.059 L 145.647,70.322 V 81.857 82.106"
+           inkscape:label="Redwork 102"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2384"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 145.647,82.106 125.157,82.068 V 82.068 82.104 L 125.2,104.611"
+           inkscape:label="Redwork Underpath 103"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_943"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 125.2,104.611 125.157,82.104 V 82.068"
+           inkscape:label="Redwork 104"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_5410"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 125.157,82.068 121.654,82.062 V 82.062 82.254 L 121.457,82.694 121.5,104.611"
+           inkscape:label="Redwork Underpath 105"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_4421"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 121.5,104.611 121.457,82.694 121.654,82.254 V 82.062"
+           inkscape:label="Redwork 106"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_9121"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 121.654,82.062 119.789,82.058 H 118.593 L 118.154,82.254 117.957,82.694 117.982,95.338 V 95.338 L 118,104.611"
+           inkscape:label="Redwork Underpath 107"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_6421"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 118,104.611 117.982,95.338"
+           inkscape:label="Redwork 108"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_9758"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 117.982,95.338 H 117.852 87.905 V 95.338 103.61 103.61 L 83.734,101.897"
+           inkscape:label="Redwork Underpath 109"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_8865"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 83.734,101.897 87.905,103.61 V 103.61 95.338"
+           inkscape:label="Redwork 110"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_4863"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 87.905,95.338 V 88.899 H 52.079 L 83.734,101.897 V 101.897 L 83.803,101.731 V 92.732 H 78.73"
+           inkscape:label="Redwork Underpath 111"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_5199"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 78.73,92.732 H 83.803 V 101.731 L 83.734,101.897 V 101.897 L 52.079,88.899 H 87.905 V 95.338 95.338 H 117.852 117.982 V 95.338 L 117.957,82.694 118.154,82.254 118.593,82.058 H 119.789 L 121.654,82.062 V 82.062 L 125.157,82.068 V 82.068 L 145.647,82.106 V 82.106 L 158.792,82.13 V 82.13 L 162.074,82.136 V 82.136 L 165.311,82.142 165.747,81.946 165.939,81.519 165.931,67.959 V 67.959 L 165.922,50.825 V 50.825 L 182.994,50.791 V 37.2 37.2 36.98 L 179.314,19.208 175.416,1.544 169.089,1.434 162.759,1.519 154.848,1.64 V 1.64 L 150.126,1.712 147.612,12.195"
+           inkscape:label="Redwork 112"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_9991"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 147.612,12.195 141.513,37.627 141.618,45.028"
+           inkscape:label="Redwork Underpath 113"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_4658"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 141.618,45.028 141.513,37.627 147.612,12.195 V 12.195 L 147.176,12.091 H 135.94"
+           inkscape:label="Redwork 114"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_6908"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 135.94,12.091 V 45.028 45.028 H 141.617 141.618"
+           inkscape:label="Redwork Underpath 115"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_8934"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 141.618,45.028 H 141.617 135.94"
+           inkscape:label="Redwork 116"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_6465"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 135.94,45.028 V 54.037 L 135.885,55.594 135.94,56.538 125.294,56.494 125.2,56.495 V 56.495 56.382 49.544"
+           inkscape:label="Redwork Underpath 117"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_839"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 125.2,49.544 V 56.382 56.495"
+           inkscape:label="Redwork 118"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_7823"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 125.2,56.495 122.592,56.503 121.305,56.402 114.613,50.053 V 50.053 L 114.733,49.927 118.932,46.669"
+           inkscape:label="Redwork Underpath 119"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_7294"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 118.932,46.669 114.733,49.927 114.613,50.053 V 50.053 L 121.305,56.402 122.592,56.503 125.2,56.495 V 56.495 L 125.294,56.494 135.94,56.538 135.885,55.594 135.94,54.037 V 45.028 45.028 12.091 12.091 0.932 H 125.2"
+           inkscape:label="Redwork 120"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_768"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 125.2,0.932 V 1.04 7.257"
+           inkscape:label="Redwork Underpath 121"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_9522"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 125.2,7.257 V 1.04 0.932 0.932 H 121.577 L 116.257,3.792"
+           inkscape:label="Redwork 122"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_8056"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 116.257,3.792 116.41,4.076 119.667,8.275"
+           inkscape:label="Redwork Underpath 123"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_1404"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 119.667,8.275 116.41,4.076 116.257,3.792 V 3.792 L 113.415,5.319 107.332,8.693"
+           inkscape:label="Redwork 124"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2668"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 107.332,8.693 107.29,8.617 V 1 H 73 L 72.824,11.118 H 57.737 V 11.118 L 62.407,7.84 61.426,7.892 61.316,7.65 V 7.65 L 61.552,7.543 61.711,7.217 61.731,1.683 61.575,1.323 61.123,1.105 15.966,0.991 15.632,1.146 15.481,1.417 15.429,6.132 15.572,7.456 15.974,7.639 51.311,7.714 V 7.714 L 37.385,16.677 37.245,16.705 V 16.705 L 37.086,15.922 36.777,15.218 36.324,14.601 35.755,14.089 35.099,13.7 34.382,13.451 33.632,13.36 32.878,13.446 32.148,13.725 31.284,14.339 30.649,15.171 30.27,16.151 30.173,17.204 30.171,18.025"
+           inkscape:label="Redwork Underpath 125"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_643"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 30.171,18.025 30.173,17.204 30.27,16.151 30.649,15.171 31.284,14.339 32.148,13.725 32.878,13.446 33.632,13.36 34.382,13.451 35.099,13.7 35.755,14.089 36.324,14.601 36.777,15.218 37.086,15.922 37.245,16.705"
+           inkscape:label="Redwork 126"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_9199"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 37.245,16.705 37.255,16.758 37.221,17.606 37.002,18.428 36.617,19.185 36.085,19.839 35.424,20.352 34.654,20.686 33.793,20.803 32.578,20.619 31.521,20.03 30.695,19.134 30.171,18.025"
+           inkscape:label="Redwork Underpath 127"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_1003"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 30.171,18.025 30.695,19.134 31.521,20.03 32.578,20.619 33.793,20.803 34.654,20.686 35.424,20.352 36.085,19.839 36.617,19.185 37.002,18.428 37.221,17.606 37.255,16.758 37.245,16.705 V 16.705 L 37.385,16.677 51.311,7.714 V 7.714 L 15.974,7.639 15.572,7.456"
+           inkscape:label="Redwork 128"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2898"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 15.479,7.661 21.811,17.839 28.805,24.405"
+           inkscape:label="Redwork Underpath 129"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_8249"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 28.805,24.405 21.811,17.839 15.479,7.661"
+           inkscape:label="Redwork 130"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_5504"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 15.392,6.833 15.177,5.471 14.851,4.773 14.383,4.148 13.275,3.239 11.914,2.777 10.481,2.801 9.156,3.351 8.215,4.15 7.576,5.2 7.229,6.394 7.163,7.625 V 7.625 L 7.504,8.639 8.039,9.572 8.768,10.346 9.63,10.85 V 10.85 L 9.693,10.886 10.919,11.204 12.181,11.102 13.365,10.632 14.361,9.85 15.134,8.515 15.299,7.627"
+           inkscape:label="Redwork Underpath 131"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_8994"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 15.299,7.627 15.134,8.515 14.361,9.85 13.365,10.632 12.181,11.102 10.919,11.204 9.693,10.886 9.63,10.85 V 10.85 L 8.768,10.346 8.039,9.572 7.504,8.639 7.163,7.625 V 7.625 L 7.229,6.394 7.576,5.2 8.215,4.15 9.156,3.351 10.481,2.801 11.914,2.777 13.275,3.239 14.383,4.148 14.851,4.773 15.177,5.471 15.392,6.833 15.429,6.132 15.481,1.417 15.632,1.146 15.966,0.991 61.123,1.105 61.575,1.323 61.731,1.683 61.711,7.217 61.552,7.543 61.316,7.65"
+           inkscape:label="Redwork 132"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_7687"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 61.316,7.65 61.129,7.735 51.311,7.714"
+           inkscape:label="Redwork Underpath 133"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_9577"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 51.311,7.714 61.129,7.735 61.316,7.65 V 7.65 L 61.426,7.892 62.407,7.84 57.737,11.118 V 11.118 H 72.824 L 73,1 H 107.29 V 8.617 L 107.332,8.693 V 8.693 L 106.328,9.25 100.006,12.959 106.262,15.95 112.433,19.146 V 19.146 L 113.034,19.392 113.399,19.798 113.554,20.338 113.527,20.984 113.539,34.044 111.463,34.004 100.093,33.801 100.657,34.644 101.632,35.84 106.316,41.278 110.739,46.318"
+           inkscape:label="Redwork 134"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_5716"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 110.739,46.318 111.048,46.67 114.613,50.053"
+           inkscape:label="Redwork Underpath 135"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_6931"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 114.613,50.053 111.048,46.67 110.739,46.318 V 46.318 L 110.625,46.418 88.249,46.331 V 46.331 L 69.829,46.259 V 46.259 L 76.168,47.034 79.983,47.632 83.761,48.413 85.069,48.782 86.586,49.259 87.187,49.591 87.556,50.012 87.599,50.545 87.221,51.209 84.719,52.139 82.121,52.774 76.836,53.661 68.296,54.72 61.231,53.774 57.705,53.26 54.211,52.553 53.724,52.429 V 52.429 L 51.606,51.891 50.376,51.38 49.394,50.548"
+           inkscape:label="Redwork 136"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_8180"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 49.3,50.593 49.298,71.403 49.256,79.026 50.733,79.403 53.136,80.152 53.72,80.295"
+           inkscape:label="Redwork Underpath 137"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_747"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 53.72,80.295 53.136,80.152 50.733,79.403 49.256,79.026 49.298,71.403 49.3,50.593"
+           inkscape:label="Redwork 138"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_3820"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 49.433,50.474 49.733,49.9 50.222,49.437 51.505,48.897 52.962,48.588 54.311,48.171 61.382,46.997 67.288,46.249 V 46.249 L 68.496,46.097 69.829,46.259"
+           inkscape:label="Redwork Underpath 139"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_8640"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 69.829,46.259 68.496,46.097 67.288,46.249"
+           inkscape:label="Redwork 140"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_993"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 67.288,46.249 69.829,46.259"
+           inkscape:label="Redwork Underpath 141"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_3338"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 69.829,46.259 67.288,46.249"
+           inkscape:label="Redwork 142"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_5016"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 67.288,46.249 39.191,46.14 V 24.116 24.116 L 40.65,23.115 57.737,11.118"
+           inkscape:label="Redwork Underpath 143"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_4330"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 57.737,11.118 40.65,23.115 39.191,24.116"
+           inkscape:label="Redwork 144"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_6349"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 39.191,24.116 36.369,26.053 34.278,27.581 32.381,29.343 31.278,30.694 29.921,31.763 28.395,32.605 26.786,33.274 21.699,28.874 16.656,24.423 12.438,16.757 11.008,13.941 10.247,12.435 9.616,10.874 9.63,10.85"
+           inkscape:label="Redwork Underpath 145"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_2777"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 9.63,10.85 9.616,10.874 10.247,12.435 11.008,13.941 12.438,16.757 16.656,24.423 21.699,28.874 26.786,33.274 28.395,32.605 29.921,31.763 31.278,30.694 32.381,29.343 34.278,27.581 36.369,26.053 39.191,24.116 V 24.116 46.14 L 67.288,46.249 V 46.249 L 61.382,46.997 54.311,48.171 52.962,48.588 51.505,48.897 50.222,49.437 49.733,49.9 49.433,50.474 49.244,50.398 37.961,53.614 8.851,48.872 8.26,48.921 4.553,50.256 0.951,51.663 0.904,80.345 1.327,80.44 8.981,79.316 9.956,79.493"
+           inkscape:label="Redwork 146"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_6136"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 9.956,79.493 10.006,79.217 10.257,74.626 23.693,76.899"
+           inkscape:label="Redwork Underpath 147"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_9773"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 23.693,76.899 10.257,74.626 10.006,79.217 9.956,79.493 V 79.493 L 22.239,81.73 V 81.73 L 22.411,100 H 1.889"
+           inkscape:label="Redwork 148"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+      </g>
+      <g
+         inkscape:label="Connected Group"
+         id="g49"
+         transform="matrix(0.0723283 0 0 0.0723283 3.51586 0.733971)">
+        <path
+           id="underpath_305"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 335.233,37.586 335.514,42.687 335.828,44.343 336.041,44.838 336.296,45.075 337.556,45.802 339.089,45.849 340.273,45.201 341.312,43.16 342.029,41.271 342.539,38.954 342.961,35.629 343,32.786"
+           inkscape:label="Redwork Underpath 150"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_7936"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 343,32.786 342.961,35.629 342.539,38.954 342.029,41.271 341.312,43.16 340.273,45.201 339.089,45.849 337.556,45.802 336.296,45.075 336.041,44.838 335.828,44.343 335.514,42.687 335.233,37.586"
+           inkscape:label="Redwork 151"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_8990"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 335.233,37.586 334.166,37.539 333.277,37.056 332.636,36.271 332.301,35.316 332.325,34.325 332.767,33.432 333.681,32.771 335.123,32.475"
+           inkscape:label="Redwork Underpath 152"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_748"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 335.123,32.475 333.681,32.771 332.767,33.432 332.325,34.325 332.301,35.316 332.636,36.271 333.277,37.056 334.166,37.539 335.233,37.586"
+           inkscape:label="Redwork 153"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_2485"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 335.233,37.586 335.227,37.483 335.188,28.5 V 28.5 H 335.145 L 333.503,28.625 332.085,29.036 330.89,29.691 329.918,30.549 329.167,31.569 328.636,32.711 328.323,33.932 328.229,35.192 328.351,36.45 328.688,37.664 329.24,38.794 330.006,39.798 330.983,40.635 332.172,41.265 333.571,41.645 335.179,41.735"
+           inkscape:label="Redwork Underpath 154"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_7245"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 335.179,41.735 333.571,41.645 332.172,41.265 330.983,40.635 330.006,39.798 329.24,38.794 328.688,37.664 328.351,36.45 328.229,35.192 328.323,33.932 328.636,32.711 329.167,31.569 329.918,30.549 330.89,29.691 332.085,29.036 333.503,28.625 335.145,28.5 H 335.188"
+           inkscape:label="Redwork 155"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+        <path
+           id="underpath_455"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 335.188,28.5 335.176,25.663"
+           inkscape:label="Redwork Underpath 156"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_6233"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 335.176,25.663 335.188,28.5 V 28.5 L 335.227,37.483 335.233,37.586"
+           inkscape:label="Redwork 157"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+      </g>
+      <g
+         inkscape:label="Connected Group"
+         id="g48"
+         transform="matrix(0.0723283 0 0 0.0723283 3.51586 0.733971)">
+        <path
+           id="underpath_8277"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 202.607,19.842 205.101,16.963 205.581,16.605 211.543,13.909 215.065,16.833 215.567,17.405 215.458,18.126 213.22,24.149 208.187,25.059"
+           inkscape:label="Redwork Underpath 149"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_945"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 208.187,25.059 213.22,24.149 215.458,18.126 215.567,17.405 215.065,16.833 211.543,13.909 205.581,16.605 205.101,16.963 202.607,19.842"
+           inkscape:label="Redwork 150"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+      </g>
+      <g
+         inkscape:label="Connected Group"
+         id="g54"
+         transform="matrix(0.0723283 0 0 0.0723283 3.51586 0.733971)">
+        <path
+           id="underpath_6722"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 197.6,26.6 198.212,26.722 198.731,27.069 199.078,27.588 199.2,28.2 198.93,29.089 198.212,29.678 197.288,29.769 196.469,29.331 196.031,28.512 196.122,27.588 196.711,26.87 197.6,26.6"
+           inkscape:label="Redwork Underpath 161"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_4948"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 197.6,26.6 196.711,26.87 196.122,27.588 196.031,28.512 196.469,29.331 197.288,29.769 198.212,29.678 198.93,29.089 199.2,28.2 199.078,27.588 198.731,27.069 198.212,26.722 197.6,26.6"
+           inkscape:label="Redwork 162"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+      </g>
+      <g
+         inkscape:label="Connected Group"
+         id="g52"
+         transform="matrix(0.0723283 0 0 0.0723283 3.51586 0.733971)">
+        <path
+           id="underpath_4090"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 122.132,19.815 122.246,18.684 122.686,17.621 123.753,16.674 124.409,16.392 125.119,16.28 125.869,16.357 126.579,16.612 127.203,17.032 127.696,17.6 128.075,18.289 128.245,19.05 128.22,19.834 128.011,20.592 127.342,21.518 126.908,21.885 126.404,22.129 125.664,22.391 124.884,22.422 124.125,22.233 123.451,21.833 122.969,21.443 122.626,20.944 122.132,19.815"
+           inkscape:label="Redwork Underpath 159"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_2983"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 122.132,19.815 122.626,20.944 122.969,21.443 123.451,21.833 124.125,22.233 124.884,22.422 125.664,22.391 126.404,22.129 126.908,21.885 127.342,21.518 128.011,20.592 128.22,19.834 128.245,19.05 128.075,18.289 127.696,17.6 127.203,17.032 126.579,16.612 125.869,16.357 125.119,16.28 124.409,16.392 123.753,16.674 122.686,17.621 122.246,18.684 122.132,19.815"
+           inkscape:label="Redwork 160"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+      </g>
+      <g
+         inkscape:label="Connected Group"
+         id="g47"
+         transform="matrix(0.0723283 0 0 0.0723283 3.51586 0.733971)">
+        <path
+           id="underpath_956"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 129.767,28.892 129.742,25.968"
+           inkscape:label="Redwork Underpath 148"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_6996"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 129.742,25.968 129.767,28.892"
+           inkscape:label="Redwork 149"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+      </g>
+      <g
+         inkscape:label="Connected Group"
+         id="g53"
+         transform="matrix(0.0723283 0 0 0.0723283 3.51586 0.733971)">
+        <path
+           id="underpath_9412"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 122.145,34.018 122.282,33.167 122.705,32.403 123.115,31.856 123.661,31.462 124.95,31.023 125.96,31.12 126.872,31.549 127.329,31.896 127.676,32.337 128.202,33.351 128.228,34.581 128.054,35.168 127.742,35.703 127.404,36.212 126.951,36.604 125.848,37.105 125.158,37.182 124.48,37.082 123.265,36.441 122.416,35.361 122.195,34.711 122.145,34.018"
+           inkscape:label="Redwork Underpath 160"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_4515"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 122.145,34.018 122.195,34.711 122.416,35.361 123.265,36.441 124.48,37.082 125.158,37.182 125.848,37.105 126.951,36.604 127.404,36.212 127.742,35.703 128.054,35.168 128.228,34.581 128.202,33.351 127.676,32.337 127.329,31.896 126.872,31.549 125.96,31.12 124.95,31.023 123.661,31.462 123.115,31.856 122.705,32.403 122.282,33.167 122.145,34.018"
+           inkscape:label="Redwork 161"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+      </g>
+      <g
+         inkscape:label="Connected Group"
+         id="g51"
+         transform="matrix(0.0723283 0 0 0.0723283 3.51586 0.733971)">
+        <path
+           id="underpath_2703"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 68.6,49 70.973,49.107 72.984,49.41 74.328,49.864 74.68,50.126 74.8,50.4 74.528,50.811 73.755,51.178 72.548,51.48 70.973,51.693 67.39,51.773 64.216,51.39 63.123,51.056 62.519,50.673 62.428,50.267 62.872,49.864 63.819,49.509 65.155,49.236 68.6,49"
+           inkscape:label="Redwork Underpath 158"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_5951"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 68.6,49 65.155,49.236 63.819,49.509 62.872,49.864 62.428,50.267 62.519,50.673 63.123,51.056 64.216,51.39 67.39,51.773 70.973,51.693 72.548,51.48 73.755,51.178 74.528,50.811 74.8,50.4 74.68,50.126 74.328,49.864 72.984,49.41 70.973,49.107 68.6,49"
+           inkscape:label="Redwork 159"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+      </g>
+      <g
+         inkscape:label="Connected Group"
+         id="g50"
+         transform="matrix(0.0723283 0 0 0.0723283 3.51586 0.733971)">
+        <path
+           id="underpath_9969"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:2, 1.1"
+           d="M 59.4,27.1 58.858,27.648 58.588,28.338 58.598,29.083 58.9,29.8 59.433,30.342 60.088,30.612 60.798,30.602 61.5,30.3 62.028,29.752 62.275,29.063 62.259,28.317 62,27.6 61.509,27.058 60.85,26.788 60.116,26.798 59.4,27.1"
+           inkscape:label="Redwork Underpath 157"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-underpath" />
+        <path
+           id="redwork_9249"
+           style="fill:none;stroke:#7ee570;stroke-width:0.755906;stroke-dasharray:none"
+           d="M 59.4,27.1 60.116,26.798 60.85,26.788 61.509,27.058 62,27.6 62.259,28.317 62.275,29.063 62.028,29.752 61.5,30.3 60.798,30.602 60.088,30.612 59.433,30.342 58.9,29.8 58.598,29.083 58.588,28.338 58.858,27.648 59.4,27.1"
+           inkscape:label="Redwork 158"
+           inkstitch:running_stitch_length_mm="2.5"
+           inkstitch:path_type="redwork-top"
+           inkstitch:bean_stitch_repeats="1" />
+      </g>
+    </g>
+  </g>
+</svg>

@@ -2,7 +2,7 @@
 title: "Installer Ink/Stitch"
 permalink: /fr/docs/install/
 excerpt: "Comment installer rapidement Ink/Stitch."
-last_modified_at: 2025-06-09
+last_modified_at: 2026-04-26
 toc: false
 classes:
     - wide
@@ -17,6 +17,4 @@ classes:
 
 ## Installation manuelle
 
-Il est possible d'installer Ink/Stitch manuellement. Ce n'est cependant pas recommandé ....à moins que vous ne vouliez participer au développement de l'extension.
-
-Dans ce cas jetez un coup d'oeil à la section [documentation développeur](/fr/developers/inkstitch/manual-setup/).
+Si vous souhaitez aider au développement d'Ink/Stitch, installez le plugin en utilisant les instructions d'[installation manuelle](/developers/inkstitch/manual-setup/).

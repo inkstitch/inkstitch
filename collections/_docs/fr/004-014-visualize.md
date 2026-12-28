@@ -1,7 +1,7 @@
 ---
 title: "Simulation"
 permalink: /fr/docs/visualize/
-last_modified_at: 2025-04-19
+last_modified_at: 2026-04-15
 toc: true
 ---
 ## Simulateur
@@ -15,8 +15,6 @@ Puis faites `Extensions > Ink/Stitch  > Visualiser et Exporter > Simulateur`.
 
 ### Boutons et raccourcis du simulateur 
 
-
- 
 Bouton | Effet | Raccourci
 -------- | -------- | --------
 **Contrôles**||
@@ -47,7 +45,60 @@ Bouton | Effet | Raccourci
 C'est aussi possible de **zoomer** et de **déplacer** la simulation avec la souris.
 
 ## Simulation du plan de broderie {#stitch-plan-preview}
+La prévisualisation du plan de broderie insert un plan de broderie sur le canevas. Selon vos réglages, ce plan sera placé au dessus de votre dessin ou sur le coté droit du canevas (option : positionner le plan de broderie hors du canevas)
 
+Pour y accéder faire 
+ `Extensions > Ink/Stitch > Visualiser et Exporter > Prévisualisation du plan de broderie...`.
+
+### Options
+
+![Modes de rendu simple et realistes](/assets/images/docs/stitch-plan-preview-modes.jpg)
+
+<i>De gauche à droite: 1. Rendu simple, 2. Rendu simple avec les points de l'aiguille, 3. Rendu réaliste<br>
+Source de l'image: [Pixabay](https://pixabay.com/vectors/fox-red-fox-creature-mammal-svg-2530031/)</i>
+
+
+- **Visibilité du calque de conception** : définit la visibilité du calque de conception du momtif.
+  - **Inchangé** : laisse tel quel.
+  - **Caché** : masque le motif original.
+  - **Baisser l'opacité** : affiche le motif original avec une opacité réduite.
+- **Mode de rendu**
+  - **Simple** : dessin au trait simple.
+  - **Réaliste** : aperçu réaliste au format PNG (8 bits) intégré au canevas.
+  - **Réaliste haute qualité** : aperçu réaliste au format PNG (16 bits) intégré au canevas.
+  - **Vecteur réaliste (lent)** : rendu vectoriel avec filtres réalistes.
+
+Lent signifie que ce mode peut ralentir Inkscape après le rendu, voire le bloquer.
+
+À utiliser avec précaution pour les motifs complexes et enregistrez votre motif avant de lancer le rendu du plan de broderie.
+
+{: .notice--warning }
+
+- **Positionner le plan de broderie hors du canevas**
+  Affiche l'aperçu à droite de la zone de travail. Si cette option est désactivée, le plan de broderie sera placé au-dessus de votre motif.
+  Dans ce cas, vous pouvez masquer votre motif ou réduire son opacité.
+- **Points de l'aiguille** : affiche les points de pénétration de l'aiguille si cette option est activée.
+- **Verrouiller** : rend le plan de broderie insensible aux interactions de la souris (facilite le travail sur le motif principal lorsque le plan de broderie est visible).
+- **Montrer les symboles de commande**
+- **Montrer les sauts**
+
+- **Ajouter la commande « Ignorer le calque »**
+- **Écraser le dernier plan de broderie**
+
+Si cette option est cochée, le nouveau plan de broderie remplacera le précédent. Décochez-la si vous souhaitez conserver le plan de broderie précédent.
+
+### Optimisation du flux de travail avec les raccourcis clavier
+
+Configurez des [raccourcis clavier](/docs/customize/#shortcuts) pour l'aperçu du plan de broderie et l'annulation du plan de broderie (voir ci-dessous) afin d'optimiser votre flux de travail.
+
+* Nous vous recommandons de choisir l'option « Aucune préférence » dans le menu des raccourcis clavier.
+
+L'extension s'exécutera alors directement (sans passer par la fenêtre de paramètres) avec les derniers paramètres appliqués.
+
+* Activez l'option « Verrouiller » pour pouvoir accéder à tous les tracés sans interférence avec les éléments du plan de broderie.
+* Assurez-vous que l'option « Remplacer le dernier plan de broderie » est activée, sinon plusieurs plans de broderie s'afficheront sur la zone de travail.
+
+{% comment %}
 Lancez `Extensions > Ink/Stitch > Visualiser et Exporter  > Simulation du plan de broderie...`.
 
 Plutôt que d'appliquer le plan de broderie, vous pouvez aussi utilisez l'option Live preview de l'extension. 
@@ -58,26 +109,10 @@ En revanche,si vous appliquez le plan de broderie, vous aurez la possibilité de
 
 Utilisez l'extension "Annuler l'aperçu du plan de broderie" si vous souhaitez le supprimer.
 
-Vous disposez des options suivantes:
-* **Positionner le plan de broderie hors du canevas** Positionne le plan de broderie  à la droite du canevas. Si la case n'est pas cochée, le plan de broderie sera placé au dessus de vos objets. Dans ce cas vous pouvez choisir de modifier la visibilité de vos objets, soit en les cachant soit en modifiant l'opacité.
-* **Visibilité du calque de conception** permet de choisir la visibilité du calque originel de conception.
-  * **Inchangé** laisse l'opacité du calque de conception telle quelle
-  * **Caché** cache le calque de conception
-  * **Baisser l'opacité** montre le cache de conception avec une opacité amoindrie
- 
-* **Points de l'aiguille** si coché, montre les points de l'aiguille
-* **Verrouiller** rend le plan de broderie insensible aux interactions de la souris, facilitant le travail sur les objets de broderie quand le plan de broderie est actif.
-
-* **Écraser le dernier plan de broderie** si l'option est cochée, le nouveau plan de broderie écrase le précédent, décochez si vous souhaitez garder le plan de broderie précédent.
-Utiliser un plan de broderie verrouillé superposé au motif (rendu invisible ou avec visibilité abaissée) aidera à avoir une meilleure idée du rendu final.
-
-Si le plan est verrouillé, et le motif visible, le plan de broderie ne vous gênera pas pour modifier le motif.
-
-
-
-{% include folder-galleries path="stitch-plan/" captions="1:Positionner le plan de broderie hors du canevas;2:Visibilité du calque de conception cachée;3:Opacité du calque de conception baissée ;4:Points de l'aiguille activé | désactivé " caption="<i>Image en provenance de [OpenClipart](https://openclipart.org/detail/334596)</i>" %}
+{% endcomment %}
 
 ## Annuler l'aperçu du plan de broderie
+
 Utiliser l'aperçu du plan de broderie au dessus d'objets de broderie cachés ou ayant une opacité amoindrie aide à se faire une idée visuelle de la broderie finale.
 
 Il est parfois utile de garder le plan de broderie de objets déjà présents pour ajouter de nouveaux objets de broderie,mais pour l'export ou pour modifier des éléments existants vous aurez besoin des objets initiaux.

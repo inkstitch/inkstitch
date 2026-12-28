@@ -16,10 +16,17 @@
     <option value="multicolor">{{ site.data.ui-text[page.lang].font_filter_category_multicolor | default: "Multicolor" }}</option>
     <option value="ripple">{{ site.data.ui-text[page.lang].font_filter_category_ripple | default: "Ripple Stitch" }}</option>
     <option value="running_stitch">{{ site.data.ui-text[page.lang].font_filter_category_running | default: "Running Stitch" }}</option>
+    <option value="satin">{{ site.data.ui-text[page.lang].font_filter_category_satin| default: "Satin Column" }}</option>
     <option value="sans_serif">{{ site.data.ui-text[page.lang].font_filter_category_sans_serif | default: "Sans Serif }}</option>
     <option value="serif">{{ site.data.ui-text[page.lang].font_filter_category_serif | default: "Serif" }}</option>
     <option value="tartan">{{ site.data.ui-text[page.lang].font_filter_category_tartan | default: "Tartan" }}</option>
     <option value="tiny">{{ site.data.ui-text[page.lang].font_filter_category_tiny | default: "Tiny" }}</option>
+    <option value="arabic">{{ site.data.ui-text[page.lang].font_filter_category_arabic | default: "Script: arabic" }}</option>
+    <option value="cyrillic">{{ site.data.ui-text[page.lang].font_filter_category_cyrillic | default: "Script: cyrillic" }}</option>
+    <option value="greek">{{ site.data.ui-text[page.lang].font_filter_category_greek | default: "Script: greek" }}</option>
+    <option value="hebrew">{{ site.data.ui-text[page.lang].font_filter_category_hebrew | default: "Script: hebrew" }}</option>
+    <option value="japanese">{{ site.data.ui-text[page.lang].font_filter_category_japanese | default: "Script: japanese" }}</option>
+    <option value="latin">{{ site.data.ui-text[page.lang].font_filter_category_latin | default: "Script: latin" }}</option>
   </select>
   <label for="glyph-filter">{{ site.data.ui-text[page.lang].font_filter_glyph_label | default: "Glyphs" }}</label>
   <input type="text" id="glyph-filter" name="glyph-filter">

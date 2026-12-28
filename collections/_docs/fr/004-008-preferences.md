@@ -1,7 +1,7 @@
 ---
 title: "Préférences"
 permalink: /fr/docs/preferences/
-last_modified_at: 2025-04-17
+last_modified_at: 2026-04-16
 toc: true
 ---
 On accède aux préférences via `Extensions > Ink/Stitch > Préférences`.
@@ -20,7 +20,7 @@ Par exemple si cette valeur est à 2 mm, chaque fois qu'il y a un saut de fil  d
 
 Pour les sauts de fils plus longs que 2 mm, le paramétrage des points de sureté est respecté.
 
-A partir de la version  v 3.1.0 il  est possible de surcharger la valeur globale pour des éléments particuliers dan [le dialogue de paramétrage](/doc/params).
+A partir de la version  v 3.1.0 il  est possible de surcharger la valeur globale pour des éléments particuliers dans [le dialogue de paramétrage](/fr/docs/params).
 
 ### Longueur minimum de points (mm)
 
@@ -40,7 +40,7 @@ Quand la *Longueur minimum de points* vaut 2 mm, un point sur deux est sauté (�
 
 Si la valeur de  *Longueur minimum de points* avait été 3.1 mm, on aurait obtenu des points de 4.5mm
 
-A partir de la version  v 3.1.0 il  est possible de surcharger la valeur globale pour des éléments particuliers dan [le dialogue de paramétrage](/doc/params).
+A partir de la version  v 3.1.0 il  est possible de surcharger la valeur globale pour des éléments particuliers dan [le dialogue de paramétrage](/fr/docs/params).
 
 #### Quel effet sur la broderie ?
 
@@ -66,7 +66,21 @@ Les  **points manuels** sont eux aussi affectés  par *Longueur minimum de point
  **Si vous utilisez une W6 machine:** Réglez votre longueur minimum de point global à au moins 0.3mm, sinon vous risquez des points manquants à des endroits inattendus.
 {: .notice--warning }
 
+### Seuil d'auto-conversion trait satin
+
+La possibilité de rendre un trait en point satin dépend de sa largeur et de la valeur du seuil d'auto-conversion.
+
+La largeur du trait doit être supérieure à la valeur du seuil ; sinon, le trait est traité comme un point droit.
+
+Pour éviter les points trop serrés, il est recommandé d'utiliser uniquement des satins d'une largeur supérieure à 1 mm.
+L'utilisation de fils fins constitue une exception à cette règle.
+
+### Seulement pour le document courant : Tourner à l'export
+
+Cette option permet de tourner le motif de 90°. Utile pour les brodeuses qui ne tournent pas automatiquement un motif qui nécessite une rotation pour tenir dans le cadre
+
 ### Seulement en global: Taille du cache (mb)
+
 Elle définit la taille maximum occupée sur votre disque dur par les plans de broderie mis en cache. 
 
 Plus cette valeur est grande, plus il sera possible de possible de stocker des plans de broderie. 

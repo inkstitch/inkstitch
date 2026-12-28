@@ -1,7 +1,7 @@
 ---
 title: "Outils: Trait"
 permalink: /fr/docs/stroke-tools/
-last_modified_at: 2025-04-12
+last_modified_at: 2026-06-29
 
 toc: true
 ---
@@ -80,8 +80,8 @@ Ceci créera un point droit direct entre la fin du premier élément et le débu
 
 ### Options
 
-* Convertir les sauts de longueur au moins 
-* Convertir les sauts de longueur au plus 
+* Convertir seulement les sauts de longueur supérieure à (mm): en cas de valeur nulle, la longueur minimum de saut est utilisée.
+* Convert jumps shorter than (mm): une valeur nulle signifie qu'il n'y a en fait pas de limite.
 * Connecter seulement au sein des groupes ou des calques 
 * Ne pas connecter après une coupe, un stop ou des points d'arrêt forcés.
 
@@ -136,6 +136,8 @@ Cet outil est à utiliser de préférence avec un dessin connexe ou avec peu de 
 * Nombre de répétitions du point multiple (bean stitch)
  
  Détermine [le nombre de répétitions du point multiple (bean stitch)](/docs/stitches/bean-stitch/) pour les chemins brodés au deuxime passage uniquement.
+
+ * Tri par couleur : traite chaque couleur indépendament
 
 * Combiner les éléments: Combine les éléments consécutifs de même type
  

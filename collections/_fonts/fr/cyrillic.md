@@ -1,6 +1,6 @@
 ---
 title: "Кирилиця"
-permalink: /fonts/cyrillic/
+permalink: /fr/fonts/cyrillic/
 last_modified_at: 2025-09-07
 toc: false
 preview_image:
@@ -9,32 +9,14 @@ preview_image:
 data_title:
   - cyrillic
 ---
-{%- assign font1 = site.data.fonts.cyrillic.font -%}
-
 {% include upcoming_release.html %}
 
-![Cyrillic](/assets/images/fonts/cyrillic.png)
+## Particularités
+Si vous ne disposez pas d'un clavier cyrillique  réel ou virtuel, vous pouvez utilisez le copier coller  pour entrer les caractères dans l'outil de lettrage.
 
-## Glyphes
+{% include font_infos_fr.html %}
 
-Cette fonte comporte {{ font1.glyphs.size }} glyphes:
+{% include end_of_font_page_fr.html %}
 
-```
-{{ font1.glyphs | sort | join: ' ' }}
-```
-{: .font-glyphs }
+{%include folder-galleries path="fonts/cyrillic/" %}
 
-## Dimensions
-
-A une échelle de 100% cette fonte a une hauteur approximative de {{ font1.size }} mm. 
-
-Elle peut être redimensionnée de {{ font1.min_scale | times: 100 | floor }}% ({{ font1.size | times: font1.min_scale }} mm)
-à {{ font1.max_scale | times: 100 | floor }}% ({{ font1.size | times: font1.max_scale }} mm).
-
-## Dans la vraie vie
-
-{%include folder-galleries path="fonts/allegria/" %}
-
-## License
-
-[Download Cyrillic Font License](https://github.com/inkstitch/inkstitch/tree/main/fonts/cyrillic/LICENSE)

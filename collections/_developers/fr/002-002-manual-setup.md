@@ -1,7 +1,7 @@
 ---
 title: "Manual Setup"
 permalink: /fr/developers/inkstitch/manual-setup/
-last_modified_at: 2024-10-19
+last_modified_at: 2026-04-09
 toc: true
 after_footer_scripts:
   - /assets/js/copy_code.js
@@ -10,13 +10,12 @@ A manual setup will allow you to edit the code while running the extension.
 
 ## How to Install Ink/Stich Manually
 
-We recommend to use `pyenv` with python 3.8.
+We recommend to use `pyenv` with python 3.11.
 
 ### 1. Clone the extension source
 
 ```
-git clone https://github.com/inkstitch/inkstitch
-git clone https://github.com/inkstitch/pyembroidery
+git clone --recurse-submodules https://github.com/inkstitch/inkstitch
 ```
 
 ### 2. Python Dependencies

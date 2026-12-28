@@ -1,11 +1,15 @@
 {
     "name": "Mimosa Medium",
     "description": "Mimosa Medium is a satin font that looks dotty.",
-    "default_variant": "→",
+    "default_variant": "ltr",
     "text_direction": "ltr",
     "keywords": [
-        "display"
+        "display",
+        "latin"
     ],
+    "font_license":"SIL Open Font License v1.1",
+    "original_font": "Nose Transport",
+    "original_font_url": "https://fontesk.com/nose-transport-font/",
     "leading": 150.0,
     "auto_satin": false,
     "reversible": false,
@@ -13,7 +17,7 @@
     "combine_at_sort_indices": [],
     "letter_case": "",
     "default_glyph": "?",
-    "size": 32.0,
+    "size": 27.5,
     "min_scale": 0.75,
     "max_scale": 1.5,
     "horiz_adv_x_default": 80.0,

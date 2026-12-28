@@ -1,5 +1,5 @@
 ---
-title: "Installation von Ink/Stitch für macOS"
+title: "Ink/Stitch auf macOS installieren"
 permalink: /de/docs/install-macos/
 excerpt: "Wie wird Ink/Stitch installiert."
 last_modified_at: 2024-09-28
@@ -14,20 +14,16 @@ Schaue den Installationsprozess für <i class="fab fa-apple"></i> [macOS](https:
 {% endcomment %}
 
 ## Herunterladen
-Lade die aktuelle Version für dein macOS System herunter.
-
-### Ventura oder höher
 
 {% assign tag_name = site.github.latest_release.tag_name %}
 {% assign tag_name = tag_name | slice: 1, tag_name.size %}
 
+Unterstützt werden alle macOS versionen ab Monterey (12). Ältere Versionen können wir leider nicht mehr anbieten.
+{: .notice--info}
+
 <p><a href="{{ site.github.releases_url }}/latest/download/inkstitch-v{{ tag_name }}-osx-arm64.pkg" class="btn btn--info btn--large"><i class="fa fa-download " ></i> Apple Silicon</a></p>
 
 <p><a href="{{ site.github.releases_url }}/latest/download/inkstitch-v{{ tag_name }}-osx-x86_64.pkg" class="btn btn--info btn--large"><i class="fa fa-download " ></i> Intel</a></p>
-
-### High Sierra (10.13), Mojave (10.14), Catalina (10.15), Big Sur (11), Monterey (12)
-
-<p><a href="{{ site.github.releases_url }}/latest/download/inkstitch-{{ tag_name }}-old-osx-x86_64.pkg" class="btn btn--info btn--large"><i class="fa fa-download " ></i> Intel</a></p>
 
 **Aktuelle Version:** [Ink/Stitch v{{ tag_name }} ({{ site.github.latest_release.published_at | date: "%d.%m.%Y"  }})](https://github.com/inkstitch/inkstitch/releases/latest)
 
@@ -39,11 +35,7 @@ Ink/Stitch ist eine Inkscape Erweiterung, deshalb **muss <span style="text-decor
 Wenn du einen Arm-Prozessor nutzt, stelle sicher, dass Rosetta installiert ist: `softwareupdate --install-rosetta --agree-to-license`
 {: .notice--warning }
 
-**Ventura und höher:** Öffne die heruntergeladene Datei
-
-**High Sierra / Mojave / Catalina / Big Sur / Monterey:** Folge den [Anweisungen für nicht notarisierte Versionen](##xxxx-kann-nicht-geöffnet-werden-da-es-von-einem-nicht-verifizierten-entwickler-stammt)
-
-Klicke auf `Weiter`.
+Öffne die heruntergeladene Datei und klick auf `Weiter`.
 
 ![Install Ink/Stitch](/assets/images/docs/de/macos-install/installer01.png)
 
@@ -111,6 +103,9 @@ Diese Meldung wird für ältere macOS Betriebssysteme als auch für Entwicklerve
 * `Control + Klick` auf die heruntergeladene Datei
 * Wähle `Öffnen` im Kontextmenü
 * Auf Nachfrage Admin-Passwort eingeben um das Installationsprogramm zu starten
+
+Für genaue Anweisungen für deine spezifische macOS-Version, folge bitte den Anweisungen auf der Apple-Webseite: [Öffnen einer Mac-App eines unbekannten Entwicklungsteams](https://support.apple.com/de-de/guide/mac-help/mh40616/mac).
+{: .notice--info}
 
 ### Installation fails
 

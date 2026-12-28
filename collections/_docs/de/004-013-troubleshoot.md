@@ -1,7 +1,7 @@
 ---
-title: "Troubleshoot Objects"
+title: "Fehlerbehebung an Objekten"
 permalink: /de/docs/troubleshoot/
-last_modified_at: 2024-05-09
+last_modified_at: 2026-07-26
 toc: true
 ---
 ## Fehlerbehebung
@@ -14,6 +14,7 @@ Ink/Stitch hat ein Hilfsmittel diese Fehler verständlicher zu machen. Es zeigt 
 
 * (Optional) Wähle die Objekte aus, die du testen möchtest. Ist kein Objekt ausgewählt, läuft der Test für das gesamte Dokument.
 * Öffne `Erweiterungen > Ink/Stitch > Troubleshoot Objects`
+* Definiere das anzuzeigende Fehlerlevel: Fehler, Warnungen, Objekttyp-Warnungen.
 
 Entweder erhälst du eine nun Nachricht, dass kein Fehler gefunden wurde oder es wird eine neue Ebene mit den Fehlerinformationen in das Dokument eingefügt. Nutze das Objekt-Panel (Strg + Shift + O) um diese Ebene nach der Fehlerbehebung wieder zu löschen.
 
@@ -27,6 +28,8 @@ Entweder erhälst du eine nun Nachricht, dass kein Fehler gefunden wurde oder es
 Diese Erweiterung sammelt Informationen über verschiedene Parameter für eine Auswahl von Stickobjekten.
 
 ![Element info](/assets/images/docs/en/element_info.png)
+
+Mit der Kopierfunktion im Hilfe-Tab, kann die Liste in den Zwischenspeicher gelegt werden.
 
 ## Stickeinstellungen entfernen
 
@@ -52,6 +55,8 @@ Die Erweiterung entfernt alle Stickparameter aus dem gesamten Dokument oder von 
 ## Dokument bereinigen
 
 Manchmal entstehen während der Arbeit an SVG-Dateien sehr kleine Objekte, die gar nicht gewünscht sind (z.B. beim Bitmap-Tracing). Ink/Stitch bietet eine Funktion an, diese winzigen Objekte zu entfernen. So wird verhindert, dass sie Fehler in der Ausgabe produzieren.
+
+Besteht vor der Verwendung der Erweiterung eine aktive Auswahl, so wird nur diese bereinigt. Ist keine Auswahl vorhanden, werden kleine Elemente vom gesamten Dokument entfernt.
 
 * Öffne `Erweiterungen > Ink/Stitch > Fehlerbehebung > Dokument bereinigen...`
 * Wähle welche Objekttypen behandlet werden sollen und definiere den Schwellwert

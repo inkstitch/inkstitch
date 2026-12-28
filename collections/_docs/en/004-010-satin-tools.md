@@ -1,7 +1,7 @@
 ---
 title: "Tools: Satin"
 permalink: /docs/satin-tools/
-last_modified_at: 2025-04-15
+last_modified_at: 2026-04-08
 toc: true
 ---
 `Extensions > Ink/Stitch  > Tools: Satin` include a number of useful helpers, making it easy to work with [satin columns](/docs/stitches/satin-column/).
@@ -55,11 +55,13 @@ Split a satin column at a specified point. The split happens at a stitch boundar
 ### Usage
 
 1. Select a satin column (simple satin doesn't work)
-2. Attach the "Satin split point" command using `Extensions > Ink/Stitch  > Commands > Attach Commands to Selected Objects`.
+2. Attach one or more "Satin split point" commands using `Extensions > Ink/Stitch  > Commands > Attach Commands to Selected Objects`.
 3. Move the symbol (or just the connector line's endpoint) to point to the exact spot you want the satin to be split at.
 4. Select the satin column again.
 5. Run `Extensions > Ink/Stitch  > Tools: Satin > Split Satin Column`.
 6. The split point command and connector line disappear, and nothing else appears to have happened. Select your satin and you'll see that it's been split.
+
+You can use multiple commands on the same satin column to split it into multiple pieces in a single action.
 
 ## Fill to Satin
 
@@ -82,13 +84,14 @@ Fill to satin can be used to convert a fill into a satin. It is a semi-automatic
 
 ### Options
 
-Option               | Descprition
+Option               | Description
 ---------------------|-------------
 Start / end at rung  | When enabled open end sections will be removed from the satin. Please note, that you need to define a sufficient number of rungs or you will see missing parts. This option is useful, as in most cases you want your satin to cut short as it pushes out towards the ends when you stitch it out.
 Center-walk underlay | Adds a default center-walk underlay to the satin(s)
 Contour underlay     | Adds a default contour underlay to the satin(s)
 Zig-zag underlay     | Adds a default zig-zag underlay to the satin(s)
-Keep original paths  | Keep or remove selected paths
+Keep (do not remove) | Chose between 4 options : <br>• None (remove entire selection)<br>• Fills (remove rungs only) <br>• Fills and rungs (keep entire selection)<br>• Unconverted disconnected fill subpaths
+
 
 ### Intersections
 

@@ -7,12 +7,11 @@ toc: true
 ---
 ## Télécharger
 
-Téléchargez la dernière version d'Ink/Stitch pour votre version de macOS :
-
-### Ventura ou plus récent
-
 {% assign tag_name = site.github.latest_release.tag_name %}
 {% assign tag_name = tag_name | slice: 1, tag_name.size %}
+
+Nous prenons en charge les versions de macOS à partir de Monterey (12). Malheureusement, nous ne pouvons pas proposer de version pour les systèmes macOS plus anciens.
+{: .notice--info }
 
 <p><a href="{{ site.github.releases_url }}/latest/download/inkstitch-v{{ tag_name }}-osx-arm64.pkg" class="btn btn--info btn--large"><i class="fa fa-download " ></i> Apple Silicon</a></p>
 
@@ -32,9 +31,7 @@ Ink/Stitch est une extension pour Inkscape. Téléchargez et installez  [Inkscap
 Si vous avez un processeur arm, vérifiez que Rosetta est installée  (avec `softwareupdate --install-rosetta --agree-to-license`).
 {: .notice--warning }
 
-**Ventura ou plus récent:** Lancez l'installateur en cliquant sur le fichier que vous avez téléchargé.
-
-**High Sierra / Mojave / Catalina / Big Sur / Monterey:** Suivre les [instructions pour les versions non notarisées](#xxxx-ne-peut-pas-être-ouvert-car-lidentité-du-développeur-ne-peut-pas-être-confirmée)
+Lancez l'installateur en cliquant sur le fichier que vous avez téléchargé.
 
 Cliquez sur `Continuer`.
 
@@ -100,6 +97,8 @@ Ce message est montré lors de l'installation de la version pour les anciens sys
 * Control + Clic  sur le fichier téléchargé
 * Choisir Ouvrir dans le menu  contextuel
 * Si nécessaire, entrer votre identifiant et mot de  passe administrateur pour démarrer l'installation
+
+Pour obtenir des instructions détaillées spécifiques à votre version de macOS, veuillez consulter la page: [Ouvrir une app Mac provenant d’un développeur inconnu](https://support.apple.com/fr-fr/guide/mac-help/mh40616/mac).
 
 ### Si l'installation échoue
 

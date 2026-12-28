@@ -1,14 +1,22 @@
 {
     "name": "Ink/Stitch Masego",
     "description": "Masego is a display san-serif typeface.",
+    "keywords": [
+        "sans_serif",
+        "satin",
+        "latin"
+    ],
     "leading": 100,
+    "font_license":"SIL Open Font License v1.1",
+    "original_font": "Masego",
+    "original_font_url": "https://madebydebo.gumroad.com/l/hUgEvhttps://madebydebo.gumroad.com/l/hUgEv",
     "auto_satin": false,
     "reversible": false,
     "letter_case": "",
     "default_glyph": "o",
     "min_scale": 1.0,
     "max_scale": 1.5,
-    "size": 16.7,
+    "size": 14,
     "horiz_adv_x_default": 47,
     "horiz_adv_x_space": 30,
     "units_per_em": 100,

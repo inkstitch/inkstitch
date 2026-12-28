@@ -1,7 +1,7 @@
 ---
 title: "Schriftverwaltung"
 permalink: /de/docs/font-tools/
-last_modified_at: 2025-09-06
+last_modified_at: 2026-04-08
 toc: true
 ---
 Eine Sammlung von Werkzeugen für Schriftarten Entwickler oder Personen, die dem [Text-Werkzeug](/de/docs/lettering/) von Ink/Stitch zusätzliche Schriften hinzufügen wollen.
@@ -13,6 +13,8 @@ Ein Blick in das [Schriften für Ink/Stitch erstellen Tutorial](/de/tutorials/fo
 
 Diese Erweiterung erlaubt das Konvertieren einer SVG-Schriftart-Datei in Glyphen-Ebenen, so wie vom Textwerkzeug benötigt.
 
+Die Schriftgröße kann über die Zielgröße eines bestimmten Zeichens definiert und angepasst werden.
+
 ## Benutzerdefinierter Ordner für Schriften
 
 Diese Erweiterung erlaubt dir, einen Ordner zu definieren, in dem du zusätzliche Schriften für das Text-Werkzeug speichern willst.
@@ -20,7 +22,11 @@ Diese Erweiterung erlaubt dir, einen Ordner zu definieren, in dem du zusätzlich
 Jede Schriftart sollte in einem eigenen Unterordner gespeichert werden und sollte mindestens folgende Dateien enthalten: eine Schriftdatei (svg) und eine json-Datei.
 Zusätzlich empfehlen wir eine Lizenz-Datei.
 
-Die Schriftdatei muss nach der Stichrichtung für die sie erstellt wurde benannt werden (`→.svg`, `←.svg`, etc.). Es gibt auch die Möglichkeit Ordner mit den Pfeilnamen (`→`, `←`, etc.) anzulegen und darin mehrere Dateien für die Stickrichtung abzuspeichern.
+Die Schriftvarianten wurden in älteren Ink/Stitch-Versionen über Pfeile in den Dateinamen definiert (`→.svg`, `←.svg`, etc.).
+Jetzt geschieht dies über geänderte Dateinamen: `ltr.svg` steht beispielsweise für die Stickrichtung von links nach rechts (left-to-right, ltr). Die Dateinamen für die Schriftvarianten lauten demnach:
+'ltr.svg' (links nach rechts), `rtl.svg` (rechts nach links), `ttb.svg` (oben nach unten) und `btt.svg` (unten nach oben)
+
+Es ist auch möglich, Dateiordner mit dieser Namensstruktur anzulegen (ltr, rtl, etc.) und die Schriftdatei in mehrere Dateien aufzusplitten.
 
 Die JSON-Datei muss als minimale Bedingung den Namen der Schrift enthalten.
 
@@ -34,6 +40,8 @@ Außerdem wird bei Ausführung der Erweiterung die Liste der verfügbaren Zeiche
 
 Diese Erweiterung generiert eine Liste aller Zeichen einer Schrift.
 So können Schriftautoren schnell und einfach das Stickergebnis einer neuen Schrift prüfen.
+
+Es werden nur entsperrte Glyphen gerendert (Schloß-Symbol). Dies ermöglicht eine Stichprobentestung während der Erstellung der Schriftart.
 
 ### Funktionsweise
 
@@ -72,6 +80,7 @@ Diese Erweiterung soll dabei helfen, die Stickobjekte entsprechend zu bearbeiten
   * Maximaler Abstand (mm): füge keinen Vernähstiche erzwingen Befehl ein, wenn der Abstand zum nächsten Element größer ist als dieser Wert
 
 * Füge das Attribut "Vernähen erzwingen" dem jeweils letzten Element eines Schriftzeichens hinzu
+* Füge das Attribut "Vernähen erzwingen" zu dem jeweils letzten Element einer Gruppe hinzu
 
 ## JSON-Datei erstellen
 
@@ -88,6 +97,9 @@ Wenn du deine Schrift ohne Kerning erstellt hast, kannst du mit diesem Werkzeug 
 |--------------------------------|---------------------------------
 |Name                            |Pflichfeld. Der Name der Schrift.
 |Beschreibung                    |Eine kurze Beschreibung deiner Schrift
+|Schriftlizent                   |Lizenttyp der Ink/Stitch-Schrift
+|Name der Originalschrift        |Nme der ursprünglichen Schriftart (ttf-Schrift o.ä.)
+|URL der Originalschrift         |URL der ursprünglichen Schriftart
 |Schriftdatei                    |Pflichtfeld. Wenn du deine Schrift mit Hilfe von FontForge erstellt hast, wird Ink/Stitch die Kerning informationen aus dieser Datei lesen und in die JSON-Datei einfügen.<br>Außerdem legt der Dateipfad den Speicherort für die neue JSON-Datei fest.<br/><br/>Die Datei `font.json` wird in demselben Ordner erstellt, in dem deine SVG-Schriftdatei liegt.
 |Stichwörter                     |Aktiviere die Kategorien, die für die Schrift zutreffend sind
 
@@ -139,8 +151,6 @@ Bei gekauften Schriften kommt es häufig vor, dass die Buchstaben in Unterordner
 * Wenn deine Schrift mehrfarbig ist, können Farbabschnitte mit einem [Farbsortierindex](#farbsortierindex-festlegen) belegt werden.
 
 ## Glyphen organisieren
-
-{% include upcoming_release.html %}
 
 Das Ziel dieser Erweiterung ist es, die Arbeitsschritte für das Digitalisieren einer gesamten Schriftart zu ordnen.
 

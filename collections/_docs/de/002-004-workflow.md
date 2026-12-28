@@ -1,7 +1,7 @@
 ---
 title: "Arbeitsablauf"
 permalink: /de/docs/workflow/
-last_modified_at: 2025-03-13
+last_modified_at: 2026-04-08
 toc: true
 ---
 ![Ink/Stitch workflow](/assets/images/docs/en/workflow-chart.svg)
@@ -58,7 +58,7 @@ Darüber hinaus bietet Ink/Stitch inzwischen fertige Schriftarten an. Sie könne
 
 An diesem Punkt hast du bereits eine Vektorgrafik deines Bildes. Als nächstes müssen die Vektoren so angepasst werden, dass Ink/Stitch sie auch versteht.
 
-### Objekte-Dialog
+### Ebenen und Objekte-Dialog
 
 Wir empfehlen mit Ebenen und Gruppen zu arbeiten. Im Objekt-Dialog (`Objekte > Objekte...` oder `Strg + Umschalt + O`) kannst du Ebenen, Gruppen und Objekte verwalten.
 
@@ -90,10 +90,10 @@ Ink/Stitch bietet verschiedene Sticharten an. Davon abhängend, welchen Stichtyp
 Schau die in der untenstehenden Tabelle die einzelnen Sticharten an. Klicke auf die Links, um sie dir genauer anzuschauen und zu lernen, wie sie funktionieren.
 
 Pfad Objekt | Stichart
----|---|---
+---|---
 (Gestrichelte) Linie |[Geradstich](/de/docs/stitches/running-stitch/), [Manueller Stich](/de/docs/stitches/manual-stitch/), [Zick-Zack-Stich](/de/docs/stitches/zigzag-stitch/), [Bohnen-Stich](/de/docs/stitches/bean-stitch/)
-Zwei kombinierte Linien (mit optionalen Querstreben) | [Satinsäule](/de/docs/stitches/satin-column), [E-Stitch](/de/docs/stitches/e-stitch)
-Pfad mit Füllung | [Automatische Füllung](/de/docs/stitches/fill-stitch/), [Kurvenfüllung](/docs/stitches/guided-fill/),  [Konturfüllung](/docs/stitches/contour-fill/), [Mäanderfüllung](/docs/stitches/meander-fill/), [Spiralfüllung](/docs/stitches/circular-fill/)
+Zwei kombinierte Linien (mit optionalen Querstreben) oder eine einfache Linie mit einer Breite über 0.3 mm| [Satinsäule](/de/docs/stitches/satin-column), [E-Stitch](/de/docs/stitches/e-stitch)
+Pfad mit Füllung | [Automatische Füllung](/de/docs/stitches/fill-stitch/), [Kurvenfüllung](/docs/stitches/guided-fill/),  [Konturfüllung](/docs/stitches/contour-fill/), [Mäanderfüllung](/docs/stitches/meander-fill/), [Spiralfüllung](/docs/stitches/circular-fill/), [cross stitch fill](/docs/stitches/cross-stitch/)
 {: .equal-tables }
 
 ### Parametrisieren
@@ -124,11 +124,11 @@ Die Stickreihenfolge wirkt sich außerdem auf Stoffverzerrungen aus. Jeder Stich
 [Befehle](/de/docs/commands/) können zur Pfadoptimierung beitragen. Du kannst Start- und Endpunkte festlegen, den Rahmen in eine bestimmte Position rücken oder Faden trennen, etc. 
 
 
-## ![Create Icon](/assets/images/docs/workflow-icon-visualize.png) Schritt 4: Visualiierung
+## ![Create Icon](/assets/images/docs/workflow-icon-visualize.png) Schritt 4: Visualisierung
 
 Ink/Stitch unterstützt drei Wege um sich ein Bild des entstehenden Designs zu machen:
 
-* [Simulator mit (optionaler) realistischen Vorschau](/de/docs/visualize/)
+* [Simulator](/de/docs/visualize/)
 * [PDF Vorschau](/de/docs/print-pdf/)
 * [Stichplan Vorschau](/de/docs/visualize/#stich-plan-vorschau) (Undo with <key>Ctrl</key><key>Z</key>)
 
@@ -136,12 +136,12 @@ Ink/Stitch unterstützt drei Wege um sich ein Bild des entstehenden Designs zu m
 
 Ist die Stickreihenfolge festgelegt, [exportiere](/de/docs/import-export/) dein Design über `Datei > Kopie speichern...` in das richtige Dateiformat für deine Stickmaschine. Die meisten Maschinen unterstützen DST, zusätzlich gibt es aber meistens noch ein weiteres Format. Brother Maschinen z.B. bevorzugen PES. Vergiss nicht die Datei auch im SVG-Format abzuspeichern. Sonst wird es später schwierig, das Motiv im Nachhinein weiter zu bearbeiten und kleine Details anzupassen.
 
-## ![Create Icon](/assets/images/docs/workflow-icon-testsew.png) Schritt 7: Test-Sticken
+## ![Create Icon](/assets/images/docs/workflow-icon-testsew.png) Schritt 6: Test-Sticken
 
 Es gibt immer Raum für Verbesserung! Um dein Design zu testen, benutze am Besten ein Stück Stoff, dass dem Material so weit wie möglich ähnelt, für das du dein Motiv vorgesehen hast. Nutze auch das gleiche Stickvlies.
 
 Beobachte deine Maschine, während sie stickt. Achte dabei auf Lücken zwischen den Objekten die auf Stoffverzerrungen hindeuten. Suche auch nach Stellen, an denen die Stiche zu eng sind und der Maschine Probleme bereiten.
 
-## ![Create Icon](/assets/images/docs/workflow-icon-optimize.png) Schritt 8+: Optimieren
+## ![Create Icon](/assets/images/docs/workflow-icon-optimize.png) Schritt 7+: Optimieren
 
 Gehe anschließend zurück an die Bearbeitung des Designs. Es kann mehrere Anläufe benötigen, bis alles glatt läuft. Aber die Mühe lohnt sich und du erreichst am Ende eine gute Qualität.

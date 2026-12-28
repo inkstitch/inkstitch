@@ -1,7 +1,7 @@
 ---
 title: "Manuelle Installation"
 permalink: /de/developers/inkstitch/manual-setup/
-last_modified_at: 2025-03-20
+last_modified_at: 2025-10-19
 toc: false
 after_footer_scripts:
   - /assets/js/copy_code.js
@@ -10,13 +10,12 @@ Eine manuelle Installation ermöglicht es am Quellcode zu arbeiten und die Ände
 
 ## Ink/Stitch manuell installieren
 
-Wir empfehlen die Nutung von `pyenv` mit python 3.8.
+Wir empfehlen die Nutung von `pyenv` mit python 3.11.
 
 ### 1. Ink/Stitch herunterladen
 
 ```
-git clone https://github.com/inkstitch/inkstitch
-git clone https://github.com/inkstitch/pyembroidery
+git clone --recurse-submodules https://github.com/inkstitch/inkstitch
 ```
 
 ### 2. Installiere Python Abhängigkeiten

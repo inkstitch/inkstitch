@@ -1,36 +1,26 @@
 ---
 title: "Abecedaire"
 permalink: /de/fonts/abecedaire/
-last_modified_at: 2022-05-27
+last_modified_at: 2026-01-01
 toc: false
 preview_image:
   - url: /assets/images/fonts/abecedaire.jpg
-    height: 14
+    height: 20
+  - url: /assets/images/fonts/abecedaire_small.png
+    height: 10
 data_title:
   - abecedaire
+  - abecedaire_small
 ---
-{%- assign font = site.data.fonts.abecedaire.font -%}
-![Abecedaire](/assets/images/fonts/abecedaire.jpg)
+{% include font_infos_de.html %}
 
-## Schriftzeichen
+{% include end_of_font_page_de.html %}
 
-Diese Schrift enthält  {{ font.glyphs.size }} Schriftzeichen:
+## Besonderheiten
 
-```
-{{ font.glyphs | sort | join: ' ' }}
-```
-{: .font-glyphs }
+{% include upcoming_release.html %}
 
-## Maße
+Abécédaire Small  **MUSS**  mit einem dünneren Faden und einer dünneren Nadel als üblich gestickt werden. Es **MUSS** eine Nadel der Größe 8 (USA), 60(EUR) und ein Garn 60WT verwendet werden.
 
-Bei einer Skalierung auf 100 % ist diese Schrift ungefähr 14 mm hoch (1/2 Zoll). 
 
-Sie kann bis zu 200% (28mm, 1 Zoll) und bis zu 75% (9mm, 1/3 Zoll) skaliert werden.
-
-## Impressionen
-
-{%include folder-galleries path="fonts/abecedaire/" %}
-
-## Lizenz
-
-[Lizenz herunterladen](https://github.com/inkstitch/inkstitch/tree/main/fonts/abecedaire/LICENSE)
+{% include folder-galleries path="fonts/abecedaire/" %}

@@ -2,7 +2,7 @@
 title: "Install Ink/Stitch on Linux"
 permalink: /docs/install-linux/
 excerpt: "How to quickly install Ink/Stitch."
-last_modified_at: 2025-06-17
+last_modified_at: 2025-10-23
 toc: true
 after_footer_scripts:
   - /assets/js/copy_code.js
@@ -39,8 +39,11 @@ Download the latest release (Ink/Stitch {{ tag_name }}) for Linux
   [sh]({{ site.github.releases_url }}/latest/download/inkstitch-{{ tag_name }}-linux-aarch64.sh),
   [rpm]({{ site.github.releases_url }}/latest/download/inkstitch-{{ tag_name }}-1.aarch64.rpm),
   [deb]({{ site.github.releases_url }}/latest/download/inkstitch_{{ tag_name }}_arm64.deb)
-* Arch linux: <https://aur.archlinux.org/packages/inkstitch>
-* NixOS: <https://search.nixos.org/packages?channel=unstable&show=inkscape-extensions.inkstitch>
+
+When you are running Arch Linux or NixOS, you can use your package manager (unofficial):
+
+* Arch linux (externally maintained): <https://aur.archlinux.org/packages/inkstitch>
+* NixOS (externally maintained): <https://search.nixos.org/packages?channel=unstable&show=inkscape-extensions.inkstitch>
 
 **Latest release:** {{ site.github.latest_release.published_at | date: "%d.%m.%Y"  }} [Ink/Stitch {{ site.github.latest_release.tag_name }}](https://github.com/inkstitch/inkstitch/releases/latest)
 
@@ -113,7 +116,7 @@ Then, proceed as above.
 
 The extensions directories can be seen in Inkscape under <code class="language-plaintext highlighter-rouge">Edit > Preferences > System</code>.
 
-## Getting informed about Updates
+### Getting informed about Updates
 
 Subscribe to a news feed channel to keep track on Ink/Stitch Updates:<br />
 * <i class="fas fa-fw fa-rss-square" aria-hidden="true" style="color: #ffb400;"></i> [GitHub Feed on new Releases](https://github.com/inkstitch/inkstitch/releases.atom)

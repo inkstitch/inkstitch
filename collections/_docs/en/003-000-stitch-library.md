@@ -1,151 +1,155 @@
 ---
 title: "Stitch Library"
 permalink: /docs/stitch-library/
-last_modified_at: 2024-12-02
+last_modified_at: 2026-06-17
 toc: true
 ---
-Ink/Stitch stitch types can be roughly divided into three sections: stroke, satin and fill.
+A stitch type explains how Ink/Stitch converts paths and shapes into embroidery. Each stitch type creates a distinct texture, thickness, and level of coverage. The selection influences the appearance of outlines, lettering, and filled areas on fabric, shaping both the visual style and the overall feel of the finished embroidery.
 
-## Stroke
+## Stroke Stitches
 
-Stroke stitches can be used for: outlines, line art embroidery or to add details into your design.
+Stroke stitches can be used for outlines, line art or to add small details.
 
-### Running Stitch
+### Running Stitch / Bean Stitch
 
-Running stitch produces a series of small stitches following a line or curve.
+Running stitch creates small stitches that follow a line (path).
 
-![Running Stitch Detail](/assets/images/docs/running-stitch-detail.jpg)
+Bean stitch is a repeated running stitch which creates a thicker line.
+
+{% include folder-galleries path="butterfly-fill-project/running/" captions="1:Running stitch mandala (redwork)" %}
 
 [Learn more](/docs/stitches/running-stitch/){: .btn .btn--primary}
 
-### Bean Stitch
-
-Bean stitch describes a repetition of running stitches back and forth. This would result in thicker threading.
-
-![Bean Stitch Detail](/assets/images/docs/bean-stitch-detail.jpg){: width="350x" }
-
-[Learn more](/docs/stitches/bean-stitch/){: .btn .btn--primary}
-
-### Manual Stitch
-
-In manual stitch mode Ink/Stitch will use each node of a path as a needle penetration point, exactly as you placed them.
-
-![Manual Stitch Detail](/assets/images/docs/manual-stitch-detail.png)
-
-[Learn more](/docs/stitches/manual-stitch/){: .btn .btn--primary}
-
 ### Ripple Stitch
 
-Ripple stitch is a versatile stitch type that stretches over a surface in spirals, rows of lines or even grids.
+Ripple stitch creates a pattern of stitches in sprirals, rows, or grids.
 
-![Ripple Stitch](/assets/images/docs/ripplefly.jpg)
+{% include folder-galleries path="butterfly-fill-project/ripple/" captions="1:Simple ripple from a closed shape;2:Satin guided ripple" %}
 
 [Learn more](/docs/stitches/ripple-stitch){: .btn .btn--primary}
 
 ### Zig-Zag Stitch
 
-Zig-Zag stitches are a very basic option to create a simple zig-zag line. We recommend to use them only for straight lines, because they will not stitch nicely around edges. In most cases, you would prefer a satin column instead.
+Zigzag stitch creates running stitches that stitch back and forth. It works best on straight lines, since corners and tight curves stitch poorly. For most designs, a satin column is a better choice.
 
-![Zigzag Stitch Detail](/assets/images/docs/zigzag-stitch-detail.png)
+{% include folder-galleries path="butterfly-fill-project/zigzag/" captions="1:Zig-zag with an angle;2: Zig-zag on a hexagonal meanderpath" %}
 
 [Learn more](/docs/stitches/zigzag-stitch/){: .btn .btn--primary}
+
+### Manual Stitch
+
+Manual stitch creates stitches using each node of a path as a needle penetration point.
+
+{% include folder-galleries path="butterfly-fill-project/manual/" captions="1:Manual path - each node represents one stitch" %}
+
+[Learn more](/docs/stitches/manual-stitch/){: .btn .btn--primary}
 
 ## Satin
 
 ### Satin Column
 
-Satin stitch is mostly used for borders, letters or small fill areas.
+Satin stitch is used for borders, letters or small fill areas.
 
-Ink/Stitch will draw zig-zags back and forth between two lines, while you can vary the thickness of the column as you like.
+A satin column is created using a zigzag stitch between two boundary lines. The distance between those lines controls the column width, which gives you flexibility to adjust how thin or bold the stitch appears on the fabric.
 
-![Satin Column Detail](/assets/images/docs/satin-column-detail.png)
+{% include folder-galleries path="butterfly-fill-project/satin/" captions="1:Satin swirl;2:Satin with randomized stitch length and staggered split stitches;3:Multicolor-Satin" %}
 
 [Learn more](/docs/stitches/satin-column/){: .btn .btn--primary}
 
 ### E-Stitch
 
-The biggest purpose for E-stitch is a simple but strong cover stitch for applique items. Mainly for baby cloths as their skin tends to be more sensitive.
+E-stitch is a simple but strong stitch used to hold appliques. Because this is not as thick of a stitch (unlike satin) it is often used for baby clothes as their skin tends to be more sensitive.
 
-![E-Stitch Detail](/assets/images/docs/e-stitch-detail.jpg)
+{% include folder-galleries path="butterfly-fill-project/e_stitch/" captions="1:E-Stitch application;2:E-Stitch with randomized Params" %}
 
 [Learn more](/docs/stitches/e-stitch/){: .btn .btn--primary}
 
 ### S-Stitch
 
-“S-Stitch” is a satin column that looks like a curvy fill.
+S-Stitch is a satin column that looks like a curvy fill stitch.
 
-![S-Stitch sample](/assets/images/docs/s-stitch-detail.png)
+{% include folder-galleries path="butterfly-fill-project/s_stitch/" captions="1:S-Stitch application" %}
 
 [Learn more](/docs/stitches/e-stitch/){: .btn .btn--primary}
 
 ### Zigzag Satin
 
-“Zigzag “ is a satin column that looks like a better version of the zigzag stitch (stroke).
+Zigzag is a satin column that looks like a cleaner version of the zigzag stitch.
 
-![Zizag Sample](/assets/images/docs/en/compare-satin-zigzag.png)
+{% include folder-galleries path="butterfly-fill-project/zigzag_satin/" captions="1:Zig-Zag-Satin application" %}
 
 [Learn more](/docs/stitches/zigzag-satin-stitch/){: .btn .btn--primary}
 
 ## Fill
 
-### Fill Stitch
+Fill stitch creates rows of stitches that cover a closed shape for solid color coverage.
 
-Fill stitch is used to fill big areas with a color.
+### Tatami Fill
 
-![Fill stitch realistic](/assets/images/docs/fill-stitch-realistic.png)
+Fill stitch creates rows of stitches that cover a closed shape for solid color coverage.
+
+{% include folder-galleries path="butterfly-fill-project/tatami/" captions="1:Simple Tatami using two different angles;2:Tatami with higher end row spacing;3:Tatami using various param settings;4:Tatami using a pattern" %}
 
 [Learn more](/docs/stitches/fill-stitch/){: .btn .btn--primary}
 
 ### Circular Fill
 
-Circular fill fills a shape with an embroidered spiral. The center of the spiral is positioned at the center of the shape. A target point can be used to define a custom spiral center.
+Circular fill creates an embroidered spiral that fills a shape, with the spiral center placed at a target point or the center of the shape.
 
-![Meander stitch detail](/assets/images/docs/circular-fill-detail.png)
+{% include folder-galleries path="butterfly-fill-project/circular/" captions="1:Circular fill using multiple layers;2:Circular fill with subtle color gradient" %}
 
 [Learn more](/docs/stitches/circular-fill){: .btn .btn--primary}
 
 ### Contour Fill
 
-Contour fill covers areas with stitches following the contour of an object.
+Contour fill creates stitches that follow the contour of a shape as the fill progresses through the area.
 
-![Contour stitch](/assets/images/docs/contour-fill-detail.jpg)
+{% include folder-galleries path="butterfly-fill-project/contour/" captions="1:Contour fill applied to the entire shape;2:Contour fill applied to shape sections" %}
 
 [Learn more](/docs/stitches/contour-fill){: .btn .btn--primary}
 
+### Cross Stitch
+
+Cross stitch mimics traditional hand embroidery techniques. Cross-stitch is characterized by small, even crosses, which give the embroidered image a flat, blockish look.
+
+{% include folder-galleries path="butterfly-fill-project/cross/" captions="1:Cross stitch" %}
+
+[Learn more](/docs/stitches/cross-stitch){: .btn .btn--primary}
+
 ### Guided Fill
 
-Create guide lines to generate a curved fill.
+Guided fill creates stitches by using a guide line to control stitch direction.
 
-![Guided fill](/assets/images/docs/guided-fill-complex.svg)
+{% include folder-galleries path="butterfly-fill-project/guided/" captions="1:Guided fill with variegated thread;2:Layered areas using guided fill for a watercolor effect;3:Guided fill using the buffer method" %}
 
 [Learn more](/docs/stitches/guided-fill){: .btn .btn--primary}
 
 ### Linear Gradient Fill
 
-Linear gradient fill uses Inkscapes linear gradient color to create seamless gradients with a consistent stitch positioning.
+Linear gradient fill creates a gradient like transition by using an Inkscape linear gradient to vary the fill while keeping stitch placement consistent.
 
-![Gradient sample](/assets/images/tutorials/make_tartan_font_easier/herbst.jpg)
+{% include folder-galleries path="butterfly-fill-project/linear_gradient/" captions="1:Blue-purple-gradient;2:Red-yellow-gradient" %}
 
 [Learn more](/docs/stitches/linear-gradient-fill){: .btn .btn--primary}
 
 ### Meander Fill
 
-Meander fill has its origins in quilting techniques. A beautiful patterned effect results for machine embroidery. Large areas can be filled with relatively few stitches.
+Meander fill creates a quilting style meandering pattern that covers large areas with a lighter, decorative texture.
 
-![Meander fill](/assets/images/docs/meander-fill.png)
+{% include folder-galleries path="butterfly-fill-project/meander/" captions="1:Meander fill using variegated thread;2:Meander fill with zig-zag spacing" %}
 
 [Learn more](/docs/stitches/meander-fill){: .btn .btn--primary}
 
 ### Tartan Fill
 
-Tartan is a patterned fabric with colored horizontal and vertical stripes. It is typically known from scottish kilts. The embroidery stitch type tries to mimic the typical pattern.
+Tartan fill creates a woven look with horizontal and vertical stripes that mimic tartan fabric patterns.
 
-![Tartan sample](/assets/images/galleries/fonts/colorful/bev_tartan.jpg)
+{% include folder-galleries path="butterfly-fill-project/tartan/" captions="1:Single color tartan;2:Multi-color tartan" %}
 
 [Learn more](/docs/stitches/tartan-fill){: .btn .btn--primary}
 
 ### Legacy Fill
 
-In legacy fill, the extension will still break up the shape into sections, each of which can be embroidered in one go. Then these sections will be fill-stitched one at a time, jumping directly between sections.
+Legacy fill creates a fill by splitting a shape into sections and stitching sections one by one, jumping directly between them.
 
 [Learn more](/docs/stitches/fill-stitch/#legacy-fill){: .btn .btn--primary}

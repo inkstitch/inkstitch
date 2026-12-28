@@ -1,7 +1,7 @@
 ---
 title: "Satin Werkzeuge"
 permalink: /de/docs/satin-tools/
-last_modified_at: 2025-04-15
+last_modified_at: 2026-07-26
 toc: true
 ---
 Unter `Erweiterungen > Ink/Stitch  > Satin Tools` befindet sich eine kleine Anzahl nützlicher Helfer, die das Arbeiten mit [Satinsäulen](/docs/stitches/satin-column/) erleichtern sollen.
@@ -56,11 +56,13 @@ Diese Option schneidet eine Satinsäule an einem vordefiniertem Punkt. Alle Para
 ### Funktionsweise
 
 1. Wähle eine Satinsäule an (eine Zick-Zack-Linie funktioniert hier nicht)
-2. Füge über `Erweiterungen > Ink/Stitch  > Befehle > Befehle mit gewählten Objekten verknüpfen > Satin cut point` einen "Satin-Schnittstelle"-Befehl ein
+2. Füge über `Erweiterungen > Ink/Stitch  > Befehle > Befehle mit gewählten Objekten verknüpfen > Satin-Schnittpunkt` einen oder mehrere "Satin-Schnittstellen"-Befehl ein
 3. Bewege das Symbol zur gewünschten Stelle. Der Zeiger muss genau auf die Stelle treffen, wo die Satinsäule geschnitten werden soll
 4. Wähle die Satinsäule erneut an
 5. Führe `Erweiterungen > Ink/Stitch  > Satin Tools > Satinsäule schneiden` aus
 6. Der Satin-Schnittstelle-Befehl und sein Zeiger sind verschwunden. Wähle die Satinsäule aus: es sind jetzt zwei.
+
+Es ist auch möglich mehrere Schnittstellen aufeinmal festzulegen und so die Satinsäule in einem Schritt gleich mehrfach aufzuteilen.
 
 ## Füllung zu Satin
 
@@ -90,7 +92,8 @@ Beginne / Ende an Richtungsvektor  | Ist diese Funktion aktiviert, werden offene
 Mittellinien Unterlage             | Fügt eine Mittellinien-Unterlage hinzu
 Konturunterlage                    | Fügt eine Konturunterlage hinzu
 Zick-Zack Unterlage                | Fügt eine Zick-Zack-Unterlage hizu
-Original behalten                  | Behalte oder verwerfe die ausgewählten Original-Pfade
+Behalten (nicht entfernen)         | Wähle aus 4 Optionen : <br>• Keine (entfernt die gesamte Auswahl)<br>• Füllungen (entfernt nur Richtungsvektoren) <br>• Füllungen und Richtungsvektoren (gesamte Auswahl bleibt erhalten)<br>•Nicht konvertierte Teilpfade (Füllung)
+
 
 ### Brücken
 

@@ -2,7 +2,7 @@
 title: "Install Ink/Stitch"
 permalink: /fr/docs/install-windows/
 excerpt: "How to quickly install Ink/Stitch."
-last_modified_at: 2025-04-14
+last_modified_at: 2025-12-29
 toc: true
 ---
 {% comment %}
@@ -15,8 +15,9 @@ Nous fournissons aussi aux débutants des tutoriels vidéo sur notre <i class="f
 
 ## Prérequis
 
-Ink/Stitch est une extension pour Inkscape.
-Vous devez **Télécharger et installer  [Inkscape](https://inkscape.org/release/) Version 1.0.2 ou supérieure** avant d'installer Ink/Stitch. 
+Ink/Stitch est une extension pour Inkscape. Par conséquent, une version récente d'[Inkscape](https://inkscape.org/release/) (au moins la version 1.0.2) doit être installée avant l'installation.
+
+Il est préférable de télécharger Inkscape depuis son site web. La version du Microsoft Store, en particulier, peut causer des problèmes lors de l'installation d'Ink/Stitch.
 
 ## Télécharger
 
@@ -26,7 +27,7 @@ Téléchargez la dernière version disponible pour windows.
 
 **Dernière version:** [Ink/Stitch {{ site.github.latest_release.tag_name }} ({{ site.github.latest_release.published_at | date: "%Y-%m-%d" }})](https://github.com/inkstitch/inkstitch/releases/latest)
 
-Free code signing provided by [SignPath.io](https://about.signpath.io) certificate by [SignPath Foundation](https://signpath.org).<br>See our [code signing policy](/fr/code-signing-policy).
+Signature du code fournie gratuitement par [SignPath.io](https://about.signpath.io),certificat par [SignPath Foundation](https://signpath.org).<br>Voir [notre politique de signature du code](/fr/code-signing-policy).
 {: .notice--info }
 
 ### Téléchargement avec  Microsoft Edge
@@ -146,9 +147,25 @@ Inscrivez-vous aux news pour avoir connaissance des mises à jour d'Ink/Stitch.
 
 ## Problèmes d'Installation Ink/Stitch
 
+### Erreur : Dossier des extensions Inkscape introuvable !
+
+Si votre installation échoue et affiche le message « Erreur : Dossier des extensions Inkscape introuvable ! Installez puis exécutez Inkscape pour créer le dossier des extensions. » :
+
+* Assurez-vous d’avoir bien installé Inkscape et de l’avoir ouvert et fermé au moins une fois.
+
+Si ce message persiste, il se peut que votre dossier des extensions Inkscape se trouve à un emplacement inhabituel (ou que vous utilisiez la version d’Inkscape du Microsoft Store).
+
+* Téléchargez et installez Inkscape depuis le [site web d'Inkscape](https://inkscape.org/release/) (et exécutez-le au moins une fois) avant de réessayer.
+
+* Ou téléchargez le [fichier zip Ink/Stitch]({{ site.github.releases_url }}/latest/download/inkstitch-{{ site.github.latest_release.tag_name }}-windows-64bit.zip) et extrayez-le dans le dossier des extensions d'Inkscape.
+
+Vous trouverez le dossier des extensions en ouvrant Inkscape. Dans Inkscape, allez dans `Édition > Préférences > Système`. Sur la ligne `Extensions utilisateur`, cliquez sur `Ouvrir`.
+
+
 ### Ink/Stitch ne fonctionne pas!
 
 **Windows Anti-Virus**
+
 C'est le cas le plus probable sous Windows, car python est compressé dans un exécutable, et des rapports de logiciels antivirus utilisant des méthodes heuristiques peuvent marquer l'extension comme un faux positif.
 Dans ce cas, la solution consiste à ajouter le dossier d’extensions Ink/Stitch à la liste des exceptions de l'antivirus. Puis réinstaller l’extension et réessayer.
 
@@ -169,19 +186,9 @@ Traceback (most recent call last):
 WindowsError: [Error 2] The system cannot find the file specified
 ```
 
-**Vérifiez la version d'Ink/Stitch **
-
-Vérifiez que vous avez bien téléchargé Ink/Stitch pour Windows ([Téléchargement](#download))
-
-**Confirmer le chemin d'installation**
-
-Vérifiez si vous avez bien installé Ink/Stitch dans le bon dossier.  Si le  dossier `Extensions utilisateur` ne fonctionne pas correctement, vous pouvez aussi essayer d'installer dans le dossier `extensions Inkscape`.
-Vous pouvez trouver leur localisation dans  `Edition > Préferences > Système`.
-
 ### PYTHONPATH
+
 On nous a rapporté des messages d'erreur qui commencent comme ça :
-
-
 
 ```
 Python path configuration:
@@ -190,24 +197,6 @@ PYTHONPATH = (not set)
 ```
 
 Réinstallez Inkscape en prenant garde à ce que "Ajout au chemin" soit coché quand la questions sur PYTHONPATH est posée.
-
-### message d'erreur Windows 7
-
-Si vous voyez ce message, merci d'installer les mises à jour de sécurité de Microsoft Windows.
-
-```
-Traceback (most recent call last):
-File "Lib\site-packages\PyInstaller\hooks\rthooks\pyi_rth_multiprocessing.py", line 12, in
-File "PyInstaller\loader\pyimod03_importers.py", line 495, in exec_module
-File "multiprocessing_init_.py", line 16, in
-File "PyInstaller\loader\pyimod03_importers.py", line 495, in exec_module
-File "multiprocessing\context.py", line 6, in
-File "PyInstaller\loader\pyimod03_importers.py", line 495, in exec_module
-File "multiprocessing\reduction.py", line 16, in
-File "PyInstaller\loader\pyimod03_importers.py", line 495, in exec_module
-File "socket.py", line 49, in
-ImportError: DLL load failed while importing _socket: Paramètre incorrect.
-```
 
 ### Message d'erreur Windows 8
 

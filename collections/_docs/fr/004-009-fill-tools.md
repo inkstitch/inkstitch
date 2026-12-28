@@ -1,7 +1,7 @@
 ---
 title: "Outils Remplissage"
 permalink: /fr/docs/fill-tools/
-last_modified_at: 2025-05-26
+last_modified_at: 2026-01-06
 toc: true
 ---
 ## Briser les objets de remplissage {#break-apart-fill-objects}
@@ -54,6 +54,115 @@ Convertir en blocs de dégradé va découper un remplissage dont la couleur de f
 
  Choisir l'espacement final des rangées
 
+## Assistant Point de Croix
+
+L'assistant de point de croix peut vous aider de différentes manières lors de la création de [grilles de point de croix](/docs/stitches/cross-stitch).
+
+![Un champignon en deux versions : tracé vectoriel et contour pixellisé](/assets/images/docs/cross_stitch_assistant.jpg){: .align-right style="max-width: 400px" }
+
+Il vous permet de :
+
+* Vérifier et ajuster la longueur de la diagonale des croix
+
+* Créer la grille de la page pour l'alignement des points de croix (et un support visuel pendant la broderie)
+
+* Pixeliser et combiner le contour des éléments sélectionnés, afin d'éviter les sauts de points et les chevauchements, et d'obtenir un meilleur rendu du positionnement des points de croix
+
+* Appliquer des paramètres de point de croix aux éléments sélectionnés
+
+* Convertir des images bitmap en éléments de remplissage en points de croix
+
+### Utilisation
+
+* Facultatif : sélectionnez des éléments de remplissage et/ou des images bitmap. Sans sélection, vous pouvez uniquement ajuster la grille de la page. Ouvrez l'extension d'assistance sous « Extensions > Ink/Stitch > Outils : Remplissage > Assistant Point de Croix ».
+
+Configurez les paramètres, les options de sortie et les paramètres de conversion des images bitmap (voir ci-dessous).
+
+Cliquez sur « Appliquer ».
+
+#### Paramètres
+
+**Paramètres de la grille**
+
+Pour assurer une bonne coordination des zones adjacentes, les points de croix sont alignés sur une grille.
+
+Cela signifie que le motif de broderie peut varier selon l'emplacement d'un élément sur le canevas.
+
+Pour une meilleure planification, il est conseillé d'ajuster la grille de la page à la taille du motif de point de croix. Cela facilite l'estimation visuelle de la position des points.
+
+**Vérifiez si la grille de la page est alignée dans le coin supérieur gauche.**
+
+Si ce n'est pas le cas, vous devrez ajuster manuellement la grille sous « Fichier > Propriétés du document… > Grilles ».
+
+Vous trouverez un paramètre « Aligner sur la page », qui n'est pas accessible via l'extension Ink/Stitch.
+
+Placez-le dans le coin supérieur gauche. {: .notice--warning }
+
+
+Lors de la définition de la taille de la grille, la **longueur des points** des croix diagonales n'est pas immédiatement visible.
+
+Pourtant, la longueur des points est essentielle en broderie machine.
+
+L'Assistant Point de Croix dispose donc d'un champ permettant d'afficher et d'adapter la longueur des points diagonaux.
+
+* **Paramètres, pixellisation et bitmap**
+
+Vous pouvez définir directement ici les paramètres de remplissage du point de croix, en fonction de l'espacement de la grille.
+
+#### Options de sortie
+
+* **Appliquer les paramètres de la grille** : C'est ici que vous déterminez la plupart des actions de l'assistant.
+
+* Paramètres : Si cette option est cochée, les paramètres du point de croix seront appliqués à tous les éléments de remplissage sélectionnés, conformément à l'onglet « Paramètres » de l'Assistant Point de Croix.
+
+* Pixelliser : Si cette option est cochée, l'Assistant Point de Croix pixellise automatiquement les éléments de remplissage sélectionnés en fonction des paramètres de la grille. Cela permet d'ajuster les formes directement à la grille et d'identifier visuellement et précisément la position des points.
+
+* Ajouter des nœuds : Vous pouvez ajouter des nœuds à chaque intersection de la grille. Cela facilitera l’adaptation manuelle du contour de la forme.
+
+Dans les grilles non carrées, les nœuds peuvent ne pas correspondre aux intersections verticales de la grille.
+
+* **Gestion des éléments** :
+
+* Supprimer les chevauchements : choisissez de conserver ou non les superpositions.
+
+* **Configurer la grille de la page** :
+
+* Indiquez si la grille de la page doit être adaptée.
+
+* Définissez la couleur de la grille.
+
+* Choisissez de supprimer ou non les grilles de point de croix précédemment définies dans le document.
+
+Vos grilles de page manuelles ne seront pas supprimées, mais désactivées.
+
+#### Paramètres des images bitmap
+
+* **Convertir les images bitmap** : Si cette option est cochée, toutes les images bitmap sélectionnées seront converties en formes de remplissage.
+
+* **Une croix par pixel** : Cochez cette case si vous souhaitez convertir les images pixel art.
+
+* **Sélection des couleurs** : Choisissez de spécifier :
+
+* un nombre de couleurs. Dans ce cas, vous pouvez également choisir l’algorithme de réduction des couleurs. Les algorithmes proposés donneront des résultats différents, et le meilleur dépendra de votre image.
+
+* Liste de couleurs RVB: for example set to `0 0 0 255 255 255` to receive a black and white image
+
+* Palette de couleurs GIMP
+
+* Vous pouvez également ajouter des traits avec les couleurs souhaitées et les intégrer à la sélection avant d'utiliser l'assistant.
+
+* **La saturation, la luminosité et le contraste** de l'image originale peuvent être ajustés ici pour de meilleurs résultats.
+
+* **Seuil de transparence** : les pixels dont la transparence est supérieure à ce seuil sont ignorés.
+
+* **Couleur d'arrière-plan** : définissez la couleur d'arrière-plan ici ; cela vous permettra de le supprimer.
+
+* **Supprimer l'arrière-plan** : choisissez le traitement à appliquer aux zones remplies de la couleur d'arrière-plan.
+
+Dans notre section tutoriels, vous trouverez de nombreux guides détaillés pour convertir des images en broderies au point de croix.
+
+{: .notice--info }
+
 ## Assise de points couchants à partir de la sélection {#knockdown-fill}
 
 Cette extension permet de générer:
@@ -65,14 +174,12 @@ Cette extension permet de générer:
 
 * Sélectionner des éléments
 * Ouvrir `Extensions > Ink/Stitch > Outils : Remplissage > Sélection vers remplissage en points couchants` 
-* Adapter les paramètres
+* Adapter les paramètres 
 * Cliquer sur `Appliquer`
 * Adaptez les paramètres de remplissage dans la boîte de dialogue du paramétrage (`Extensions > Ink/Stitch > Paramètres`)
 
- Si vous souhaitez garder le même style de remplissage, mais voulez agrandir ou réduire le motif, modifiez l'`espacement entre les rangées` du remplissage et de sa sous couche et calculez la `longueur maximumm du point` selon la formule `espacement entre les rangées / sinus(60°) `<br><br>
- **Exemple**: Si vous souhaitez un `espacement entre les rangées` de 1,8 mm, la `longueur maximum du point` sera `1,8 / sin(60°) ≈ 1,8/0,866=2,08 mm`
- {: .notice--info }
-
+Le paramètre espacement entre les rangées a été calculé en fonction de la longueur maxiumum du point par l'extension Sélection vers remplissage en points couchants
+ 
 ### Paramètres
 
 #### Onglet Options
@@ -85,6 +192,7 @@ Cette extension permet de générer:
 #### Onglet Embossage
 
 * Forme : Si la  valeur choisie est "Aucune", l'extension crée une zone de remplissage sous les éléments sélectionnés, en tenant compte de la valeur de décalage (de l'onglet Options). Si vous souhaitez un effet d'embossage, choisissez entre rectangle et cercle pour créer un remplissage autour des éléments sélectionnés, en excluant la zone située sous les éléments sélectionnés (en tenant toujours compte du décalage).
+* Utilisez seulement la forme : garde la forme  d'embossage (cercle ou rectangle) entiere sans exclure la zone du motif.
 * Décalage de la forme : Toute valeur positive étend la zone d'embossage. La zone exclue peut être modifiée à l'aide du paramètre de décalage dans l'onglet Options.
 * Méthode (arrondi, biseau, onglet) : influence l'aspect des bords.
 

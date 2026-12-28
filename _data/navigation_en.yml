@@ -68,38 +68,38 @@ docs:
   - title: "Stitch Library"
     url: /docs/stitch-library/
     children:
-      - title: "Manual Stitch"
-        url: /docs/stitches/manual-stitch/
-      - title: "Running Stitch"
+      - title: "Running Stitch / Bean Stitch"
         url: /docs/stitches/running-stitch/
-      - title: "Bean Stitch"
-        url: /docs/stitches/bean-stitch/
       - title: "Ripple Stitch"
         url: /docs/stitches/ripple-stitch/
-      - title: "Zig-Zag (Simple Satin)"
+      - title: "Zig-Zag"
         url: /docs/stitches/zigzag-stitch/
+      - title: "Manual Stitch"
+        url: /docs/stitches/manual-stitch/
         class: menu-margin-after
       - title: "Satin Column"
         url: /docs/stitches/satin-column/
       - title: "E-Stitch"
         url: /docs/stitches/e-stitch/
-      - title: "S-stitch"
+      - title: "S-Stitch"
         url: /docs/stitches/s-stitch/
       - title: "Zigzag Satin"
         url: /docs/stitches/zigzag-satin-stitch/
         class: menu-margin-after
-      - title: "Fill Stitch"
+      - title: "Tatami"
         url: /docs/stitches/fill-stitch/
-      - title: "Contour Fill"
-        url: /docs/stitches/contour-fill/
-      - title: "Guided Fill"
-        url: /docs/stitches/guided-fill/
-      - title: "Meander Fill"
-        url: /docs/stitches/meander-fill/
       - title: "Circular Fill"
         url: /docs/stitches/circular-fill/
+      - title: "Contour Fill"
+        url: /docs/stitches/contour-fill/
+      - title: "Cross stitch"
+        url: /docs/stitches/cross-stitch/
+      - title: "Guided Fill"
+        url: /docs/stitches/guided-fill/
       - title: "Linear Gradient Fill"
         url: /docs/stitches/linear-gradient-fill/
+      - title: "Meander Fill"
+        url: /docs/stitches/meander-fill/
       - title: "Tartan Fill"
         url: /docs/stitches/tartan-fill/
         class: menu-margin-after

@@ -1,40 +1,25 @@
 ---
 title: "Abécédaire"
 permalink: /fr/fonts/abecedaire/
-last_modified_at: 2023-04-13
+last_modified_at: 2025-11-02
 toc: false
 preview_image:
   - url: /assets/images/fonts/abecedaire.jpg
-    height: 14
+    height: 20
+  - url: /assets/images/fonts/abecedaire_small.png
+    height: 10
 data_title:
   - abecedaire
+  - abecedaire_small
 ---
-{%- assign font = site.data.fonts.abecedaire.font -%}
+{% include font_infos_fr.html %}
 
-![Abecedaire](/assets/images/fonts/abecedaire.jpg)
+## Particularités
 
-## Glyphes
+Ce lettrage a été inspiré par une page du livre Dessins de broderie - Stickmuster buch Heft 185 (fin 19ème siècle)
 
-Cette fonte comporte  {{ font.glyphs.size }} glyphes:
+La fonte Abécédaire Small est une déclinaison d'Abécédaire avec des paramètres de broderie différents et  **DOIT** être brodée avec un fil et une aiguille plus fins que d'ordinaire. Une aiguille de taille 8 (USA), 60 (EUR) et un fil 60 WT **DOIVENT** être utilisés.
 
-```
-{{ font.glyphs | sort | join: ' ' }}
-```
-{: .font-glyphs }
-
-
-## Dimensions
-
-A une échelle de  100% cette fonte a une hauteur approximative de  {{ font.size }} mm. 
-
-Elle peut être redimensionnée  de {{ font.min_scale | times: 100 | floor }}% ({{ font.size | times: font.min_scale }} mm)
-à {{ font.max_scale | times: 100 | floor }}% ({{ font.size | times: font.max_scale }} mm).
-
-
-## Dans la vraie vie 
+{% include end_of_font_page_fr.html %}
 
 {% include folder-galleries path="fonts/abecedaire/" %}
-
-
-
-[Télécharger la license de la police](https://github.com/inkstitch/inkstitch/tree/main/fonts/abecedaire/LICENSE)

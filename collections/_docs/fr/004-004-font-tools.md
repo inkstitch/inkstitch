@@ -1,7 +1,7 @@
 ---
 title: "Gestion des polices"
 permalink: /fr/docs/font-tools/
-last_modified_at: 2025-08-24
+last_modified_at: 2026-01-01
 toc: true
 ---
 Un ensemble d'outils pour les créateurs de polices ou à ceux qui souhaitent ajouter des polices supplémentaires dans [l'outil de lettrage](/docs/lettering) d'Ink/Stitch.
@@ -12,6 +12,8 @@ Lisez le [Tutoriel de création de police pour Ink/Stitch](/fr/tutorials/font-cr
 ## Convertir une fonte svg en calques de glyphes
 Cette extension permet de convertir une fonte svg en fichier de calques de glyphes en vue d'une inclusion dans le module de lettrage.
 
+Elle permet de redimensionner la fonte en précisant la hauteur souhaitée pour un glyph  à  specifier.
+
 ## Répertoire personnalisé de polices {#custom-font-directory}
 
 Cette extension vous permet de définir un répertoire dans votre système de fichiers dans lequel vous souhaitez stocker les polices supplémentaires pour l'outil de lettrage.
@@ -19,6 +21,7 @@ Cette extension vous permet de définir un répertoire dans votre système de fi
 Placez chaque police dans un sous-répertoire de votre répertoire personnalisé de polices. Chaque dossier de polices doit contenir au moins une variante de police et un fichier json.
 De plus, il est recommandé d'enregistrer également un fichier de licence. 
 
+It allows font spacing by specifying the target height of specified glyph.
 Les variantes de police doivent être nommées avec une flèche, indiquant la direction de broderie pour laquelle elles ont été créées (`→.svg`, `←.svg`, etc.). 
 Il est aussi possible pour une direction donnée de créer un répertoire dont le nom est la flèche de direction et de répartir les glyphes de cette direction dans plusieurs fichiers dont le nom est alors quelconque.
 
@@ -32,12 +35,14 @@ Cette extension permet d'éditer les informations existantes sur une police.  Si
 
 * Lancez `Extensions > Ink/Stitch > Gestion des polices > Éditer le fichierJSON`
 * Choisir une police dans la liste des polices
-* Mettre à jour les information tels que le nom, la description, les mots clés ou les information de crénage.
+* Mettre à jour les information tels que le nom, la description, les informations de licence, les mots clés ou les information de crénage.
 * Cliquez sur `Appliquer`
 
 ## Test de police {#font-sampling}
 
 Cette extension crée un calque qui contient toutes les lettres d'une fonte. Elle aide les créateurs de fontes à tester leurs nouvelles fontes.
+
+Seuls les glyphes non vérouillés sont traités. Ceci permet de tester partiellement une fonte lors de sa création.
 
 ### Usage
 
@@ -78,6 +83,7 @@ Pour la même raison, lorsque les lettres sont détachées, il peut être utile 
   * Maximum distance (mm)
 
 * Ajouter l'attribut "forcer les points d'arrêts" au dernier élément de chaque glyphe
+* Ajouter l'attribut "forcer les points d'arrêts" au dernier élément de chaque groupe
 
 ## Générer le fichier JSON {#generate-json}
 
@@ -93,8 +99,11 @@ Si vous avez généré votre fichier svg sans informations de crénage, cette ex
 |-----------------------------------|-------------------|
 |Nom (obligatoire)                  |le nom de votre police (obligatoire).|
 |Description                        |informations supplémentaires sur votre police.|
-|Variante par défaut                |si vous produisez plusieurs fichiers de glyphes pour des directions différentes, quelle est la direction a choisir lorsqu'il n'y a qu'une seule ligne   |
+|Licence de la fonte          | Type de licence choisi pour cette fonte.|
 |Direction du texte                 |le texte saisi par l'utilisateur sera t'il écrit de la gauche vers la droite (comme l'anglais) ou de la droite vers la gauche (comme l'hébreu). Actuellement le module de lettrage ne permet pas de mélanger les deux types de texte. |
+|Variante par défaut                |si vous produisez plusieurs fichiers de glyphes pour des directions différentes, quelle est la direction a choisir lorsqu'il n'y a qu'une seule ligne   |
+|Nom de la fonte de départ               |le nom de la police ttf dont vous êtes partis, laissez vide si vous avez n'en avez pas utilisé|
+|URL de la fonte de départ           |lien vers  la fonte de départ|
 |Fichier svg de la police (obligatoire)    | Si vous avez utilisé FontForge pour générer votre fichier de police svg, Ink/Stitch lira les informations de crénage de votre police pour les inclure dans le fichier json.<br/>De plus, le fichier de police sera utilisé pour déterminer le chemin de sortie.<br/><br/>Un fichier `font.json` sera enregistré dans le dossier de votre fichier de fonte svg.|
 |Mots clés                          |Choisir les catégories applicables à votre police|
 
@@ -145,10 +154,7 @@ Souvent les fontes de broderie achetées sont organisées en sous dossiers car c
 * Si nécessaire vous pouvez ajuster les informations  de crénage grace à l'extension [`Gestion des polices > Editer le fichier JSON`](#edit-json)
 * Si votre fonte est en couleur vous pouvez la rendre triable à l'aide d'[indices de tri des couleurs](#set-color-index)
 
-
 ## Organiser les glyphes {#organize-glyphs}
-
-{% include upcoming_release.html %}
 
 L'objectif de cette extension est d'aider le numériseur de polices à organiser son travail étape par étape.
 

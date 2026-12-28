@@ -10,7 +10,7 @@ main:
     url: /de/tutorials/
   - title: "Hilfe"
     url: /de/docs/faq/
-  - title: "Mitmachen"
+  - title: "Unterstützen"
     url: /de/developers/introduction/
     
 # index + specific pages which have the sidebar option in the header
@@ -66,16 +66,14 @@ docs:
   - title: Stich-Bibliothek
     url: /de/docs/stitch-library/
     children:
-      - title: "Manueller Stich"
-        url: /de/docs/stitches/manual-stitch/
-      - title: "Geradstich"
+      - title: "(Mehrfach-)Geradstich"
         url: /de/docs/stitches/running-stitch/
-      - title: "Mehrfach Geradstich"
-        url: /de/docs/stitches/bean-stitch/
       - title: "Ripple Stitch"
         url: /de/docs/stitches/ripple-stitch/
-      - title: "Zick-Zack-Stich"
+      - title: "Zickzack-Stich"
         url: /de/docs/stitches/zigzag-stitch/
+      - title: "Manueller Stich"
+        url: /de/docs/stitches/manual-stitch/
         class: menu-margin-after
       - title: "Satinsäule"
         url: /de/docs/stitches/satin-column/
@@ -83,21 +81,23 @@ docs:
         url: /de/docs/stitches/e-stitch/
       - title: "S-stitch"
         url: /de/docs/stitches/s-stitch/
-      - title: "Zigzag Satin"
+      - title: "Zickzack Satin"
         url: /de/docs/stitches/zigzag-satin-stitch/
         class: menu-margin-after
-      - title: "Füllstich"
+      - title: "Tatami"
         url: /de/docs/stitches/fill-stitch/
-      - title: "Konturfüllung"
-        url: /de/docs/stitches/contour-fill/
-      - title: "Kurvenfüllung"
-        url: /de/docs/stitches/guided-fill/
-      - title: "Mäanderfüllung"
-        url: /de/docs/stitches/meander-fill/
       - title: "Spiralfüllung"
         url: /de/docs/stitches/circular-fill/
+      - title: "Konturfüllung"
+        url: /de/docs/stitches/contour-fill/
+      - title: "Kreuzstich"
+        url: /de/docs/stitches/cross-stitch/
+      - title: "Kurvenfüllung"
+        url: /de/docs/stitches/guided-fill/
       - title: "Lineare Farbverlaufsfüllung"
         url: /de/docs/stitches/linear-gradient-fill/
+      - title: "Mäanderfüllung"
+        url: /de/docs/stitches/meander-fill/
       - title: "Tartanfüllung"
         url: /de/docs/stitches/tartan-fill/
         class: menu-margin-after
@@ -108,7 +108,7 @@ docs:
         class: menu-margin-after
       - title: "Klon"
         url: /de/docs/stitches/clone/
-  - title: Benutzeroberfläche
+  - title: Funktionen
     children:
     - title: "Befehle"
       url: /de/docs/commands/
@@ -206,7 +206,7 @@ tutorials:
   
 # developers links
 developers:
-  - title: Mitmachen
+  - title: Unterstützen
     url: /de/developers/introduction/
   - title: Ink/Stitch
     url: /de/developers/inkstitch/

@@ -1,7 +1,7 @@
 ---
 title: "Einstellungen"
 permalink: /de/docs/preferences/
-last_modified_at: 2024-05-22
+last_modified_at: 2026-04-06
 toc: true
 ---
 Die Einstellungen können über `Erweiterungen > Ink/Stitch > Einstellungen` abgerufen werden.
@@ -19,14 +19,14 @@ Diese Einstellungen werden auf alle Elemente des Dokuments angewendet.
 * Sollten für einen kürzeren Abstand trotzdem Vernähstiche erwünscht sein, kann die Funktion `Vernähstiche erzwingen` aktiviert werden.
 * Längere Sprungstiche verhalten sich gemäß den Vernähstich-Einstellungen des einzelnen Objektes
 
-Ab der Version 3.1.0 kann der globale Wert bei einzelnen Elementen durch eine Einstellung in den [Parametern](/docs/params) überschrieben werden.
+Ab der Version 3.1.0 kann der globale Wert bei einzelnen Elementen durch eine Einstellung in den [Parametern](/de/docs/params) überschrieben werden.
 
 ## Minimale Stichlänge (mm)
 
 * Stiche die kleiner sind als dieser Wert, werden gelöscht (Ausnahme: Vernähstiche).
 * Setze den globalen Wert für die minimale Stichlänge auf mindestens 0.3 mm. Ansonsten kann es bei manchen Maschinen (z.B. W6-Stickeinheiten) passieren, dass an unerwarteten Stellen Stiche fehlen werden.
 
-Ab der Version 3.1.0 kann der globale Wert bei einzelnen Elementen durch eine Einstellung in den [Parametern](/docs/params) überschrieben werden.
+Ab der Version 3.1.0 kann der globale Wert bei einzelnen Elementen durch eine Einstellung in den [Parametern](/de/docs/params) überschrieben werden.
 
 ### Auswirkung auf den Stichplan
 
@@ -53,6 +53,17 @@ Die minimale Stichlänge kann sich dementsprechend auch auf **Satinsäulen** aus
 1        |![ink_stitch_1](/assets/images/docs/preference_ink_small_1.png)|![glacial_1](/assets/images/docs/preference_glacial_1.png)
 
 Stiche mit **manueller Stichpositionierung** werden ebenfalls entsprechend dieser Einstellung angepasst. Dies kann von Nutzen sein, wenn die Stiche versehentlich zu eng gesetzt wurden.
+
+### Minimale Satinsäulenbreite für Linien
+
+Ob eine einfache Linie als Satinsäule ausgegeben werden kann, hängt von der Konturbreite der Linie und dem Wert für die minimale Satinsäulenbreite für Linien ab.
+Die Konturbreite der Linie muss breiter sein als dieser Wert, ansonsten wird das Element als Geradstich verwertet.
+
+Zur Vermeidung von harten Stichen wird empfohlen, diesen Wert nicht unter die 1mm-Marke zu senken. Die Verwendung von dünnem Faden stellt hier eine Ausnahme dar.
+
+### Rotiere bei Export (nur dokumentbezogen)
+
+Diese Option rotiert das Stickbild beim Export um 90°. Dies ist nützlich, wenn eine Stickmaschine ein Design nicht automatisch dreht um es in den Stickrahmen einzupassen.
 
 ## Cache Größe (MB)
 
