@@ -1,6 +1,6 @@
 ---
 title: "Art Nouveau"
-permalink: de/fonts/artnouveau/
+permalink: /de/fonts/artnouveau/
 last_modified_at: 2026-12-28
 toc: false
 preview_image:
@@ -12,6 +12,8 @@ data_title:
 ---
 {% include upcoming_release.html %}
 {% include font_infos_de.html %}
+
+
 
 {% include end_of_font_page_de.html %}
 
