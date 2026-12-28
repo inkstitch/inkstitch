@@ -1,6 +1,6 @@
 ---
 title: "Therese"
-permalink: /fonts/therese/
+permalink: /fr/fonts/therese/
 last_modified_at: 2026-12-28
 toc: false
 preview_image:
@@ -11,8 +11,8 @@ data_title:
 
 ---
 {% include upcoming_release.html %}
-{% include font_infos.html %}
-{% include end_of_font_page.html %}
+{% include font_infos_fr.html %}
+{% include end_of_font_page_fr.html %}
 
 {%include folder-galleries path="fonts/therese/" %}
 
