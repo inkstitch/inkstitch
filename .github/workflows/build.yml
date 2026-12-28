@@ -254,6 +254,9 @@ jobs:
         run: |
           sudo port -N install gtk3 pkgconfig gobject-introspection geos gettext jq util-linux libiconv
 
+          # must be disabled to build wxpython from source due to compile errors
+          sudo port -Nf deactivate lerc
+
           export LDFLAGS="-L/opt/local/lib"
           export CPPFLAGS="-I/opt/local/include"
 
@@ -261,7 +264,7 @@ jobs:
           pip --version
           pip install wheel
           pip install PyGObject
-          pip install wxPython==4.2.5
+          pip install wxPython==4.2.5 --no-binary wxPython
 
           pip install -r requirements.txt
 
