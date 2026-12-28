@@ -24,11 +24,11 @@
      borderopacity="1.0"
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
-     inkscape:zoom="2.4486802"
-     inkscape:cx="134.56229"
-     inkscape:cy="107.81318"
+     inkscape:zoom="0.86573919"
+     inkscape:cx="134.56709"
+     inkscape:cy="255.27319"
      inkscape:document-units="mm"
-     inkscape:current-layer="layer4"
+     inkscape:current-layer="layer5"
      showgrid="false"
      units="in"
      inkscape:snap-global="false"
@@ -41,7 +41,8 @@
      inkscape:guide-bbox="true"
      inkscape:showpageshadow="2"
      inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1" />
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:export-bgcolor="#00000000" />
   <defs
      id="defs2">
     <style
@@ -92,6 +93,12 @@
      id="layer5"
      inkscape:label="Instruction"
      transform="translate(-13.691252,7.2377039)">
+    <path
+       id="rect1"
+       style="display:inline;fill-opacity:0.988235;stroke-width:1.26667;stroke-linejoin:round;stroke-dasharray:3.80001, 3.80001"
+       transform="matrix(1.18421,0,0,1.18421,-9.0805142,-70.009478)"
+       d="M 19.2295,53.007301 H 79.358936 V 101.26732 H 19.2295 Z"
+       sodipodi:insensitive="true" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:10.5833px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
