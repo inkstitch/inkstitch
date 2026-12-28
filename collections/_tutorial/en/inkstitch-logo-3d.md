@@ -67,4 +67,4 @@ cap tutorial. Cap stitching by Double A Tailors.
 
 ![Ink/Stitch 3D logo](/assets/images/tutorials/samples/inkstitch-3d.svg)
 
-
+[Download](/assets/images/tutorials/samples/inkstitch-3d.svg){: download="inkstitch-3d.svg" }
