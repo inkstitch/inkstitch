@@ -1,5 +1,5 @@
 ---
-title: "inclusif(ve)"
+title: "inclusive"
 permalink: /fr/fonts/inclusive/
 last_modified_at: 2026-12-28
 toc: false
