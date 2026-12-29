@@ -7,7 +7,7 @@ preview_image:
   - url: /assets/images/fonts/inclusif(ve).png
     height: 30
 data_title:
-  - inclusif(ve)
+  - inclusive
  
 ---
 {% include upcoming_release.html %}
