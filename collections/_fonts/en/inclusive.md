@@ -1,6 +1,6 @@
 ---
 title: "inclusif(ve)"
-permalink: /fonts/inclusif(ve)/
+permalink: /fonts/inclusive/
 last_modified_at: 2026-12-28
 toc: false
 preview_image:
@@ -17,6 +17,6 @@ data_title:
 
 {% include end_of_font_page.html %}
 
-{%include folder-galleries path="fonts/inclusif(ve)/" %}
+{%include folder-galleries path="fonts/inclusive/" %}
 
 
