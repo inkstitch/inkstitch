@@ -110,6 +110,8 @@ class DrawingPanel(wx.Panel):
         # for example through a focus action on the stitch box
         self.num_stitches = 1
         self.commands = [None]
+        self.pan = (0.0, 0.0)
+        self.zoom = 1.0
 
         # desired simulation speed in stitches per second
         self.speed = global_settings['simulator_speed']
