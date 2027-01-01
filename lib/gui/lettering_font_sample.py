@@ -198,7 +198,7 @@ class FontSampleFrame(wx.Frame):
                 try:
                     width_to_add = (self.font.horiz_adv_x.get(glyph, self.font.horiz_adv_x_default) - glyph_obj.min_x) * scale
                 except TypeError:
-                    width_to_add = glyph_obj.width
+                    width_to_add = glyph_obj.width * scale
 
                 if width + width_to_add > line_width:
                     text += '\n'
@@ -302,6 +302,7 @@ class FontSampleFrame(wx.Frame):
 
         self.font._update_commands(node, glyph)
         self.font._update_clips(group, node, glyph)
+        self.font._update_cross_pattern(node, global_settings['font_sampling_scale_spinner'])
 
         # this is used to recognize a glyph layer later in the process
         # because this is not unique it will be overwritten by inkscape when inserted into the document
