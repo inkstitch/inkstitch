@@ -36,8 +36,12 @@ class TransformElements(InkstitchExtension):
             errormsg(_("Please select one or more elements."))
             return
 
-        self.rotation_center, is_custom = self._get_rotation_center()
+        self.rotation_center, self.is_custom_center = self._get_rotation_center()
 
+        self.apply_transform_to_selection()
+        self.apply_fill_angle_to_nodes()
+
+    def apply_transform_to_selection(self) -> None:
         for element in self.svg.selection:
             parent_transform = element.composed_transform() @ -element.transform
             if self.options.rotate != 0:
@@ -47,9 +51,10 @@ class TransformElements(InkstitchExtension):
             if self.options.vertical_flip:
                 self.transform_element(element, parent_transform, self._get_flip_transform(1, -1))
 
-            if is_custom:
+            if self.is_custom_center:
                 self._update_rotation_center(element)
 
+    def apply_fill_angle_to_nodes(self) -> None:
         for node in self.get_nodes():
             if self.options.rotate != 0:
                 self.adapt_fill_angle(node, None, self.options.rotate)
