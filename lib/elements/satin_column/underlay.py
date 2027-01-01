@@ -72,6 +72,9 @@ def _do_contour_underlay(satin: 'SatinColumn', top_layer: StitchGroup, end_point
         start_second = _get_peak(top_layer_stitches, "peak_b")
         second_side = _shorten_contour_underlay_for_zigzag(second_side, start_second)
 
+    if len(first_side) < 2 or len(second_side) < 2:
+        return []
+
     first_side = apply_push_comp_on_point_list(first_side, satin.contour_underlay_inset_px[0], satin.contour_underlay_inset_px[1])
     second_side = apply_push_comp_on_point_list(second_side, satin.contour_underlay_inset_px[0], satin.contour_underlay_inset_px[1])
 
