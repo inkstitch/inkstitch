@@ -109,10 +109,10 @@ def _get_split_points_staggered(options: SplitPointsOptions, staggers: int | Non
 
     if options.from_end:
         options = replace(options,
-                         a=options.b,
-                         b=options.a,
-                         a_short=options.b_short,
-                         b_short=options.a_short)
+                          a=options.b,
+                          b=options.a,
+                          a_short=options.b_short,
+                          b_short=options.a_short)
 
     line = shgeo.LineString((options.a, options.b))
     a_short_projection = line.project(shgeo.Point(options.a_short))
