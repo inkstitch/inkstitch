@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkstitch\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 04:26+0000\n"
-"PO-Revision-Date: 2026-12-22 05:54\n"
+"POT-Creation-Date: 2027-01-02 05:16+0000\n"
+"PO-Revision-Date: 2027-01-02 05:16\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "MIME-Version: 1.0\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 04:26+0000\n"
+"POT-Creation-Date: 2027-01-02 05:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: \n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1724,7 +1724,6 @@ msgid "Join Style"
 msgstr "Style de jointure"
 
 #: lib/elements/fill_stitch.py:203 inx/inkstitch_knockdown_fill.inx:22
-#: inx/inkstitch_knockdown_fill.inx:41
 msgid "Round"
 msgstr "Ronde"
 
@@ -2930,7 +2929,6 @@ msgid "Rotate satin guided ripple stitches"
 msgstr "Tourne les ondulations guidées par un satin"
 
 #: lib/elements/stroke.py:604 inx/inkstitch_knockdown_fill.inx:21
-#: inx/inkstitch_knockdown_fill.inx:40
 msgid "Join style"
 msgstr "Style de jointure"
 
@@ -3740,13 +3738,13 @@ msgstr "Impossible de trouver le motif spécifié."
 msgid "Cannot convert a satin column into a live path effect satin. Please select a stroke."
 msgstr "Impossible d'appliquer l'effet de chemin satin à une colonne satin. Merci de sélectionner une ligne."
 
-#: lib/extensions/stroke_to_satin.py:39
+#: lib/extensions/stroke_to_satin.py:38
 msgid "Please select at least one line to convert to a satin column."
 msgstr "Veuillez sélectionner au moins une ligne pour convertir en colonne Satin."
 
 #. : Convert To Satin extension, user selected only objects that were not
 #. lines.
-#: lib/extensions/stroke_to_satin.py:77
+#: lib/extensions/stroke_to_satin.py:81
 msgid "Only simple lines may be converted to satin columns."
 msgstr "Seules les lignes simples peuvent être converties en colonnes satin."
 
@@ -3762,7 +3760,7 @@ msgstr "https://inkstitch.org/fr/docs/fill-tools/#tartan"
 msgid "Ink/Stitch Tartan"
 msgstr "Tartan Ink/Stitch"
 
-#: lib/extensions/test_swatches.py:22 lib/extensions/transform_elements.py:30
+#: lib/extensions/test_swatches.py:22 lib/extensions/transform_elements.py:36
 msgid "Please select one or more elements."
 msgstr "Merci de sélectionner au moins un élément."
 
@@ -3940,7 +3938,7 @@ msgstr "Appliquer"
 #: inx/inkstitch_generate_palette.inx:26 inx/inkstitch_gradient_blocks.inx:26
 #: inx/inkstitch_install.inx:14 inx/inkstitch_install_custom_palette.inx:14
 #: inx/inkstitch_jump_to_stroke.inx:42 inx/inkstitch_jump_to_trim.inx:31
-#: inx/inkstitch_knockdown_fill.inx:46
+#: inx/inkstitch_knockdown_fill.inx:42
 #: inx/inkstitch_lettering_along_path.inx:30
 #: inx/inkstitch_lettering_custom_font_dir.inx:11
 #: inx/inkstitch_lettering_force_lock_stitches.inx:23
@@ -5005,12 +5003,12 @@ msgstr "CHANGEMENT COULEUR"
 msgid "Stitching..."
 msgstr "Broderie en cours..."
 
-#: lib/gui/simulator/drawing_panel.py:360
+#: lib/gui/simulator/drawing_panel.py:362
 #, python-brace-format
 msgid "Dimensions: {:.2f} x {:.2f}"
 msgstr "Dimensions: {:.2f} x {:.2f}"
 
-#: lib/gui/simulator/drawing_panel.py:517
+#: lib/gui/simulator/drawing_panel.py:519
 #, python-format
 msgid "Command: %s"
 msgstr "Commande : %s"
@@ -6417,7 +6415,7 @@ msgstr "Cette extension tente de créer un chemin de broderie unique qui parcour
 #: inx/inkstitch_density_map.inx:29 inx/inkstitch_display_stacking_order.inx:14
 #: inx/inkstitch_fill_to_satin.inx:33 inx/inkstitch_install.inx:18
 #: inx/inkstitch_install_custom_palette.inx:17
-#: inx/inkstitch_knockdown_fill.inx:52
+#: inx/inkstitch_knockdown_fill.inx:48
 #: inx/inkstitch_lettering_along_path.inx:40
 #: inx/inkstitch_lettering_custom_font_dir.inx:16
 #: inx/inkstitch_lettering_force_lock_stitches.inx:34
@@ -7828,8 +7826,8 @@ msgid "https://inkstitch.org/docs/commands/#jump-to-trim"
 msgstr "https://inkstitch.org/fr/docs/commands/#jump-to-trim"
 
 #: inx/inkstitch_knockdown_fill.inx:3
-msgid "Selection to Knockdown Fill"
-msgstr "Assise de points couchants pour la sélection"
+msgid "Knockdown Fill"
+msgstr ""
 
 #: inx/inkstitch_knockdown_fill.inx:9
 msgid "Generates a knockdown stitch with a specified offset around selection"
@@ -7843,11 +7841,11 @@ msgstr "Conserver les trous"
 msgid "Offset"
 msgstr "Décalage"
 
-#: inx/inkstitch_knockdown_fill.inx:23 inx/inkstitch_knockdown_fill.inx:42
+#: inx/inkstitch_knockdown_fill.inx:23
 msgid "Mitre"
 msgstr "Onglet"
 
-#: inx/inkstitch_knockdown_fill.inx:24 inx/inkstitch_knockdown_fill.inx:43
+#: inx/inkstitch_knockdown_fill.inx:24
 msgid "Bevel"
 msgstr "Biseau"
 
@@ -7883,23 +7881,23 @@ msgstr "Choisir si le motif est ou non découpé dans la forme."
 msgid "Shape offset"
 msgstr "Décalage de la forme"
 
-#: inx/inkstitch_knockdown_fill.inx:47
+#: inx/inkstitch_knockdown_fill.inx:43
 msgid "This extension generates a knockdown fill area with a specified offset around selected elements."
 msgstr "Cette extension génère une zone de remplissage en points couchants avec un décalage spécifié (positif ou négatif) autour des éléments sélectionnés."
 
-#: inx/inkstitch_knockdown_fill.inx:48
+#: inx/inkstitch_knockdown_fill.inx:44
 msgid "* Select elements of any kind"
 msgstr "* Sélectionnez des éléments de n'importe quelle nature"
 
-#: inx/inkstitch_knockdown_fill.inx:49
+#: inx/inkstitch_knockdown_fill.inx:45
 msgid "* Open this extension and apply with desired settings"
 msgstr "* Ouvrez cette extension et appliquez-la avec les paramètres souhaités"
 
-#: inx/inkstitch_knockdown_fill.inx:50
+#: inx/inkstitch_knockdown_fill.inx:46
 msgid "* Adapt fill settings in the params dialog"
 msgstr "* Adapter les paramètres de remplissage dans le dialogue de paramétrage"
 
-#: inx/inkstitch_knockdown_fill.inx:53
+#: inx/inkstitch_knockdown_fill.inx:49
 msgid "https://inkstitch.org/docs/fill-tools/#knockdown-fill"
 msgstr "https://inkstitch.org/fr/docs/fill-tools/#knockdown-fill"
 

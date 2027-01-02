@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: inkstitch\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 04:26+0000\n"
-"PO-Revision-Date: 2026-12-23 05:11\n"
+"POT-Creation-Date: 2027-01-02 05:16+0000\n"
+"PO-Revision-Date: 2027-01-02 05:16\n"
 "Last-Translator: \n"
 "Language-Team: Dutch\n"
 "MIME-Version: 1.0\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 04:26+0000\n"
+"POT-Creation-Date: 2027-01-02 05:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: \n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1724,7 +1724,6 @@ msgid "Join Style"
 msgstr "Combineer stijl"
 
 #: lib/elements/fill_stitch.py:203 inx/inkstitch_knockdown_fill.inx:22
-#: inx/inkstitch_knockdown_fill.inx:41
 msgid "Round"
 msgstr "Rond"
 
@@ -2926,7 +2925,6 @@ msgid "Rotate satin guided ripple stitches"
 msgstr "Draai satijn geleide rimpel steken"
 
 #: lib/elements/stroke.py:604 inx/inkstitch_knockdown_fill.inx:21
-#: inx/inkstitch_knockdown_fill.inx:40
 msgid "Join style"
 msgstr "Knooppunt stijl"
 
@@ -3736,13 +3734,13 @@ msgstr "Het opgegeven patroon kon niet worden gevonden."
 msgid "Cannot convert a satin column into a live path effect satin. Please select a stroke."
 msgstr "Kan een satijn kolom niet omzetten naar een satijn met een live pad effect. Selecteer een lijn."
 
-#: lib/extensions/stroke_to_satin.py:39
+#: lib/extensions/stroke_to_satin.py:38
 msgid "Please select at least one line to convert to a satin column."
 msgstr "Selecteer een of meer lijnen om naar satijn kolom om te zetten."
 
 #. : Convert To Satin extension, user selected only objects that were not
 #. lines.
-#: lib/extensions/stroke_to_satin.py:77
+#: lib/extensions/stroke_to_satin.py:81
 msgid "Only simple lines may be converted to satin columns."
 msgstr "Alleen eenvoudige lijnen kunnen worden omgezet naar satijn kolom."
 
@@ -3758,7 +3756,7 @@ msgstr ""
 msgid "Ink/Stitch Tartan"
 msgstr "Ink/Stitch Schotse ruit"
 
-#: lib/extensions/test_swatches.py:22 lib/extensions/transform_elements.py:30
+#: lib/extensions/test_swatches.py:22 lib/extensions/transform_elements.py:36
 msgid "Please select one or more elements."
 msgstr "Selecteer een of meer elementen."
 
@@ -3936,7 +3934,7 @@ msgstr "Toepassen"
 #: inx/inkstitch_generate_palette.inx:26 inx/inkstitch_gradient_blocks.inx:26
 #: inx/inkstitch_install.inx:14 inx/inkstitch_install_custom_palette.inx:14
 #: inx/inkstitch_jump_to_stroke.inx:42 inx/inkstitch_jump_to_trim.inx:31
-#: inx/inkstitch_knockdown_fill.inx:46
+#: inx/inkstitch_knockdown_fill.inx:42
 #: inx/inkstitch_lettering_along_path.inx:30
 #: inx/inkstitch_lettering_custom_font_dir.inx:11
 #: inx/inkstitch_lettering_force_lock_stitches.inx:23
@@ -5001,12 +4999,12 @@ msgstr "KLEUR WISSEL"
 msgid "Stitching..."
 msgstr "Borduren..."
 
-#: lib/gui/simulator/drawing_panel.py:360
+#: lib/gui/simulator/drawing_panel.py:362
 #, python-brace-format
 msgid "Dimensions: {:.2f} x {:.2f}"
 msgstr "Afmetingen: {:.2f} x {:.2f}"
 
-#: lib/gui/simulator/drawing_panel.py:517
+#: lib/gui/simulator/drawing_panel.py:519
 #, python-format
 msgid "Command: %s"
 msgstr "Opdracht: %s"
@@ -6413,7 +6411,7 @@ msgstr "Deze extensie probeert één enkel steekpad te maken door alle geselecte
 #: inx/inkstitch_density_map.inx:29 inx/inkstitch_display_stacking_order.inx:14
 #: inx/inkstitch_fill_to_satin.inx:33 inx/inkstitch_install.inx:18
 #: inx/inkstitch_install_custom_palette.inx:17
-#: inx/inkstitch_knockdown_fill.inx:52
+#: inx/inkstitch_knockdown_fill.inx:48
 #: inx/inkstitch_lettering_along_path.inx:40
 #: inx/inkstitch_lettering_custom_font_dir.inx:16
 #: inx/inkstitch_lettering_force_lock_stitches.inx:34
@@ -7824,8 +7822,8 @@ msgid "https://inkstitch.org/docs/commands/#jump-to-trim"
 msgstr ""
 
 #: inx/inkstitch_knockdown_fill.inx:3
-msgid "Selection to Knockdown Fill"
-msgstr "Selectie naar Knockdown Vulling"
+msgid "Knockdown Fill"
+msgstr ""
 
 #: inx/inkstitch_knockdown_fill.inx:9
 msgid "Generates a knockdown stitch with a specified offset around selection"
@@ -7839,11 +7837,11 @@ msgstr "Gaten bewaren"
 msgid "Offset"
 msgstr "Offset"
 
-#: inx/inkstitch_knockdown_fill.inx:23 inx/inkstitch_knockdown_fill.inx:42
+#: inx/inkstitch_knockdown_fill.inx:23
 msgid "Mitre"
 msgstr "Verstek"
 
-#: inx/inkstitch_knockdown_fill.inx:24 inx/inkstitch_knockdown_fill.inx:43
+#: inx/inkstitch_knockdown_fill.inx:24
 msgid "Bevel"
 msgstr "Schuine kant"
 
@@ -7879,23 +7877,23 @@ msgstr "Of het motief al dan niet uit de vorm moet worden gesneden."
 msgid "Shape offset"
 msgstr "Vorm vergroting"
 
-#: inx/inkstitch_knockdown_fill.inx:47
+#: inx/inkstitch_knockdown_fill.inx:43
 msgid "This extension generates a knockdown fill area with a specified offset around selected elements."
 msgstr "Met deze extensie wordt een knockdown gegenereerd met een opgegeven vergroting rond geselecteerde elementen."
 
-#: inx/inkstitch_knockdown_fill.inx:48
+#: inx/inkstitch_knockdown_fill.inx:44
 msgid "* Select elements of any kind"
 msgstr "* Selecteer elementen van welke aard dan ook"
 
-#: inx/inkstitch_knockdown_fill.inx:49
+#: inx/inkstitch_knockdown_fill.inx:45
 msgid "* Open this extension and apply with desired settings"
 msgstr "* Open deze extensie en pas deze toe met de gewenste instellingen"
 
-#: inx/inkstitch_knockdown_fill.inx:50
+#: inx/inkstitch_knockdown_fill.inx:46
 msgid "* Adapt fill settings in the params dialog"
 msgstr "* Pas de vul instellingen aan in het parameters dialoog venster"
 
-#: inx/inkstitch_knockdown_fill.inx:53
+#: inx/inkstitch_knockdown_fill.inx:49
 msgid "https://inkstitch.org/docs/fill-tools/#knockdown-fill"
 msgstr ""
 
